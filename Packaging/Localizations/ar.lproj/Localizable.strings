@@ -41,9 +41,6 @@
 "All Languages" = "كل اللغات";
 "All languages" = "كل اللغات";
 "All time" = "كل الأوقات";
-"Allow Accessibility access" = "اسمح بالوصول إلى تسهيلات الاستخدام";
-"Allow Access…" = "السماح بالوصول…";
-"Allow microphone access" = "اسمح بالوصول إلى الميكروفون";
 "Allowed" = "مسموح به";
 "Allow…" = "السماح…";
 "Anonymous usage data shows which features to work on next." = "تُظهر بيانات الاستخدام المجهولة الميزات التي ينبغي العمل عليها لاحقًا.";
@@ -106,7 +103,6 @@
 "Detect language" = "اكتشاف اللغة";
 "Detect" = "اكتشاف";
 "Development build" = "إصدار تطويري";
-"Dictate in any app instead of typing." = "استخدم الإملاء في أي تطبيق بدلًا من الكتابة.";
 "Dictation is free forever. The AI features are part of Waft+: free for %lld days, then %@ once." = "الإملاء مجاني دائمًا. ميزات الذكاء الاصطناعي جزء من Waft+‎: مجانية لمدة %lld أيام، ثم %@ تُدفع مرة واحدة.";
 "Dictation key" = "مفتاح الإملاء";
 "Dictation" = "الإملاء";
@@ -151,7 +147,7 @@
 "Help improve Waft" = "ساعد في تحسين Waft";
 "History" = "سجل التاريخ";
 "Hold %@ to dictate" = "اضغط مطولًا على %@ للإملاء";
-"Hold %@" = "اضغط مطولًا على %@";
+"Hold %@, speak, and let go. The text appears at the cursor." = "اضغط مطولًا على %@ وتحدّث ثم اترك المفتاح. يظهر النص عند المؤشر.";
 "Hold or double-tap" = "الضغط مطولًا أو مرتين";
 "Hold" = "الضغط مطولًا";
 "How often you use each feature, never your words or audio." = "عدد مرات استخدامك لكل ميزة، وليس كلماتك أو صوتك أبدًا.";
@@ -174,7 +170,6 @@
 "Left Control" = "مفتاح Control الأيسر";
 "Left Option" = "مفتاح Option الأيسر";
 "Left Shift" = "مفتاح Shift الأيسر";
-"Let go" = "اترك المفتاح";
 "License key" = "مفتاح الترخيص";
 "License" = "الترخيص";
 "Licensed to %@. Thank you!" = "الترخيص باسم %@. شكرًا لك!";
@@ -219,9 +214,8 @@
 "Off" = "إيقاف";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "استخدم Ollama أو LM Studio أو llama.cpp أو MLX أو Jan على الخادم بهذا العنوان؛ يُرسل النص إليه وحده.";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on this Mac; the text never leaves it." = "استخدم Ollama أو LM Studio أو llama.cpp أو MLX أو Jan على هذا الـ Mac؛ لا يغادره النص أبدًا.";
-"On macOS 27, it's under Device Control and Data Access." = "في macOS 27، يوجد هذا الإذن ضمن \"التحكم في الأجهزة والوصول إلى البيانات\".";
+"On macOS 27, Accessibility is under Device Control and Data Access." = "في macOS 27، توجد تسهيلات الاستخدام ضمن \"التحكم في الأجهزة والوصول إلى البيانات\".";
 "On-device dictation for macOS with AI cleanup." = "إملاء على الجهاز لنظام macOS مع تنقيح بالذكاء الاصطناعي.";
-"Open System Settings" = "فتح إعدادات النظام";
 "Open Translator" = "فتح المترجم";
 "Open Waft again to get to Settings." = "افتح Waft مرة أخرى للوصول إلى الإعدادات.";
 "Open at login" = "فتح عند الدخول";
@@ -329,7 +323,6 @@
 "Space" = "مسافة";
 "Speak %@ to get %@, and %@ to get %@." = "تحدّث باللغة %@ لتحصل على %@، وباللغة %@ لتحصل على %@.";
 "Speak any of %lld languages and get another, one way or both." = "تحدّث بأي لغة من %lld لغة واحصل على النص بلغة أخرى، في اتجاه واحد أو في الاتجاهين.";
-"Speak" = "تحدّث";
 "Speech model failed" = "خطأ في نموذج الكلام";
 "Speech model failed: %@" = "خطأ في نموذج الكلام: %@";
 "Speech model ready" = "نموذج الكلام جاهز";
@@ -342,8 +335,7 @@
 "System default" = "الافتراضي للنظام";
 "Talk while holding the key" = "تحدّث مع الاستمرار في الضغط على المفتاح";
 "Tap %@ to dictate" = "اضغط على %@ للإملاء";
-"Tap %@" = "اضغط على %@";
-"Tap again" = "اضغط مرة أخرى";
+"Tap %@, speak, and tap it again. The text appears at the cursor." = "اضغط على %@ وتحدّث ثم اضغط مرة أخرى. يظهر النص عند المؤشر.";
 "Tap to start and stop" = "اضغط مرة للبدء ومرة للإيقاف";
 "Tap" = "الضغط مرة واحدة";
 "Term" = "المصطلح";
@@ -375,7 +367,6 @@
 "The speech model isn't available. Retry from the menu." = "نموذج الكلام غير متاح. أعد المحاولة من القائمة.";
 "The speech model isn't loaded." = "لم يتم تحميل نموذج الكلام.";
 "The speech model isn't ready yet." = "نموذج الكلام ليس جاهزًا بعد.";
-"The text appears at the cursor." = "يظهر النص عند المؤشر.";
 "The translator and the shortcut that translates selected text." = "المترجم والاختصار الذي يترجم النص المحدد.";
 "The translator is part of Waft+" = "المترجم جزء من Waft+‎";
 "The translator needs a %@ API key." = "يحتاج المترجم إلى مفتاح API من %@.";
@@ -437,13 +428,11 @@
 "Waft is listening" = "يستمع Waft";
 "Waft keeps no dictations while Keep history is off." = "لا يحتفظ Waft بأي عمليات إملاء ما دام \"الاحتفاظ بسجل التاريخ\" متوقفًا.";
 "Waft listens for these languages." = "يتعرف Waft على هذه اللغات.";
-"Waft listens only while you dictate, and the audio stays on your Mac." = "لا يستمع Waft إلا أثناء الإملاء، ويبقى الصوت على الـ Mac الخاص بك.";
+"Waft lives here" = "Waft هنا";
 "Waft lives in the menu bar. %@ switches to the next mode." = "يوجد Waft في شريط القوائم. اضغط على %@ للانتقال إلى النمط التالي.";
 "Waft lives in the menu bar." = "يوجد Waft في شريط القوائم.";
 "Waft needs both to type for you." = "يحتاج Waft إلى كليهما ليكتب نيابةً عنك.";
-"Waft needs it to notice the key and paste your text. Turn on Waft in the list that opens." = "يحتاج Waft إلى هذا الإذن لرصد المفتاح ولصق النص. شغّل Waft في القائمة التي ستُفتح.";
 "Waft records up to %lld minutes at a time." = "يسجّل Waft حتى %lld دقائق في المرة الواحدة.";
-"Waft starts listening." = "يبدأ Waft في الاستماع.";
 "Waft writes" = "ما يكتبه Waft";
 "Waft" = "Waft";
 "Waft+ feature" = "ميزة Waft+‎";
@@ -474,7 +463,6 @@
 "Your mode" = "نمطك";
 "Your modes" = "أنماطك";
 "Your own modes" = "أنماطك الخاصة";
-"Your speech is recognized on this Mac." = "يتعرف هذا الـ Mac على كلامك.";
 "Your words appear here" = "ستظهر كلماتك هنا";
 "Your words, audio, dictionary, and the names of apps and files." = "كلماتك وصوتك وقاموسك وأسماء التطبيقات والملفات.";
 "add your %@ API key in Settings › AI Models" = "أضف مفتاح API من %@ في الإعدادات › نماذج الذكاء الاصطناعي";

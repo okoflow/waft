@@ -41,9 +41,6 @@
 "All Languages" = "Усі мови";
 "All languages" = "Усі мови";
 "All time" = "За весь час";
-"Allow Accessibility access" = "Надайте дозвіл «Доступність»";
-"Allow Access…" = "Дозволити доступ…";
-"Allow microphone access" = "Дозвольте доступ до мікрофона";
 "Allowed" = "Дозволено";
 "Allow…" = "Дозволити…";
 "Anonymous usage data shows which features to work on next." = "Анонімні дані показують, над якими функціями працювати далі.";
@@ -106,7 +103,6 @@
 "Detect language" = "Визначити мову";
 "Detect" = "Знайти";
 "Development build" = "Збірка для розробки";
-"Dictate in any app instead of typing." = "Диктуйте в будь-якій програмі замість набору тексту.";
 "Dictation is free forever. The AI features are part of Waft+: free for %lld days, then %@ once." = "Диктування безкоштовне завжди. Функції ШІ входять до Waft+: %lld дні безкоштовно, потім %@ один раз.";
 "Dictation key" = "Клавіша диктування";
 "Dictation" = "Диктування";
@@ -151,7 +147,7 @@
 "Help improve Waft" = "Допоможіть покращити Waft";
 "History" = "Історія";
 "Hold %@ to dictate" = "Утримуйте %@, щоб диктувати";
-"Hold %@" = "Утримуйте %@";
+"Hold %@, speak, and let go. The text appears at the cursor." = "Утримуйте %@, говоріть і відпустіть. Текст зʼявиться там, де курсор.";
 "Hold or double-tap" = "Утримувати або двічі натиснути";
 "Hold" = "Утримувати";
 "How often you use each feature, never your words or audio." = "Лише те, як часто ви користуєтеся кожною функцією. Ваші слова й аудіо не передаються.";
@@ -174,7 +170,6 @@
 "Left Control" = "Control зліва";
 "Left Option" = "Option зліва";
 "Left Shift" = "Shift зліва";
-"Let go" = "Відпустіть";
 "License key" = "Ліцензійний ключ";
 "License" = "Ліцензія";
 "Licensed to %@. Thank you!" = "Ліцензія на імʼя %@. Дякуємо!";
@@ -219,9 +214,8 @@
 "Off" = "Вимкнено";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "Ollama, LM Studio, llama.cpp, MLX або Jan на сервері за цією адресою — текст передається лише туди.";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on this Mac; the text never leaves it." = "Ollama, LM Studio, llama.cpp, MLX або Jan на цьому Mac — текст нікуди не передається.";
-"On macOS 27, it's under Device Control and Data Access." = "У macOS 27 це в розділі «Керування пристроями й доступ до даних».";
+"On macOS 27, Accessibility is under Device Control and Data Access." = "У macOS 27 Доступність у розділі «Керування пристроями й доступ до даних».";
 "On-device dictation for macOS with AI cleanup." = "Локальне диктування для macOS з обробкою тексту за допомогою ШІ.";
-"Open System Settings" = "Відкрити Системні параметри";
 "Open Translator" = "Відкрити перекладач";
 "Open Waft again to get to Settings." = "Щоб перейти до параметрів, знову відкрийте Waft.";
 "Open at login" = "Відкривати під час входу";
@@ -329,7 +323,6 @@
 "Space" = "Пробіл";
 "Speak %@ to get %@, and %@ to get %@." = "%@ → %@, а %@ → %@.";
 "Speak any of %lld languages and get another, one way or both." = "Говоріть будь-якою з %lld мов і отримуйте текст іншою — в один бік або в обидва.";
-"Speak" = "Говоріть";
 "Speech model failed" = "Помилка моделі мовлення";
 "Speech model failed: %@" = "Помилка моделі мовлення: %@";
 "Speech model ready" = "Модель мовлення готова";
@@ -342,8 +335,7 @@
 "System default" = "Як у системі";
 "Talk while holding the key" = "Говоріть, утримуючи клавішу";
 "Tap %@ to dictate" = "Натисніть %@, щоб диктувати";
-"Tap %@" = "Натисніть %@";
-"Tap again" = "Натисніть ще раз";
+"Tap %@, speak, and tap it again. The text appears at the cursor." = "Натисніть %@, говоріть і натисніть ще раз. Текст зʼявиться там, де курсор.";
 "Tap to start and stop" = "Натисніть, щоб почати чи зупинити";
 "Tap" = "Натиснути";
 "Term" = "Термін";
@@ -375,7 +367,6 @@
 "The speech model isn't available. Retry from the menu." = "Модель мовлення недоступна. Повторіть спробу з меню.";
 "The speech model isn't loaded." = "Модель мовлення не завантажено.";
 "The speech model isn't ready yet." = "Модель мовлення ще не готова.";
-"The text appears at the cursor." = "Текст зʼявиться там, де курсор.";
 "The translator and the shortcut that translates selected text." = "Перекладач і комбінація клавіш, яка перекладає виділений текст.";
 "The translator is part of Waft+" = "Перекладач входить до Waft+";
 "The translator needs a %@ API key." = "Для перекладача потрібен ключ API %@.";
@@ -437,13 +428,11 @@
 "Waft is listening" = "Waft слухає";
 "Waft keeps no dictations while Keep history is off." = "Поки перемикач «Зберігати історію» вимкнений, Waft не зберігає диктувань.";
 "Waft listens for these languages." = "Waft розпізнає ці мови.";
-"Waft listens only while you dictate, and the audio stays on your Mac." = "Waft слухає, лише поки ви диктуєте, а звук залишається на вашому Mac.";
+"Waft lives here" = "Waft живе тут";
 "Waft lives in the menu bar. %@ switches to the next mode." = "Waft живе на смузі меню. %@ вмикає наступний режим.";
 "Waft lives in the menu bar." = "Waft живе на смузі меню.";
 "Waft needs both to type for you." = "Без них Waft не зможе друкувати за вас.";
-"Waft needs it to notice the key and paste your text. Turn on Waft in the list that opens." = "Він потрібен Waft, щоб відстежувати клавішу та вставляти ваш текст. Увімкніть Waft у списку, що відкриється.";
 "Waft records up to %lld minutes at a time." = "Waft записує не довше %lld хвилин поспіль.";
-"Waft starts listening." = "Waft починає слухати.";
 "Waft writes" = "Waft напише";
 "Waft" = "Waft";
 "Waft+ feature" = "Функція Waft+";
@@ -474,7 +463,6 @@
 "Your mode" = "Ваш режим";
 "Your modes" = "Ваші режими";
 "Your own modes" = "Власні режими";
-"Your speech is recognized on this Mac." = "Мовлення розпізнається на цьому Mac.";
 "Your words appear here" = "Тут зʼявляться ваші слова";
 "Your words, audio, dictionary, and the names of apps and files." = "Ваші слова, аудіо, словник, назви програм і файлів.";
 "add your %@ API key in Settings › AI Models" = "додайте ключ API %@ у Параметрах › Моделі ШІ";

@@ -24,12 +24,11 @@ On first launch, a short guide opens, and Waft downloads the speech model in the
 
 ![The setup guide](../.github/screenshots/onboarding.jpg)
 
-1. **Allow microphone access**: click **Allow Access…**, then **Allow** in the macOS prompt.
-2. **Allow Accessibility access**: click **Open System Settings** and turn on Waft, so it can notice the key and paste the text.
-3. **Try it**: dictate into the box, as [First dictation](#3-first-dictation) describes.
-4. **Help improve Waft**: click **Share** to send anonymous usage data or **Don't Share** to send nothing. [Usage data](privacy.md#usage-data) lists what a report holds.
+1. **Welcome to Waft**: click **Allow…** next to **Microphone**, then **Allow** in the macOS prompt. Click **Allow…** next to **Accessibility** and turn on Waft in System Settings, so it can notice the key and paste the text. The guide moves on once both are allowed, and shows how the speech model download is going.
+2. **Try it**: dictate into the box, as [First dictation](#3-first-dictation) describes.
+3. **Help improve Waft**: click **Share** to send anonymous usage data or **Don't Share** to send nothing. [Usage data](privacy.md#usage-data) lists what a report holds.
 
-The last screen offers to set up the AI modes and says that dictation stays free while they belong to [Waft+](usage.md#waft), which a trial unlocks first.
+The last screen points at the Waft icon in the menu bar, offers to set up the AI modes and says that dictation stays free while they belong to [Waft+](usage.md#waft), which a trial unlocks first.
 
 If you close the guide early, **Finish Setup…** in the menu brings it back. If you set Waft up before it asked about usage data, the guide opens with that question alone each time Waft starts, until you answer.
 

@@ -41,9 +41,6 @@
 "All Languages" = "所有語言";
 "All languages" = "所有語言";
 "All time" = "累計";
-"Allow Accessibility access" = "允許輔助使用權限";
-"Allow Access…" = "允許取用⋯";
-"Allow microphone access" = "允許取用麥克風";
 "Allowed" = "已允許";
 "Allow…" = "允許⋯";
 "Anonymous usage data shows which features to work on next." = "匿名使用資料可以顯示接下來該改進哪些功能。";
@@ -106,7 +103,6 @@
 "Detect language" = "偵測語言";
 "Detect" = "偵測";
 "Development build" = "開發版本";
-"Dictate in any app instead of typing." = "在任何App中用聽寫取代打字。";
 "Dictation is free forever. The AI features are part of Waft+: free for %lld days, then %@ once." = "聽寫永久免費。AI功能屬於Waft+：可免費使用%lld天，之後一次付清%@。";
 "Dictation key" = "聽寫鍵";
 "Dictation" = "聽寫";
@@ -151,7 +147,7 @@
 "Help improve Waft" = "協助改進Waft";
 "History" = "記錄";
 "Hold %@ to dictate" = "按住%@來聽寫";
-"Hold %@" = "按住%@";
+"Hold %@, speak, and let go. The text appears at the cursor." = "按住%@說話，然後放開按鍵。文字會出現在游標處。";
 "Hold or double-tap" = "按住或按兩下";
 "Hold" = "按住";
 "How often you use each feature, never your words or audio." = "僅包含各項功能的使用次數，絕不包含你說的內容或音訊。";
@@ -174,7 +170,6 @@
 "Left Control" = "左側Control鍵";
 "Left Option" = "左側Option鍵";
 "Left Shift" = "左側Shift鍵";
-"Let go" = "放開按鍵";
 "License key" = "授權碼";
 "License" = "授權";
 "Licensed to %@. Thank you!" = "已授權給%@。謝謝你！";
@@ -219,9 +214,8 @@
 "Off" = "關閉";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "此位址伺服器上的Ollama、LM Studio、llama.cpp、MLX或Jan；文字只會傳送到該伺服器。";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on this Mac; the text never leaves it." = "此Mac上的Ollama、LM Studio、llama.cpp、MLX或Jan；文字絕不會離開此Mac。";
-"On macOS 27, it's under Device Control and Data Access." = "在macOS 27上，此項目位於「裝置控制和資料取用」之下。";
+"On macOS 27, Accessibility is under Device Control and Data Access." = "在macOS 27上，輔助使用位於「裝置控制和資料取用」之下。";
 "On-device dictation for macOS with AI cleanup." = "適用於macOS的裝置端聽寫，搭配AI潤飾。";
-"Open System Settings" = "打開「系統設定」";
 "Open Translator" = "打開翻譯工具";
 "Open Waft again to get to Settings." = "再次打開Waft即可前往「設定」。";
 "Open at login" = "在登入時打開";
@@ -329,7 +323,6 @@
 "Space" = "空白鍵";
 "Speak %@ to get %@, and %@ to get %@." = "說%1$@會翻譯成%2$@，說%3$@會翻譯成%4$@。";
 "Speak any of %lld languages and get another, one way or both." = "說出%lld種語言中的任一種，即可翻譯成另一種，支援單向或雙向。";
-"Speak" = "說話";
 "Speech model failed" = "語音辨識模型發生錯誤";
 "Speech model failed: %@" = "語音辨識模型發生錯誤：%@";
 "Speech model ready" = "語音辨識模型已就緒";
@@ -342,8 +335,7 @@
 "System default" = "系統預設值";
 "Talk while holding the key" = "按住按鍵時說話";
 "Tap %@ to dictate" = "按一下%@來聽寫";
-"Tap %@" = "按一下%@";
-"Tap again" = "再按一下";
+"Tap %@, speak, and tap it again. The text appears at the cursor." = "按一下%@說話，然後再按一下。文字會出現在游標處。";
 "Tap to start and stop" = "按一下開始，再按一下停止";
 "Tap" = "按一下";
 "Term" = "詞彙";
@@ -375,7 +367,6 @@
 "The speech model isn't available. Retry from the menu." = "語音辨識模型無法使用。請從選單中再試一次。";
 "The speech model isn't loaded." = "語音辨識模型尚未載入。";
 "The speech model isn't ready yet." = "語音辨識模型尚未就緒。";
-"The text appears at the cursor." = "文字會出現在游標處。";
 "The translator and the shortcut that translates selected text." = "翻譯工具，以及翻譯所選文字的快速鍵。";
 "The translator is part of Waft+" = "「翻譯工具」是Waft+的功能";
 "The translator needs a %@ API key." = "翻譯工具需要%@ API金鑰。";
@@ -437,13 +428,11 @@
 "Waft is listening" = "Waft正在聆聽";
 "Waft keeps no dictations while Keep history is off." = "「保留記錄」關閉時，Waft不會保留任何聽寫。";
 "Waft listens for these languages." = "Waft會辨識這些語言。";
-"Waft listens only while you dictate, and the audio stays on your Mac." = "Waft只會在你聽寫時聆聽，音訊也只會留在你的Mac上。";
+"Waft lives here" = "Waft在這裡";
 "Waft lives in the menu bar. %@ switches to the next mode." = "Waft常駐在選單列中。按%@可切換到下一個模式。";
 "Waft lives in the menu bar." = "Waft常駐在選單列中。";
 "Waft needs both to type for you." = "Waft需要這兩項權限才能替你輸入。";
-"Waft needs it to notice the key and paste your text. Turn on Waft in the list that opens." = "Waft需要此權限來偵測按鍵並貼上你的文字。請在打開的列表中開啟Waft。";
 "Waft records up to %lld minutes at a time." = "Waft每次最多錄音%lld分鐘。";
-"Waft starts listening." = "Waft開始聆聽。";
 "Waft writes" = "Waft輸出";
 "Waft" = "Waft";
 "Waft+ feature" = "Waft+功能";
@@ -474,7 +463,6 @@
 "Your mode" = "自訂模式";
 "Your modes" = "自訂模式";
 "Your own modes" = "自訂模式";
-"Your speech is recognized on this Mac." = "語音會在此Mac上辨識。";
 "Your words appear here" = "你說的話會顯示在這裡";
 "Your words, audio, dictionary, and the names of apps and files." = "你說的內容、音訊、辭典，以及App和檔案的名稱。";
 "add your %@ API key in Settings › AI Models" = "請在「設定」›「AI模型」中加入你的%@ API金鑰";
