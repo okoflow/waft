@@ -18,16 +18,14 @@
 "1 week" = "1 uge";
 "1 year" = "1 år";
 "A soft chime when recording starts and stops." = "En blød klokketone, når optagelsen starter og stopper.";
-"AI Models" = "AI-modeller";
 "AI model" = "AI-model";
-"AI modes keep the model chosen in AI Models." = "AI-tilstande bruger fortsat den model, der er valgt i AI-modeller.";
+"AI modes keep the model chosen in Modes." = "AI-tilstande bruger fortsat den model, der er valgt i Tilstande.";
 "AI modes need Waft+" = "AI-tilstande kræver Waft+";
 "AI modes need a %@ API key." = "AI-tilstande kræver en API-nøgle til %@.";
 "AI modes need a local server and model." = "AI-tilstande kræver en lokal server og en model.";
 "AI modes" = "AI-tilstande";
 "AI modes, editing by voice, and the translator use this model." = "AI-tilstande, redigering med stemmen og oversætteren bruger denne model.";
 "API key" = "API-nøgle";
-"About" = "Om";
 "Accessibility" = "Tilgængelighed";
 "Accurate speech model" = "Præcis talemodel";
 "Accurate" = "Præcis";
@@ -122,6 +120,7 @@
 "Editing by voice" = "Redigering med stemmen";
 "Editing key" = "Redigeringstast";
 "Editing…" = "Redigerer…";
+"Edit…" = "Rediger…";
 "Exactly what was heard." = "Præcis det, der blev hørt.";
 "Fast" = "Hurtig";
 "Feature counts, the Waft and macOS versions, and a random ID." = "Hvor ofte funktionerne bruges, Waft- og macOS-version og et tilfældigt id.";
@@ -221,7 +220,6 @@
 "Open in Editor" = "Åbn i editor";
 "Open the translator" = "Åbn oversætteren";
 "Output" = "Indsættelse";
-"Overview" = "Oversigt";
 "Part of the dictation is missing" = "En del af dikteringen mangler";
 "Paste into the focused field" = "Sæt ind i det aktive felt";
 "Pasted" = "Indsat";
@@ -238,7 +236,6 @@
 "Press the shortcut to use, or Esc to cancel" = "Tryk på den ønskede genvej eller på esc for at annullere";
 "Previous page" = "Forrige side";
 "Privacy" = "Anonymitet";
-"Provider" = "Udbyder";
 "Quit Waft" = "Slut Waft";
 "Raw" = "Ordret";
 "Reading the audio…" = "Læser lyden…";
@@ -350,7 +347,7 @@
 "The chosen microphone can't be used." = "Den valgte mikrofon kan ikke bruges.";
 "The file has no sound to transcribe." = "Arkivet indeholder ingen lyd at transskribere.";
 "The languages you chose in Settings › Dictation." = "De sprog, du har valgt i Indstillinger › Diktering.";
-"The local server's model, chosen in AI Models." = "Den lokale servers model, valgt i AI-modeller.";
+"The local server's model, chosen in Modes." = "Den lokale servers model, valgt i Tilstande.";
 "The microphone didn't start." = "Mikrofonen startede ikke.";
 "The microphone has no input channels." = "Mikrofonen har ingen indgangskanaler.";
 "The microphone stopped after an audio device changed." = "Mikrofonen stoppede, efter at en lydenhed blev ændret.";
@@ -386,6 +383,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "Oversæt og finpuds tekst på %lld sprog med din AI-model.";
 "Translate from" = "Oversæt fra";
 "Translate into" = "Oversæt til";
+"Translate mode" = "Oversættelsestilstand";
 "Translate selected text" = "Oversæt markeret tekst";
 "Translate turns anything you say into %@." = "“Oversættelse” oversætter alt, hvad du siger, til %@.";
 "Translate" = "Oversættelse";
@@ -452,7 +450,6 @@
 "Words" = "Ord";
 "Write instructions once and dictate in your own style." = "Skriv instruktioner én gang, og dikter i din egen stil.";
 "Writing system" = "Skriftsystem";
-"Writing" = "Skrivning";
 "You say" = "Du siger";
 "You write" = "Du skriver";
 "You're all set" = "Du er klar";
@@ -464,8 +461,8 @@
 "Your own modes" = "Dine egne tilstande";
 "Your words appear here" = "Dine ord vises her";
 "Your words, audio, dictionary, and the names of apps and files." = "Dine ord, lyd, ordbogen og navnene på apps og arkiver.";
-"add your %@ API key in Settings › AI Models" = "tilføj din API-nøgle til %@ i Indstillinger › AI-modeller";
-"choose a local server and model in Settings › AI Models" = "vælg en lokal server og en model i Indstillinger › AI-modeller";
+"add your %@ API key in Settings › Modes" = "tilføj din API-nøgle til %@ i Indstillinger › Tilstande";
+"choose a local server and model in Settings › Modes" = "vælg en lokal server og en model i Indstillinger › Tilstande";
 "days in a row" = "dage i træk";
 "detected" = "genkendt";
 "dictations" = "dikteringer";

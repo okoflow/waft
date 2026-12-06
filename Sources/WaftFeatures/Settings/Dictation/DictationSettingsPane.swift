@@ -14,6 +14,12 @@ struct DictationSettingsPane: View {
         settings.settings.languages
     }
 
+    private var spokenLanguageOptions: [Choice<Language?>] {
+        let languages = selection.languages.map { Choice(value: Optional($0), title: Text(verbatim: $0.displayName)) }
+
+        return [Choice(value: nil, title: Text("Automatic"))] + languages
+    }
+
     private var spokenLanguageNote: LocalizedStringKey? {
         let alike = Language.soundAlike(among: selection.languages)
         guard !alike.isEmpty else { return nil }
@@ -90,19 +96,20 @@ struct DictationSettingsPane: View {
                     .rowTransition()
             }
 
-            PickerRow(
-                "Spoken language",
-                selection: $settings.pinnedLanguage,
-                current: settings.pinnedLanguageTitle,
-                description: spokenLanguageNote,
-            ) {
-                Text("Automatic").tag(Language?.none)
-                Divider()
+            VStack(alignment: .leading, spacing: Metrics.inlineSpacing) {
+                Text("Spoken language")
+                    .font(.rowTitle)
 
-                ForEach(selection.languages, id: \.self) { language in
-                    Text(language.displayName).tag(Language?.some(language))
+                ChoiceBar(options: spokenLanguageOptions, selection: settings.pinnedLanguage) { language in
+                    settings.pinnedLanguage = language
+                }
+
+                if let spokenLanguageNote {
+                    Text(spokenLanguageNote)
+                        .detailText()
                 }
             }
+            .settingsRowPadding()
         } footer: {
             Menu {
                 if !suggestedLanguages.isEmpty {

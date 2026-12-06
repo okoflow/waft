@@ -18,16 +18,14 @@
 "1 week" = "أسبوع واحد";
 "1 year" = "سنة واحدة";
 "A soft chime when recording starts and stops." = "نغمة خفيفة عند بدء التسجيل وإيقافه.";
-"AI Models" = "نماذج الذكاء الاصطناعي";
 "AI model" = "نموذج الذكاء الاصطناعي";
-"AI modes keep the model chosen in AI Models." = "تواصل أنماط الذكاء الاصطناعي استخدام النموذج المختار في نماذج الذكاء الاصطناعي.";
+"AI modes keep the model chosen in Modes." = "تواصل أنماط الذكاء الاصطناعي استخدام النموذج المختار في الأنماط.";
 "AI modes need Waft+" = "تحتاج أنماط الذكاء الاصطناعي إلى Waft+‎";
 "AI modes need a %@ API key." = "تحتاج أنماط الذكاء الاصطناعي إلى مفتاح API من %@.";
 "AI modes need a local server and model." = "تحتاج أنماط الذكاء الاصطناعي إلى خادم محلي ونموذج.";
 "AI modes" = "أنماط الذكاء الاصطناعي";
 "AI modes, editing by voice, and the translator use this model." = "تستخدم أنماط الذكاء الاصطناعي والتعديل بالصوت والمترجم هذا النموذج.";
 "API key" = "مفتاح API";
-"About" = "حول";
 "Accessibility" = "تسهيلات الاستخدام";
 "Accurate speech model" = "نموذج كلام دقيق";
 "Accurate" = "دقيق";
@@ -122,6 +120,7 @@
 "Editing by voice" = "التعديل بالصوت";
 "Editing key" = "مفتاح التعديل";
 "Editing…" = "يجري التعديل…";
+"Edit…" = "تعديل…";
 "Exactly what was heard." = "ما سُمع بالضبط.";
 "Fast" = "سريع";
 "Feature counts, the Waft and macOS versions, and a random ID." = "عدد مرات استخدام كل ميزة، وإصدارا Waft و macOS، ومعرّف عشوائي.";
@@ -221,7 +220,6 @@
 "Open in Editor" = "فتح في المحرر";
 "Open the translator" = "فتح المترجم";
 "Output" = "إدراج النص";
-"Overview" = "نظرة عامة";
 "Part of the dictation is missing" = "جزء من الإملاء مفقود";
 "Paste into the focused field" = "اللصق في الحقل النشط";
 "Pasted" = "تم اللصق";
@@ -238,7 +236,6 @@
 "Press the shortcut to use, or Esc to cancel" = "اضغط على الاختصار المراد استخدامه، أو على Esc للإلغاء";
 "Previous page" = "الصفحة السابقة";
 "Privacy" = "الخصوصية";
-"Provider" = "المزود";
 "Quit Waft" = "إنهاء Waft";
 "Raw" = "حرفي";
 "Reading the audio…" = "تجري قراءة الصوت…";
@@ -350,7 +347,7 @@
 "The chosen microphone can't be used." = "يتعذر استخدام الميكروفون المختار.";
 "The file has no sound to transcribe." = "لا يحتوي الملف على صوت لتحويله إلى نص.";
 "The languages you chose in Settings › Dictation." = "اللغات التي اخترتها في الإعدادات › الإملاء.";
-"The local server's model, chosen in AI Models." = "نموذج الخادم المحلي، المختار في نماذج الذكاء الاصطناعي.";
+"The local server's model, chosen in Modes." = "نموذج الخادم المحلي، المختار في الأنماط.";
 "The microphone didn't start." = "لم يبدأ الميكروفون العمل.";
 "The microphone has no input channels." = "لا توجد قنوات إدخال في الميكروفون.";
 "The microphone stopped after an audio device changed." = "توقف الميكروفون بعد تغيّر أحد أجهزة الصوت.";
@@ -386,6 +383,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "ترجم النصوص وحسّنها بأي لغة من %lld لغة باستخدام نموذج الذكاء الاصطناعي الخاص بك.";
 "Translate from" = "الترجمة من";
 "Translate into" = "الترجمة إلى";
+"Translate mode" = "نمط الترجمة";
 "Translate selected text" = "ترجمة النص المحدد";
 "Translate turns anything you say into %@." = "يترجم النمط \"ترجمة\" كل ما تقوله إلى %@.";
 "Translate" = "ترجمة";
@@ -452,7 +450,6 @@
 "Words" = "الكلمات";
 "Write instructions once and dictate in your own style." = "اكتب التعليمات مرة واحدة ليأتي إملاؤك بأسلوبك الخاص.";
 "Writing system" = "نظام الكتابة";
-"Writing" = "الكتابة";
 "You say" = "ما تقوله";
 "You write" = "ما تكتبه";
 "You're all set" = "كل شيء جاهز";
@@ -464,8 +461,8 @@
 "Your own modes" = "أنماطك الخاصة";
 "Your words appear here" = "ستظهر كلماتك هنا";
 "Your words, audio, dictionary, and the names of apps and files." = "كلماتك وصوتك وقاموسك وأسماء التطبيقات والملفات.";
-"add your %@ API key in Settings › AI Models" = "أضف مفتاح API من %@ في الإعدادات › نماذج الذكاء الاصطناعي";
-"choose a local server and model in Settings › AI Models" = "اختر خادمًا محليًا ونموذجًا في الإعدادات › نماذج الذكاء الاصطناعي";
+"add your %@ API key in Settings › Modes" = "أضف مفتاح API من %@ في الإعدادات › الأنماط";
+"choose a local server and model in Settings › Modes" = "اختر خادمًا محليًا ونموذجًا في الإعدادات › الأنماط";
 "days in a row" = "الأيام المتتالية";
 "detected" = "تم اكتشافها";
 "dictations" = "عمليات الإملاء";

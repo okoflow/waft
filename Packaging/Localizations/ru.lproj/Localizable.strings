@@ -18,16 +18,14 @@
 "1 week" = "1 неделя";
 "1 year" = "1 год";
 "A soft chime when recording starts and stops." = "Мягкий звон в начале и в конце записи.";
-"AI Models" = "ИИ-модели";
 "AI model" = "ИИ-модель";
-"AI modes keep the model chosen in AI Models." = "ИИ-режимы используют модель, выбранную в разделе «ИИ-модели».";
+"AI modes keep the model chosen in Modes." = "ИИ-режимы используют модель, выбранную в разделе «Режимы».";
 "AI modes need Waft+" = "для ИИ-режимов нужен Waft+";
 "AI modes need a %@ API key." = "Для ИИ-режимов нужен ключ API %@.";
 "AI modes need a local server and model." = "Для ИИ-режимов нужны локальный сервер и модель.";
 "AI modes" = "ИИ-режимы";
 "AI modes, editing by voice, and the translator use this model." = "ИИ-режимы, правка голосом и переводчик используют эту модель.";
 "API key" = "Ключ API";
-"About" = "О приложении";
 "Accessibility" = "Универсальный доступ";
 "Accurate speech model" = "Точная модель речи";
 "Accurate" = "Точная";
@@ -122,6 +120,7 @@
 "Editing by voice" = "Правка голосом";
 "Editing key" = "Клавиша правки";
 "Editing…" = "Правлю…";
+"Edit…" = "Изменить…";
 "Exactly what was heard." = "Ровно то, что прозвучало.";
 "Fast" = "Быстрая";
 "Feature counts, the Waft and macOS versions, and a random ID." = "Как часто используются функции, версии Waft и macOS, случайный ID.";
@@ -221,7 +220,6 @@
 "Open in Editor" = "Открыть в редакторе";
 "Open the translator" = "Открыть переводчик";
 "Output" = "Вставка";
-"Overview" = "Обзор";
 "Part of the dictation is missing" = "Часть диктовки пропущена";
 "Paste into the focused field" = "Вставлять в активное поле";
 "Pasted" = "Вставлено";
@@ -238,7 +236,6 @@
 "Press the shortcut to use, or Esc to cancel" = "Нажмите нужное сочетание клавиш или Esc для отмены";
 "Previous page" = "Предыдущая страница";
 "Privacy" = "Конфиденциальность";
-"Provider" = "Провайдер";
 "Quit Waft" = "Завершить Waft";
 "Raw" = "Как есть";
 "Reading the audio…" = "Чтение аудио…";
@@ -350,7 +347,7 @@
 "The chosen microphone can't be used." = "Не удаётся использовать выбранный микрофон.";
 "The file has no sound to transcribe." = "В файле нет звука для расшифровки.";
 "The languages you chose in Settings › Dictation." = "Языки, выбранные в Настройках › Диктовка.";
-"The local server's model, chosen in AI Models." = "Модель локального сервера, выбранная в разделе «ИИ-модели».";
+"The local server's model, chosen in Modes." = "Модель локального сервера, выбранная в разделе «Режимы».";
 "The microphone didn't start." = "Микрофон не запустился.";
 "The microphone has no input channels." = "У микрофона нет входных каналов.";
 "The microphone stopped after an audio device changed." = "Микрофон остановился после смены аудиоустройства.";
@@ -386,6 +383,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "Переводите и правьте текст на любом из %lld языков с помощью вашей ИИ-модели.";
 "Translate from" = "Переводить с";
 "Translate into" = "Переводить на";
+"Translate mode" = "Режим перевода";
 "Translate selected text" = "Перевести выделенный текст";
 "Translate turns anything you say into %@." = "Режим «Перевод» переводит всё сказанное на %@.";
 "Translate" = "Перевод";
@@ -452,7 +450,6 @@
 "Words" = "Слова";
 "Write instructions once and dictate in your own style." = "Напишите инструкции один раз и диктуйте в своём стиле.";
 "Writing system" = "Письменность";
-"Writing" = "Написание";
 "You say" = "Вы говорите";
 "You write" = "Вы пишете";
 "You're all set" = "Всё готово";
@@ -464,8 +461,8 @@
 "Your own modes" = "Свои режимы";
 "Your words appear here" = "Здесь появятся ваши слова";
 "Your words, audio, dictionary, and the names of apps and files." = "Ваши слова, аудио, словарь, названия приложений и файлов.";
-"add your %@ API key in Settings › AI Models" = "добавьте ключ API %@ в Настройках › ИИ-модели";
-"choose a local server and model in Settings › AI Models" = "выберите локальный сервер и модель в Настройках › ИИ-модели";
+"add your %@ API key in Settings › Modes" = "добавьте ключ API %@ в Настройках › Режимы";
+"choose a local server and model in Settings › Modes" = "выберите локальный сервер и модель в Настройках › Режимы";
 "days in a row" = "дн. подряд";
 "detected" = "определён";
 "dictations" = "всего диктовок";

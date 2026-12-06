@@ -4,7 +4,7 @@ import WaftCore
 
 @Observable
 final class SettingsWindowState {
-    var selection = SettingsPane.overview {
+    var selection = SettingsPane.dictation {
         didSet { closeEditor() }
     }
 

@@ -18,16 +18,14 @@
 "1 week" = "1周";
 "1 year" = "1年";
 "A soft chime when recording starts and stops." = "开始和停止录音时发出柔和的提示音。";
-"AI Models" = "AI模型";
 "AI model" = "AI模型";
-"AI modes keep the model chosen in AI Models." = "AI模式会继续使用在“AI模型”中选择的模型。";
+"AI modes keep the model chosen in Modes." = "AI模式会继续使用在“模式”中选择的模型。";
 "AI modes need Waft+" = "AI模式需要Waft+";
 "AI modes need a %@ API key." = "AI模式需要%@ API密钥。";
 "AI modes need a local server and model." = "AI模式需要本地服务器和模型。";
 "AI modes" = "AI模式";
 "AI modes, editing by voice, and the translator use this model." = "AI模式、语音编辑和翻译工具都使用此模型。";
 "API key" = "API密钥";
-"About" = "关于";
 "Accessibility" = "辅助功能";
 "Accurate speech model" = "精确语音识别模型";
 "Accurate" = "精确";
@@ -122,6 +120,7 @@
 "Editing by voice" = "语音编辑";
 "Editing key" = "编辑键";
 "Editing…" = "正在编辑…";
+"Edit…" = "编辑…";
 "Exactly what was heard." = "按听到的原样输入。";
 "Fast" = "快速";
 "Feature counts, the Waft and macOS versions, and a random ID." = "各项功能的使用次数、Waft和macOS的版本，以及一个随机ID。";
@@ -221,7 +220,6 @@
 "Open in Editor" = "在编辑器中打开";
 "Open the translator" = "打开翻译工具";
 "Output" = "输出";
-"Overview" = "概览";
 "Part of the dictation is missing" = "部分听写内容缺失";
 "Paste into the focused field" = "粘贴到当前输入框";
 "Pasted" = "已粘贴";
@@ -238,7 +236,6 @@
 "Press the shortcut to use, or Esc to cancel" = "按下要使用的快捷键，或按Esc键取消";
 "Previous page" = "上一页";
 "Privacy" = "隐私";
-"Provider" = "提供商";
 "Quit Waft" = "退出Waft";
 "Raw" = "原文";
 "Reading the audio…" = "正在读取音频…";
@@ -350,7 +347,7 @@
 "The chosen microphone can't be used." = "无法使用所选的麦克风。";
 "The file has no sound to transcribe." = "此文件没有可转写的音频。";
 "The languages you chose in Settings › Dictation." = "你在“设置”›“听写”中选择的语言。";
-"The local server's model, chosen in AI Models." = "本地服务器的模型，在“AI模型”中选择。";
+"The local server's model, chosen in Modes." = "本地服务器的模型，在“模式”中选择。";
 "The microphone didn't start." = "麦克风未能启动。";
 "The microphone has no input channels." = "麦克风没有输入声道。";
 "The microphone stopped after an audio device changed." = "音频设备更改后，麦克风已停止。";
@@ -386,6 +383,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "用你的AI模型翻译并润色文本，支持%lld种语言。";
 "Translate from" = "翻译自";
 "Translate into" = "翻译为";
+"Translate mode" = "翻译模式";
 "Translate selected text" = "翻译所选文本";
 "Translate turns anything you say into %@." = "“翻译”模式会将你说的所有内容译成%@。";
 "Translate" = "翻译";
@@ -452,7 +450,6 @@
 "Words" = "字词";
 "Write instructions once and dictate in your own style." = "指令只需写一次，即可按你的风格听写。";
 "Writing system" = "书写系统";
-"Writing" = "写作";
 "You say" = "你说";
 "You write" = "你写";
 "You're all set" = "一切就绪";
@@ -464,8 +461,8 @@
 "Your own modes" = "自定义模式";
 "Your words appear here" = "你说的话会显示在这里";
 "Your words, audio, dictionary, and the names of apps and files." = "你说的内容、音频、词典，以及App和文件的名称。";
-"add your %@ API key in Settings › AI Models" = "请在“设置”›“AI模型”中添加%@ API密钥";
-"choose a local server and model in Settings › AI Models" = "请在“设置”›“AI模型”中选择本地服务器和模型";
+"add your %@ API key in Settings › Modes" = "请在“设置”›“模式”中添加%@ API密钥";
+"choose a local server and model in Settings › Modes" = "请在“设置”›“模式”中选择本地服务器和模型";
 "days in a row" = "连续天数";
 "detected" = "已检测";
 "dictations" = "听写次数";

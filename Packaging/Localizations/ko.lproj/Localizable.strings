@@ -18,16 +18,14 @@
 "1 week" = "1주";
 "1 year" = "1년";
 "A soft chime when recording starts and stops." = "녹음을 시작하고 멈출 때 부드러운 알림음이 납니다.";
-"AI Models" = "AI 모델";
 "AI model" = "AI 모델";
-"AI modes keep the model chosen in AI Models." = "AI 모드는 ‘AI 모델’에서 선택한 모델을 그대로 사용합니다.";
+"AI modes keep the model chosen in Modes." = "AI 모드는 ‘모드’에서 선택한 모델을 그대로 사용합니다.";
 "AI modes need Waft+" = "AI 모드에는 Waft+가 필요함";
 "AI modes need a %@ API key." = "AI 모드에는 %@ API 키가 필요합니다.";
 "AI modes need a local server and model." = "AI 모드에는 로컬 서버와 모델이 필요합니다.";
 "AI modes" = "AI 모드";
 "AI modes, editing by voice, and the translator use this model." = "AI 모드, ‘음성으로 편집’, 번역기에 이 모델을 사용합니다.";
 "API key" = "API 키";
-"About" = "정보";
 "Accessibility" = "손쉬운 사용";
 "Accurate speech model" = "정확한 음성 인식 모델";
 "Accurate" = "정확함";
@@ -122,6 +120,7 @@
 "Editing by voice" = "음성으로 편집";
 "Editing key" = "편집 키";
 "Editing…" = "편집 중…";
+"Edit…" = "편집…";
 "Exactly what was heard." = "들린 그대로 입력합니다.";
 "Fast" = "빠름";
 "Feature counts, the Waft and macOS versions, and a random ID." = "각 기능의 사용 횟수, Waft 및 macOS 버전, 임의의 ID.";
@@ -221,7 +220,6 @@
 "Open in Editor" = "편집기에서 열기";
 "Open the translator" = "번역기 열기";
 "Output" = "출력";
-"Overview" = "개요";
 "Part of the dictation is missing" = "받아쓰기 일부가 누락됨";
 "Paste into the focused field" = "현재 입력란에 붙여넣기";
 "Pasted" = "붙여넣음";
@@ -238,7 +236,6 @@
 "Press the shortcut to use, or Esc to cancel" = "사용할 단축키를 누르거나 Esc를 눌러 취소하세요";
 "Previous page" = "이전 페이지";
 "Privacy" = "개인정보 보호";
-"Provider" = "제공업체";
 "Quit Waft" = "Waft 종료";
 "Raw" = "원문";
 "Reading the audio…" = "오디오를 읽는 중…";
@@ -350,7 +347,7 @@
 "The chosen microphone can't be used." = "선택한 마이크를 사용할 수 없습니다.";
 "The file has no sound to transcribe." = "이 파일에는 전사할 오디오가 없습니다.";
 "The languages you chose in Settings › Dictation." = "설정 › 받아쓰기에서 선택한 언어입니다.";
-"The local server's model, chosen in AI Models." = "‘AI 모델’에서 선택한 로컬 서버의 모델입니다.";
+"The local server's model, chosen in Modes." = "‘모드’에서 선택한 로컬 서버의 모델입니다.";
 "The microphone didn't start." = "마이크를 시작하지 못했습니다.";
 "The microphone has no input channels." = "마이크에 입력 채널이 없습니다.";
 "The microphone stopped after an audio device changed." = "오디오 기기가 바뀐 후 마이크가 멈췄습니다.";
@@ -386,6 +383,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "사용 중인 AI 모델로 %lld개 언어의 텍스트를 번역하고 다듬을 수 있습니다.";
 "Translate from" = "원문 언어";
 "Translate into" = "번역할 언어";
+"Translate mode" = "번역 모드";
 "Translate selected text" = "선택한 텍스트 번역";
 "Translate turns anything you say into %@." = "‘번역’ 모드는 말한 내용을 모두 %@로 번역합니다.";
 "Translate" = "번역";
@@ -452,7 +450,6 @@
 "Words" = "단어 수";
 "Write instructions once and dictate in your own style." = "지시문을 한 번 써 두면 나만의 스타일로 받아쓸 수 있습니다.";
 "Writing system" = "문자 체계";
-"Writing" = "글쓰기";
 "You say" = "말한 내용";
 "You write" = "입력한 내용";
 "You're all set" = "모든 준비가 끝났습니다";
@@ -464,8 +461,8 @@
 "Your own modes" = "나만의 모드";
 "Your words appear here" = "여기에 말한 내용이 나타납니다";
 "Your words, audio, dictionary, and the names of apps and files." = "말한 내용, 오디오, 사전, 앱 및 파일 이름.";
-"add your %@ API key in Settings › AI Models" = "설정 › AI 모델에서 %@ API 키를 추가하세요";
-"choose a local server and model in Settings › AI Models" = "설정 › AI 모델에서 로컬 서버와 모델을 선택하세요";
+"add your %@ API key in Settings › Modes" = "설정 › 모드에서 %@ API 키를 추가하세요";
+"choose a local server and model in Settings › Modes" = "설정 › 모드에서 로컬 서버와 모델을 선택하세요";
 "days in a row" = "연속 일수";
 "detected" = "감지됨";
 "dictations" = "받아쓰기 수";

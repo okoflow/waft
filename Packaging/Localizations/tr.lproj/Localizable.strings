@@ -18,16 +18,14 @@
 "1 week" = "1 hafta";
 "1 year" = "1 yıl";
 "A soft chime when recording starts and stops." = "Kayıt başlarken ve biterken yumuşak bir çan sesi.";
-"AI Models" = "YZ Modelleri";
 "AI model" = "YZ modeli";
-"AI modes keep the model chosen in AI Models." = "YZ modları, “YZ Modelleri” bölümünde seçilen modeli kullanmaya devam eder.";
+"AI modes keep the model chosen in Modes." = "YZ modları, “Modlar” bölümünde seçilen modeli kullanmaya devam eder.";
 "AI modes need Waft+" = "YZ modları için Waft+ gerekir";
 "AI modes need a %@ API key." = "YZ modları için %@ API anahtarı gerekir.";
 "AI modes need a local server and model." = "YZ modları için yerel sunucu ve model gerekir.";
 "AI modes" = "YZ modları";
 "AI modes, editing by voice, and the translator use this model." = "YZ modları, sesle düzenleme ve çevirmen bu modeli kullanır.";
 "API key" = "API anahtarı";
-"About" = "Hakkında";
 "Accessibility" = "Erişilebilirlik";
 "Accurate speech model" = "Hassas konuşma modeli";
 "Accurate" = "Hassas";
@@ -122,6 +120,7 @@
 "Editing by voice" = "Sesle düzenleme";
 "Editing key" = "Düzenleme tuşu";
 "Editing…" = "Düzenleniyor…";
+"Edit…" = "Düzenle…";
 "Exactly what was heard." = "Duyulanın aynısı.";
 "Fast" = "Hızlı";
 "Feature counts, the Waft and macOS versions, and a random ID." = "Özelliklerin kullanım sayıları, Waft ve macOS sürümleri ve rastgele bir kimlik.";
@@ -221,7 +220,6 @@
 "Open in Editor" = "Düzenleyicide Aç";
 "Open the translator" = "Çevirmeni aç";
 "Output" = "Çıktı";
-"Overview" = "Genel Bakış";
 "Part of the dictation is missing" = "Diktenin bir bölümü eksik";
 "Paste into the focused field" = "Etkin alana yapıştır";
 "Pasted" = "Yapıştırıldı";
@@ -238,7 +236,6 @@
 "Press the shortcut to use, or Esc to cancel" = "Kullanılacak kestirmeye ya da vazgeçmek için Esc tuşuna basın";
 "Previous page" = "Önceki sayfa";
 "Privacy" = "Gizlilik";
-"Provider" = "Sağlayıcı";
 "Quit Waft" = "Waft’tan Çık";
 "Raw" = "Ham";
 "Reading the audio…" = "Ses okunuyor…";
@@ -350,7 +347,7 @@
 "The chosen microphone can't be used." = "Seçilen mikrofon kullanılamıyor.";
 "The file has no sound to transcribe." = "Dosyada yazıya çevrilecek ses yok.";
 "The languages you chose in Settings › Dictation." = "Ayarlar › Dikte bölümünde seçtiğiniz diller.";
-"The local server's model, chosen in AI Models." = "“YZ Modelleri” bölümünde seçilen yerel sunucu modeli.";
+"The local server's model, chosen in Modes." = "“Modlar” bölümünde seçilen yerel sunucu modeli.";
 "The microphone didn't start." = "Mikrofon başlatılamadı.";
 "The microphone has no input channels." = "Mikrofonda giriş kanalı yok.";
 "The microphone stopped after an audio device changed." = "Bir ses aygıtı değiştiği için mikrofon durdu.";
@@ -386,6 +383,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "YZ modelinizle %lld dilde metin çevirin ve düzenleyin.";
 "Translate from" = "Şu dilden çevir";
 "Translate into" = "Şu dile çevir";
+"Translate mode" = "Çeviri modu";
 "Translate selected text" = "Seçili metni çevir";
 "Translate turns anything you say into %@." = "“Çeviri” modu söylediğiniz her şeyi %@ diline çevirir.";
 "Translate" = "Çeviri";
@@ -452,7 +450,6 @@
 "Words" = "Sözcük";
 "Write instructions once and dictate in your own style." = "Talimatları bir kez yazın, kendi tarzınızda dikte edin.";
 "Writing system" = "Yazı sistemi";
-"Writing" = "Yazma";
 "You say" = "Söylediğiniz";
 "You write" = "Yazdığınız";
 "You're all set" = "Her şey hazır";
@@ -464,8 +461,8 @@
 "Your own modes" = "Kendi modlarınız";
 "Your words appear here" = "Sözcükleriniz burada görünür";
 "Your words, audio, dictionary, and the names of apps and files." = "Sözleriniz, sesiniz, sözlüğünüz ve uygulama ile dosya adları.";
-"add your %@ API key in Settings › AI Models" = "Ayarlar › YZ Modelleri bölümünde %@ API anahtarınızı ekleyin";
-"choose a local server and model in Settings › AI Models" = "Ayarlar › YZ Modelleri bölümünde yerel sunucu ve model seçin";
+"add your %@ API key in Settings › Modes" = "Ayarlar › Modlar bölümünde %@ API anahtarınızı ekleyin";
+"choose a local server and model in Settings › Modes" = "Ayarlar › Modlar bölümünde yerel sunucu ve model seçin";
 "days in a row" = "gün üst üste";
 "detected" = "algılandı";
 "dictations" = "dikte";

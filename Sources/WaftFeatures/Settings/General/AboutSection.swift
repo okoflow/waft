@@ -1,7 +1,7 @@
 import SwiftUI
 import WaftCore
 
-struct AboutSettingsPane: View {
+struct AboutSection: View {
     private static let website = URL(literal: "https://waft.okoflow.com")
     private static let repository = URL(literal: "https://github.com/okoflow/waft")
     private static let license = URL(literal: "https://github.com/okoflow/waft/blob/main/LICENSE")

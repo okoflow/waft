@@ -18,16 +18,14 @@
 "1 week" = "1週間";
 "1 year" = "1年";
 "A soft chime when recording starts and stops." = "録音の開始時と終了時にやわらかなチャイムが鳴ります。";
-"AI Models" = "AIモデル";
 "AI model" = "AIモデル";
-"AI modes keep the model chosen in AI Models." = "AIモードは、「AIモデル」で選択したモデルをそのまま使用します。";
+"AI modes keep the model chosen in Modes." = "AIモードは、「モード」で選択したモデルをそのまま使用します。";
 "AI modes need Waft+" = "AIモードにはWaft+が必要です";
 "AI modes need a %@ API key." = "AIモードには%@のAPIキーが必要です。";
 "AI modes need a local server and model." = "AIモードにはローカルサーバとモデルが必要です。";
 "AI modes" = "AIモード";
 "AI modes, editing by voice, and the translator use this model." = "AIモード、「音声で編集」、翻訳ツールはこのモデルを使用します。";
 "API key" = "APIキー";
-"About" = "情報";
 "Accessibility" = "アクセシビリティ";
 "Accurate speech model" = "高精度の音声認識モデル";
 "Accurate" = "高精度";
@@ -122,6 +120,7 @@
 "Editing by voice" = "音声で編集";
 "Editing key" = "編集キー";
 "Editing…" = "編集中…";
+"Edit…" = "編集…";
 "Exactly what was heard." = "聞き取ったとおりに入力します。";
 "Fast" = "高速";
 "Feature counts, the Waft and macOS versions, and a random ID." = "各機能の使用回数、WaftとmacOSのバージョン、ランダムなID。";
@@ -221,7 +220,6 @@
 "Open in Editor" = "エディタで開く";
 "Open the translator" = "翻訳ツールを開く";
 "Output" = "出力";
-"Overview" = "概要";
 "Part of the dictation is missing" = "音声入力の一部が欠けています";
 "Paste into the focused field" = "選択中の入力欄にペースト";
 "Pasted" = "ペースト済み";
@@ -238,7 +236,6 @@
 "Press the shortcut to use, or Esc to cancel" = "使用するショートカットを押すか、Escでキャンセルします";
 "Previous page" = "前のページ";
 "Privacy" = "プライバシー";
-"Provider" = "プロバイダ";
 "Quit Waft" = "Waftを終了";
 "Raw" = "そのまま";
 "Reading the audio…" = "オーディオを読み込み中…";
@@ -350,7 +347,7 @@
 "The chosen microphone can't be used." = "選択したマイクを使用できません。";
 "The file has no sound to transcribe." = "このファイルには文字起こしできるオーディオがありません。";
 "The languages you chose in Settings › Dictation." = "「設定」›「音声入力」で選択した言語です。";
-"The local server's model, chosen in AI Models." = "「AIモデル」で選択した、ローカルサーバのモデルです。";
+"The local server's model, chosen in Modes." = "「モード」で選択した、ローカルサーバのモデルです。";
 "The microphone didn't start." = "マイクを起動できませんでした。";
 "The microphone has no input channels." = "マイクに入力チャンネルがありません。";
 "The microphone stopped after an audio device changed." = "オーディオデバイスが変わったため、マイクが停止しました。";
@@ -386,6 +383,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "お使いのAIモデルで、%lld言語のテキストを翻訳したり、文章を整えたりできます。";
 "Translate from" = "翻訳元";
 "Translate into" = "翻訳先";
+"Translate mode" = "翻訳モード";
 "Translate selected text" = "選択したテキストを翻訳";
 "Translate turns anything you say into %@." = "「翻訳」モードでは、話した内容がすべて%@に翻訳されます。";
 "Translate" = "翻訳";
@@ -452,7 +450,6 @@
 "Words" = "単語数";
 "Write instructions once and dictate in your own style." = "指示を一度書けば、自分のスタイルで音声入力できます。";
 "Writing system" = "文字体系";
-"Writing" = "文章";
 "You say" = "話した内容";
 "You write" = "入力した内容";
 "You're all set" = "準備ができました";
@@ -464,8 +461,8 @@
 "Your own modes" = "自分だけのモード";
 "Your words appear here" = "話した言葉がここに表示されます";
 "Your words, audio, dictionary, and the names of apps and files." = "話した内容、音声、辞書、アプリやファイルの名前。";
-"add your %@ API key in Settings › AI Models" = "「設定」›「AIモデル」で%@のAPIキーを追加してください";
-"choose a local server and model in Settings › AI Models" = "「設定」›「AIモデル」でローカルサーバとモデルを選択してください";
+"add your %@ API key in Settings › Modes" = "「設定」›「モード」で%@のAPIキーを追加してください";
+"choose a local server and model in Settings › Modes" = "「設定」›「モード」でローカルサーバとモデルを選択してください";
 "days in a row" = "連続日数";
 "detected" = "検出済み";
 "dictations" = "音声入力の回数";

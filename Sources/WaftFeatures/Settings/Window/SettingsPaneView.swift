@@ -23,12 +23,6 @@ struct SettingsPaneView: View {
     @ViewBuilder
     private var content: some View {
         switch state.selection {
-        case .overview:
-            OverviewSettingsPane(statistics: model.statistics)
-
-        case .history:
-            HistorySettingsPane(settings: model.settings, history: model.history, state: state)
-
         case .dictation:
             DictationSettingsPane(
                 settings: model.settings,
@@ -41,18 +35,19 @@ struct SettingsPaneView: View {
         case .dictionary:
             DictionarySettingsPane(vocabulary: model.vocabulary)
 
-        case .writing:
-            WritingSettingsPane(
+        case .modes:
+            ModesSettingsPane(
                 settings: model.settings,
                 apiKeys: model.apiKeys,
+                localModels: model.localModels,
                 shortcuts: model.shortcuts,
                 shortcutRecorder: model.shortcutRecorder,
                 pro: model.pro,
                 state: state,
             )
 
-        case .translator:
-            TranslatorSettingsPane(
+        case .translation:
+            TranslationSettingsPane(
                 settings: model.settings,
                 apiKeys: model.apiKeys,
                 shortcuts: model.shortcuts,
@@ -63,14 +58,10 @@ struct SettingsPaneView: View {
                 model.showTranslator()
             }
 
-        case .aiModels:
-            AIModelsSettingsPane(
-                settings: model.settings,
-                apiKeys: model.apiKeys,
-                localModels: model.localModels,
-                pro: model.pro,
-                state: state,
-            )
+        case .history:
+            StatisticsSections(statistics: model.statistics)
+
+            HistorySettingsPane(settings: model.settings, history: model.history, state: state)
 
         case .general:
             GeneralSettingsPane(
@@ -80,11 +71,10 @@ struct SettingsPaneView: View {
                 updates: model.updates,
             )
 
+            AboutSection()
+
         case .pro:
             ProSettingsPane(pro: model.pro)
-
-        case .about:
-            AboutSettingsPane()
         }
     }
 }

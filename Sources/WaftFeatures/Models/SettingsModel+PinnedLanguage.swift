@@ -6,10 +6,4 @@ extension SettingsModel {
         get { settings.languages.pinned }
         set { settings.languages = settings.languages.pinning(newValue) }
     }
-
-    var pinnedLanguageTitle: String {
-        guard let pinned = settings.languages.pinned else { return String(localized: "Automatic") }
-
-        return pinned.displayName
-    }
 }

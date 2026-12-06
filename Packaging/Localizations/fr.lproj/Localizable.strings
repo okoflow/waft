@@ -18,16 +18,14 @@
 "1 week" = "1 semaine";
 "1 year" = "1 an";
 "A soft chime when recording starts and stops." = "Un léger carillon au début et à la fin de l’enregistrement.";
-"AI Models" = "Modèles d’IA";
 "AI model" = "Modèle d’IA";
-"AI modes keep the model chosen in AI Models." = "Les modes IA conservent le modèle choisi dans Modèles d’IA.";
+"AI modes keep the model chosen in Modes." = "Les modes IA conservent le modèle choisi dans Modes.";
 "AI modes need Waft+" = "les modes IA nécessitent Waft+";
 "AI modes need a %@ API key." = "Les modes IA nécessitent une clé API %@.";
 "AI modes need a local server and model." = "Les modes IA nécessitent un serveur local et un modèle.";
 "AI modes" = "Modes IA";
 "AI modes, editing by voice, and the translator use this model." = "Les modes IA, l’édition vocale et le traducteur utilisent ce modèle.";
 "API key" = "Clé API";
-"About" = "À propos";
 "Accessibility" = "Accessibilité";
 "Accurate speech model" = "Modèle vocal précis";
 "Accurate" = "Précis";
@@ -122,6 +120,7 @@
 "Editing by voice" = "Édition vocale";
 "Editing key" = "Touche d’édition";
 "Editing…" = "Édition…";
+"Edit…" = "Modifier…";
 "Exactly what was heard." = "Exactement ce qui a été entendu.";
 "Fast" = "Rapide";
 "Feature counts, the Waft and macOS versions, and a random ID." = "Usage des fonctionnalités, versions de Waft et de macOS et ID aléatoire.";
@@ -221,7 +220,6 @@
 "Open in Editor" = "Ouvrir dans l’éditeur";
 "Open the translator" = "Ouvrir le traducteur";
 "Output" = "Insertion";
-"Overview" = "Aperçu";
 "Part of the dictation is missing" = "Il manque une partie de la dictée";
 "Paste into the focused field" = "Coller dans le champ actif";
 "Pasted" = "Collé";
@@ -238,7 +236,6 @@
 "Press the shortcut to use, or Esc to cancel" = "Appuyez sur le raccourci à utiliser ou sur Échap pour annuler";
 "Previous page" = "Page précédente";
 "Privacy" = "Confidentialité";
-"Provider" = "Fournisseur";
 "Quit Waft" = "Quitter Waft";
 "Raw" = "Brut";
 "Reading the audio…" = "Chargement de l’audio…";
@@ -350,7 +347,7 @@
 "The chosen microphone can't be used." = "Le micro choisi ne peut pas être utilisé.";
 "The file has no sound to transcribe." = "Le fichier ne contient aucun son à transcrire.";
 "The languages you chose in Settings › Dictation." = "Les langues choisies dans Réglages › Dictée.";
-"The local server's model, chosen in AI Models." = "Le modèle du serveur local, choisi dans Modèles d’IA.";
+"The local server's model, chosen in Modes." = "Le modèle du serveur local, choisi dans Modes.";
 "The microphone didn't start." = "Le micro n’a pas démarré.";
 "The microphone has no input channels." = "Le micro n’a aucun canal d’entrée.";
 "The microphone stopped after an audio device changed." = "Le micro s’est arrêté après le changement d’un appareil audio.";
@@ -386,6 +383,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "Traduisez et peaufinez vos textes dans %lld langues avec votre modèle d’IA.";
 "Translate from" = "Traduire de";
 "Translate into" = "Traduire en";
+"Translate mode" = "Mode Traduction";
 "Translate selected text" = "Traduire le texte sélectionné";
 "Translate turns anything you say into %@." = "Le mode Traduction traduit tout ce que vous dites en %@.";
 "Translate" = "Traduction";
@@ -452,7 +450,6 @@
 "Words" = "Mots";
 "Write instructions once and dictate in your own style." = "Rédigez vos instructions une fois, puis dictez dans votre style.";
 "Writing system" = "Système d’écriture";
-"Writing" = "Écriture";
 "You say" = "Vous dites";
 "You write" = "Vous écrivez";
 "You're all set" = "Tout est prêt";
@@ -464,8 +461,8 @@
 "Your own modes" = "Vos propres modes";
 "Your words appear here" = "Vos mots apparaîtront ici";
 "Your words, audio, dictionary, and the names of apps and files." = "Vos paroles, l’audio, le dictionnaire et les noms des apps et des fichiers.";
-"add your %@ API key in Settings › AI Models" = "ajoutez votre clé API %@ dans Réglages › Modèles d’IA";
-"choose a local server and model in Settings › AI Models" = "choisissez un serveur local et un modèle dans Réglages › Modèles d’IA";
+"add your %@ API key in Settings › Modes" = "ajoutez votre clé API %@ dans Réglages › Modes";
+"choose a local server and model in Settings › Modes" = "choisissez un serveur local et un modèle dans Réglages › Modes";
 "days in a row" = "jours d’affilée";
 "detected" = "détectée";
 "dictations" = "dictées";

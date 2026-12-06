@@ -18,16 +18,14 @@
 "1 week" = "1 week";
 "1 year" = "1 jaar";
 "A soft chime when recording starts and stops." = "Een zacht belletje bij het begin en einde van de opname.";
-"AI Models" = "AI-modellen";
 "AI model" = "AI-model";
-"AI modes keep the model chosen in AI Models." = "AI-modi gebruiken het model dat je hebt gekozen bij ‘AI-modellen’.";
+"AI modes keep the model chosen in Modes." = "AI-modi gebruiken het model dat je hebt gekozen bij ‘Modi’.";
 "AI modes need Waft+" = "AI-modi vereisen Waft+";
 "AI modes need a %@ API key." = "AI-modi hebben een API-sleutel van %@ nodig.";
 "AI modes need a local server and model." = "AI-modi hebben een lokale server en een model nodig.";
 "AI modes" = "AI-modi";
 "AI modes, editing by voice, and the translator use this model." = "AI-modi, bewerken met spraak en de vertaler gebruiken dit model.";
 "API key" = "API-sleutel";
-"About" = "Info";
 "Accessibility" = "Toegankelijkheid";
 "Accurate speech model" = "Nauwkeurig spraakmodel";
 "Accurate" = "Nauwkeurig";
@@ -122,6 +120,7 @@
 "Editing by voice" = "Bewerken met spraak";
 "Editing key" = "Bewerkingstoets";
 "Editing…" = "Bewerken…";
+"Edit…" = "Wijzig…";
 "Exactly what was heard." = "Precies wat er werd gehoord.";
 "Fast" = "Snel";
 "Feature counts, the Waft and macOS versions, and a random ID." = "Gebruik per functie, de versies van Waft en macOS en een willekeurige ID.";
@@ -221,7 +220,6 @@
 "Open in Editor" = "Open in editor";
 "Open the translator" = "Open de vertaler";
 "Output" = "Uitvoer";
-"Overview" = "Overzicht";
 "Part of the dictation is missing" = "Een deel van het dictaat ontbreekt";
 "Paste into the focused field" = "Plak in het actieve veld";
 "Pasted" = "Geplakt";
@@ -238,7 +236,6 @@
 "Press the shortcut to use, or Esc to cancel" = "Druk op de gewenste toetscombinatie of op Esc om te annuleren";
 "Previous page" = "Vorige pagina";
 "Privacy" = "Privacy";
-"Provider" = "Aanbieder";
 "Quit Waft" = "Stop Waft";
 "Raw" = "Letterlijk";
 "Reading the audio…" = "Audio inlezen…";
@@ -350,7 +347,7 @@
 "The chosen microphone can't be used." = "De gekozen microfoon kan niet worden gebruikt.";
 "The file has no sound to transcribe." = "Het bestand bevat geen geluid om te transcriberen.";
 "The languages you chose in Settings › Dictation." = "De talen die je hebt gekozen in Instellingen › Dicteren.";
-"The local server's model, chosen in AI Models." = "Het model van de lokale server, gekozen bij ‘AI-modellen’.";
+"The local server's model, chosen in Modes." = "Het model van de lokale server, gekozen bij ‘Modi’.";
 "The microphone didn't start." = "De microfoon is niet gestart.";
 "The microphone has no input channels." = "De microfoon heeft geen invoerkanalen.";
 "The microphone stopped after an audio device changed." = "De microfoon is gestopt nadat een audioapparaat is gewijzigd.";
@@ -386,6 +383,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "Vertaal en verfijn tekst in %lld talen met je eigen AI-model.";
 "Translate from" = "Vertaal uit";
 "Translate into" = "Vertaal naar";
+"Translate mode" = "Vertaalmodus";
 "Translate selected text" = "Vertaal geselecteerde tekst";
 "Translate turns anything you say into %@." = "‘Vertalen’ zet alles wat je zegt om in het %@.";
 "Translate" = "Vertalen";
@@ -452,7 +450,6 @@
 "Words" = "Woorden";
 "Write instructions once and dictate in your own style." = "Schrijf eenmalig instructies en dicteer in je eigen stijl.";
 "Writing system" = "Schrift";
-"Writing" = "Schrijven";
 "You say" = "Jij zegt";
 "You write" = "Jij schrijft";
 "You're all set" = "Alles is klaar";
@@ -464,8 +461,8 @@
 "Your own modes" = "Eigen modi";
 "Your words appear here" = "Je woorden verschijnen hier";
 "Your words, audio, dictionary, and the names of apps and files." = "Je woorden, audio, woordenboek en de namen van apps en bestanden.";
-"add your %@ API key in Settings › AI Models" = "voeg je API-sleutel van %@ toe in Instellingen › AI-modellen";
-"choose a local server and model in Settings › AI Models" = "kies een lokale server en een model in Instellingen › AI-modellen";
+"add your %@ API key in Settings › Modes" = "voeg je API-sleutel van %@ toe in Instellingen › Modi";
+"choose a local server and model in Settings › Modes" = "kies een lokale server en een model in Instellingen › Modi";
 "days in a row" = "dagen op rij";
 "detected" = "gedetecteerd";
 "dictations" = "dictaten";

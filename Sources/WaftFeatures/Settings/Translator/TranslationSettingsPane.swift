@@ -1,7 +1,7 @@
 import SwiftUI
 import WaftCore
 
-struct TranslatorSettingsPane: View {
+struct TranslationSettingsPane: View {
     @Bindable var settings: SettingsModel
 
     let apiKeys: PerProvider<APIKeyModel>
@@ -13,6 +13,16 @@ struct TranslatorSettingsPane: View {
 
     private var translation: WaftCore.Translation {
         settings.settings.translator.translation
+    }
+
+    private var translateModeNote: LocalizedStringKey {
+        let target = settings.settings.translation.target.inlineName
+
+        guard let other = settings.settings.translation.twoWayLanguage?.inlineName else {
+            return .verbatim(String(localized: "Translate turns anything you say into \(target)."))
+        }
+
+        return .verbatim(String(localized: "Speak \(other) to get \(target), and \(target) to get \(other).").sentenceCased())
     }
 
     private var languagesNote: LocalizedStringKey {
@@ -31,7 +41,13 @@ struct TranslatorSettingsPane: View {
         }
 
         TranslationSection(
-            title: "Languages",
+            title: "Translate mode",
+            subtitle: translateModeNote,
+            translation: $settings.settings.translation,
+        )
+
+        TranslationSection(
+            title: "Translator",
             subtitle: languagesNote,
             translation: $settings.settings.translator.translation,
         )
