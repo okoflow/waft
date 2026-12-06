@@ -21,7 +21,7 @@ make run
 
 - `make signing` creates the Waft Dev code-signing identity in your login keychain once and asks for your password to trust it. Without it, every build is signed ad hoc and macOS forgets the permissions you granted: rebuild, remove the old Waft entries under Microphone and Accessibility in System Settings › Privacy & Security, and allow them again.
 - `make run` builds the debug configuration, signs it, and opens `build/Waft.app`; add `CONFIG=release` for an optimized build. A debug build doesn't update itself.
-- A build whose bundle identifier isn't `com.okoflow.waft`, such as a copy for screenshots, keeps its files in `~/Library/Application Support/Waft (<bundle identifier>)` and its keys under that identifier in the keychain, so it never touches the data of the Waft you use.
+- A build whose bundle identifier isn't `com.okoflow.waft`, such as a copy for screenshots, keeps its files, the API keys and the license key among them, in `~/Library/Application Support/Waft (<bundle identifier>)` and its settings in the preferences of that identifier, so it never touches the data of the Waft you use.
 - `make help` lists every target.
 
 To change the code, install the tools in the [Brewfile](Brewfile) with [Homebrew](https://brew.sh), and the pre-commit hook:
@@ -130,7 +130,7 @@ Every Markdown file is a page and follows one pattern, apart from the pull reque
 - Tables for reference, numbered lists for steps, and `-` bullets for everything else. Every list item starts with a capital letter or code and ends with a period, or with a colon before a code block.
 - Second person, active voice, American English, and the serial comma.
 - Plain words and plain punctuation: "such as" rather than "e.g.", and a colon, a semicolon, or a new sentence rather than a dash.
-- Controls in **bold**; text Waft shows, such as a HUD message or the first line of the menu, in quotes; keys in `<kbd>`; and code, commands, and file names in code font.
+- Controls in **bold**; text Waft shows, such as a HUD message or the top line of the menu bar panel, in quotes; keys in `<kbd>`; and code, commands, and file names in code font.
 - A word that stands for a name or a value is in italics, such as *provider*, or in angle brackets inside code, such as `<Type>Tests.swift`.
 - A setting is named by its control, then its place: **Editing key** in Settings › Dictation.
 - Code blocks name their language, such as `sh` or `swift`.
@@ -163,7 +163,7 @@ Commits follow [Conventional Commits 1.0.0](https://www.conventionalcommits.org/
 | `history`    | History and the statistics                                                    |
 | `hud`        | The HUD                                                                       |
 | `onboarding` | The setup guide                                                               |
-| `settings`   | The menu and Settings                                                         |
+| `settings`   | The menu bar panel and Settings                                               |
 | `pro`        | Waft+ and licenses                                                            |
 | `ui`         | The look shared across the interface, such as spacing, type, and animation    |
 | `l10n`       | The translations of the interface                                             |
