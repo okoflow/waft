@@ -16,7 +16,7 @@ struct DoneStep: View {
 
     var body: some View {
         OnboardingStep(title: "You're all set", message: message) {
-            IconTile(symbolName: "checkmark", tint: .green, size: Metrics.heroTileSize)
+            MenuBarHint()
         } content: {
             VStack(spacing: Metrics.groupSpacing) {
                 SettingsCard {

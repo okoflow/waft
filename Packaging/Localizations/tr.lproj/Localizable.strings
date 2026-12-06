@@ -41,9 +41,6 @@
 "All Languages" = "Tüm Diller";
 "All languages" = "Tüm diller";
 "All time" = "Tüm zamanlar";
-"Allow Accessibility access" = "Erişilebilirlik izni verin";
-"Allow Access…" = "Erişime İzin Ver…";
-"Allow microphone access" = "Mikrofon erişimine izin verin";
 "Allowed" = "İzin verildi";
 "Allow…" = "İzin Ver…";
 "Anonymous usage data shows which features to work on next." = "Anonim kullanım verileri, sırada neyin geliştirileceğini gösterir.";
@@ -106,7 +103,6 @@
 "Detect language" = "Dili algıla";
 "Detect" = "Algıla";
 "Development build" = "Geliştirme sürümü";
-"Dictate in any app instead of typing." = "Yazmak yerine istediğiniz uygulamada dikte edin.";
 "Dictation is free forever. The AI features are part of Waft+: free for %lld days, then %@ once." = "Dikte her zaman ücretsizdir. YZ özellikleri Waft+’a dahildir: %lld gün ücretsiz, sonra tek seferlik %@.";
 "Dictation key" = "Dikte tuşu";
 "Dictation" = "Dikte";
@@ -151,7 +147,7 @@
 "Help improve Waft" = "Waft’ın gelişmesine yardım edin";
 "History" = "Geçmiş";
 "Hold %@ to dictate" = "Dikte için %@ tuşunu basılı tutun";
-"Hold %@" = "%@ tuşunu basılı tutun";
+"Hold %@, speak, and let go. The text appears at the cursor." = "%@ tuşunu basılı tutun, konuşun ve bırakın. Metin imlecin olduğu yerde görünür.";
 "Hold or double-tap" = "Basılı tut ya da iki kez bas";
 "Hold" = "Basılı tut";
 "How often you use each feature, never your words or audio." = "Her özelliği ne sıklıkta kullandığınız; sözleriniz veya sesiniz asla.";
@@ -174,7 +170,6 @@
 "Left Control" = "Sol Kontrol";
 "Left Option" = "Sol Option";
 "Left Shift" = "Sol Shift";
-"Let go" = "Bırakın";
 "License key" = "Lisans anahtarı";
 "License" = "Lisans";
 "Licensed to %@. Thank you!" = "Lisans sahibi: %@. Teşekkürler!";
@@ -220,9 +215,8 @@
 "Off" = "Kapalı";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "Bu adresteki sunucuda Ollama, LM Studio, llama.cpp, MLX veya Jan; metin yalnızca oraya gider.";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on this Mac; the text never leaves it." = "Bu Mac’te Ollama, LM Studio, llama.cpp, MLX veya Jan; metin Mac’ten hiç çıkmaz.";
-"On macOS 27, it's under Device Control and Data Access." = "macOS 27’de bu ayar “Aygıt Denetimi ve Veri Erişimi” bölümündedir.";
+"On macOS 27, Accessibility is under Device Control and Data Access." = "macOS 27’de Erişilebilirlik, “Aygıt Denetimi ve Veri Erişimi” bölümündedir.";
 "On-device dictation for macOS with AI cleanup." = "macOS için aygıt üzerinde dikte ve YZ ile düzeltme.";
-"Open System Settings" = "Sistem Ayarları’nı Aç";
 "Open Translator" = "Çevirmeni Aç";
 "Open Waft again to get to Settings." = "Ayarlar’a ulaşmak için Waft’ı yeniden açın.";
 "Open at login" = "Oturum açıldığında aç";
@@ -330,7 +324,6 @@
 "Space" = "Boşluk";
 "Speak %@ to get %@, and %@ to get %@." = "%@ konuşursanız %@, %@ konuşursanız %@ yazılır.";
 "Speak any of %lld languages and get another, one way or both." = "%lld dilden birini konuşun, metni başka bir dilde alın; tek yönlü ya da iki yönlü.";
-"Speak" = "Konuşun";
 "Speech model failed" = "Konuşma modeli hatası";
 "Speech model failed: %@" = "Konuşma modeli hatası: %@";
 "Speech model ready" = "Konuşma modeli hazır";
@@ -343,8 +336,7 @@
 "System default" = "Sistem saptanmışı";
 "Talk while holding the key" = "Tuşu basılı tutarken konuşun";
 "Tap %@ to dictate" = "Dikte için %@ tuşuna basın";
-"Tap %@" = "%@ tuşuna basın";
-"Tap again" = "Yeniden basın";
+"Tap %@, speak, and tap it again. The text appears at the cursor." = "%@ tuşuna basın, konuşun ve yeniden basın. Metin imlecin olduğu yerde görünür.";
 "Tap to start and stop" = "Başlatmak ve durdurmak için basın";
 "Tap" = "Basıp bırak";
 "Term" = "Terim";
@@ -376,7 +368,6 @@
 "The speech model isn't available. Retry from the menu." = "Konuşma modeli kullanılamıyor. Menüden yeniden deneyin.";
 "The speech model isn't loaded." = "Konuşma modeli yüklü değil.";
 "The speech model isn't ready yet." = "Konuşma modeli henüz hazır değil.";
-"The text appears at the cursor." = "Metin imlecin olduğu yerde görünür.";
 "The translator and the shortcut that translates selected text." = "Çevirmen ve seçili metni çeviren kestirme.";
 "The translator is part of Waft+" = "Çevirmen bir Waft+ özelliğidir";
 "The translator needs a %@ API key." = "Çevirmen için %@ API anahtarı gerekir.";
@@ -439,13 +430,11 @@
 "Waft is listening" = "Waft dinliyor";
 "Waft keeps no dictations while Keep history is off." = "“Geçmişi sakla” kapalıyken Waft dikte saklamaz.";
 "Waft listens for these languages." = "Waft bu dilleri tanır.";
-"Waft listens only while you dictate, and the audio stays on your Mac." = "Waft yalnızca siz dikte ederken dinler ve ses Mac’inizde kalır.";
+"Waft lives here" = "Waft burada";
 "Waft lives in the menu bar. %@ switches to the next mode." = "Waft menü çubuğunda bulunur. %@ ile sonraki moda geçersiniz.";
 "Waft lives in the menu bar." = "Waft menü çubuğunda bulunur.";
 "Waft needs both to type for you." = "Waft’ın sizin yerinize yazabilmesi için ikisi de gerekir.";
-"Waft needs it to notice the key and paste your text. Turn on Waft in the list that opens." = "Waft’ın tuşu algılaması ve metninizi yapıştırması için bu izin gerekir. Açılan listede Waft’ı açın.";
 "Waft records up to %lld minutes at a time." = "Waft bir seferde en fazla %lld dakika kayıt yapar.";
-"Waft starts listening." = "Waft dinlemeye başlar.";
 "Waft writes" = "Waft’ın yazdığı";
 "Waft" = "Waft";
 "Waft+ feature" = "Waft+ özelliği";
@@ -476,7 +465,6 @@
 "Your mode" = "Modunuz";
 "Your modes" = "Modlarınız";
 "Your own modes" = "Kendi modlarınız";
-"Your speech is recognized on this Mac." = "Konuşmanız bu Mac’te tanınır.";
 "Your words appear here" = "Sözcükleriniz burada görünür";
 "Your words, audio, dictionary, and the names of apps and files." = "Sözleriniz, sesiniz, sözlüğünüz ve uygulama ile dosya adları.";
 "add your %@ API key in Settings › AI Models" = "Ayarlar › YZ Modelleri bölümünde %@ API anahtarınızı ekleyin";

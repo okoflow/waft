@@ -41,9 +41,6 @@
 "All Languages" = "모든 언어";
 "All languages" = "모든 언어";
 "All time" = "전체 기간";
-"Allow Accessibility access" = "손쉬운 사용 접근 허용";
-"Allow Access…" = "접근 허용…";
-"Allow microphone access" = "마이크 접근 허용";
 "Allowed" = "허용됨";
 "Allow…" = "허용…";
 "Anonymous usage data shows which features to work on next." = "익명 사용 데이터는 다음에 어떤 기능을 개선할지 알려 줍니다.";
@@ -106,7 +103,6 @@
 "Detect language" = "언어 감지";
 "Detect" = "찾기";
 "Development build" = "개발 빌드";
-"Dictate in any app instead of typing." = "어떤 앱에서든 타이핑 대신 받아쓰기로 입력하세요.";
 "Dictation is free forever. The AI features are part of Waft+: free for %lld days, then %@ once." = "받아쓰기는 계속 무료입니다. AI 기능은 Waft+에 포함되며, %lld일 동안 무료이고 그 후에는 %@ 1회 결제입니다.";
 "Dictation key" = "받아쓰기 키";
 "Dictation" = "받아쓰기";
@@ -151,7 +147,7 @@
 "Help improve Waft" = "Waft 개선에 참여";
 "History" = "기록";
 "Hold %@ to dictate" = "%@ 키를 길게 눌러 받아쓰기";
-"Hold %@" = "%@ 키 길게 누르기";
+"Hold %@, speak, and let go. The text appears at the cursor." = "%@ 키를 길게 누른 채 말하고 손을 떼세요. 커서 위치에 텍스트가 입력됩니다.";
 "Hold or double-tap" = "길게 또는 두 번 누르기";
 "Hold" = "길게 누르기";
 "How often you use each feature, never your words or audio." = "각 기능의 사용 횟수만 보내며, 말한 내용이나 오디오는 보내지 않습니다.";
@@ -174,7 +170,6 @@
 "Left Control" = "왼쪽 Control";
 "Left Option" = "왼쪽 Option";
 "Left Shift" = "왼쪽 Shift";
-"Let go" = "키에서 손 떼기";
 "License key" = "라이선스 키";
 "License" = "라이선스";
 "Licensed to %@. Thank you!" = "라이선스 사용자: %@. 구입해 주셔서 감사합니다!";
@@ -220,9 +215,8 @@
 "Off" = "끔";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "이 주소에 있는 서버의 Ollama, LM Studio, llama.cpp, MLX 또는 Jan을 사용하며, 텍스트는 그 서버로만 전송됩니다.";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on this Mac; the text never leaves it." = "이 Mac의 Ollama, LM Studio, llama.cpp, MLX 또는 Jan을 사용하며, 텍스트가 Mac 밖으로 나가지 않습니다.";
-"On macOS 27, it's under Device Control and Data Access." = "macOS 27에서는 ‘기기 제어 및 데이터 접근’에 있습니다.";
+"On macOS 27, Accessibility is under Device Control and Data Access." = "macOS 27에서는 손쉬운 사용이 ‘기기 제어 및 데이터 접근’에 있습니다.";
 "On-device dictation for macOS with AI cleanup." = "AI로 문장을 다듬는 macOS용 온디바이스 받아쓰기.";
-"Open System Settings" = "시스템 설정 열기";
 "Open Translator" = "번역기 열기";
 "Open Waft again to get to Settings." = "설정을 열려면 Waft를 다시 여세요.";
 "Open at login" = "로그인 시 열기";
@@ -330,7 +324,6 @@
 "Space" = "스페이스";
 "Speak %@ to get %@, and %@ to get %@." = "%1$@로 말하면 %2$@로, %3$@로 말하면 %4$@로 번역됩니다.";
 "Speak any of %lld languages and get another, one way or both." = "%lld개 언어 중 어느 언어로 말해도 다른 언어로 번역되며, 단방향과 양방향 모두 가능합니다.";
-"Speak" = "말하기";
 "Speech model failed" = "음성 인식 모델 오류";
 "Speech model failed: %@" = "음성 인식 모델 오류: %@";
 "Speech model ready" = "음성 인식 모델 준비됨";
@@ -343,8 +336,7 @@
 "System default" = "시스템 기본";
 "Talk while holding the key" = "키를 누르고 있는 동안 말하기";
 "Tap %@ to dictate" = "%@ 키를 눌러 받아쓰기";
-"Tap %@" = "%@ 키 누르기";
-"Tap again" = "다시 누르기";
+"Tap %@, speak, and tap it again. The text appears at the cursor." = "%@ 키를 누르고 말한 다음 다시 누르세요. 커서 위치에 텍스트가 입력됩니다.";
 "Tap to start and stop" = "눌러서 시작하고 다시 눌러 끝내기";
 "Tap" = "한 번 누르기";
 "Term" = "용어";
@@ -376,7 +368,6 @@
 "The speech model isn't available. Retry from the menu." = "음성 인식 모델을 사용할 수 없습니다. 메뉴에서 다시 시도하세요.";
 "The speech model isn't loaded." = "음성 인식 모델이 로드되지 않았습니다.";
 "The speech model isn't ready yet." = "음성 인식 모델이 아직 준비되지 않았습니다.";
-"The text appears at the cursor." = "커서 위치에 텍스트가 입력됩니다.";
 "The translator and the shortcut that translates selected text." = "번역기와 선택한 텍스트를 번역하는 단축키입니다.";
 "The translator is part of Waft+" = "번역기는 Waft+ 기능입니다";
 "The translator needs a %@ API key." = "번역기에는 %@ API 키가 필요합니다.";
@@ -439,13 +430,11 @@
 "Waft is listening" = "Waft가 듣는 중";
 "Waft keeps no dictations while Keep history is off." = "‘기록 보관’이 꺼져 있는 동안에는 Waft가 받아쓰기를 보관하지 않습니다.";
 "Waft listens for these languages." = "Waft는 다음 언어를 인식합니다.";
-"Waft listens only while you dictate, and the audio stays on your Mac." = "Waft는 받아쓰는 동안에만 들으며, 오디오는 Mac 밖으로 나가지 않습니다.";
+"Waft lives here" = "Waft는 여기에 있습니다";
 "Waft lives in the menu bar. %@ switches to the next mode." = "Waft는 메뉴 막대에 있습니다. %@ 키를 누르면 다음 모드로 전환됩니다.";
 "Waft lives in the menu bar." = "Waft는 메뉴 막대에 있습니다.";
 "Waft needs both to type for you." = "Waft가 대신 입력하려면 두 권한이 모두 필요합니다.";
-"Waft needs it to notice the key and paste your text. Turn on Waft in the list that opens." = "Waft가 키를 감지하고 텍스트를 붙여넣으려면 이 권한이 필요합니다. 열리는 목록에서 Waft를 켜세요.";
 "Waft records up to %lld minutes at a time." = "Waft는 한 번에 최대 %lld분까지 녹음합니다.";
-"Waft starts listening." = "Waft가 듣기 시작합니다.";
 "Waft writes" = "Waft가 쓴 내용";
 "Waft" = "Waft";
 "Waft+ feature" = "Waft+ 기능";
@@ -476,7 +465,6 @@
 "Your mode" = "나만의 모드";
 "Your modes" = "나만의 모드";
 "Your own modes" = "나만의 모드";
-"Your speech is recognized on this Mac." = "음성은 이 Mac에서 인식됩니다.";
 "Your words appear here" = "여기에 말한 내용이 나타납니다";
 "Your words, audio, dictionary, and the names of apps and files." = "말한 내용, 오디오, 사전, 앱 및 파일 이름.";
 "add your %@ API key in Settings › AI Models" = "설정 › AI 모델에서 %@ API 키를 추가하세요";

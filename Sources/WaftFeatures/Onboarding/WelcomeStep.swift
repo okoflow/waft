@@ -2,27 +2,60 @@ import SwiftUI
 import WaftCore
 
 struct WelcomeStep: View {
-    let keyTitle: String
-    let start: DictationStart
+    private static let groupsUnderDeviceControl = ProcessInfo.processInfo.isOperatingSystemAtLeast(
+        OperatingSystemVersion(majorVersion: 27, minorVersion: 0, patchVersion: 0),
+    )
 
-    private var pressTitle: LocalizedStringKey {
-        start == .tap ? "Tap \(keyTitle)" : "Hold \(keyTitle)"
+    let model: AppModel
+
+    private var message: LocalizedStringKey {
+        let key = model.settings.settings.pushToTalkKey.title
+
+        return switch model.settings.settings.dictationStart {
+        case .hold, .holdOrDoubleTap: "Hold \(key), speak, and let go. The text appears at the cursor."
+        case .tap: "Tap \(key), speak, and tap it again. The text appears at the cursor."
+        }
     }
 
-    private var releaseTitle: LocalizedStringKey {
-        start == .tap ? "Tap again" : "Let go"
+    private var speechModelStatus: String {
+        let state = model.speechModelController.state
+        guard state.isReady else { return state.statusText }
+
+        return String(localized: "Speech model ready")
     }
 
     var body: some View {
-        OnboardingStep(title: "Welcome to Waft", message: "Dictate in any app instead of typing.") {
-            AppIcon(size: Metrics.pageIconSize)
+        OnboardingStep(title: "Welcome to Waft", message: message) {
+            AppIcon(size: Metrics.heroTileSize)
         } content: {
-            SettingsCard {
-                TileRow(symbolName: "keyboard", tint: .gray, title: pressTitle, detail: "Waft starts listening.")
-                RowDivider()
-                TileRow(symbolName: "waveform", tint: .red, title: "Speak", detail: "Your speech is recognized on this Mac.")
-                RowDivider()
-                TileRow(symbolName: "text.cursor", tint: .blue, title: releaseTitle, detail: "The text appears at the cursor.")
+            VStack(spacing: Metrics.groupSpacing) {
+                SettingsCard {
+                    PermissionRow(
+                        permission: .microphone,
+                        monitor: model.permissions,
+                        description: .verbatim(Permission.microphone.purpose),
+                    )
+                    RowDivider()
+                    PermissionRow(
+                        permission: .accessibility,
+                        monitor: model.permissions,
+                        description: .verbatim(Permission.accessibility.purpose),
+                    )
+                }
+
+                if Self.groupsUnderDeviceControl {
+                    Text("On macOS 27, Accessibility is under Device Control and Data Access.")
+                        .detailText()
+                }
+
+                HStack(spacing: Metrics.controlSpacing) {
+                    Text(speechModelStatus)
+                        .detailText()
+
+                    if model.speechModelController.state.canRetry {
+                        Button("Retry") { model.speechModelController.retry() }
+                    }
+                }
             }
         }
     }

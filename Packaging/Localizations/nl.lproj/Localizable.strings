@@ -41,9 +41,6 @@
 "All Languages" = "Alle talen";
 "All languages" = "Alle talen";
 "All time" = "Totaal";
-"Allow Accessibility access" = "Geef toegang tot Toegankelijkheid";
-"Allow Access…" = "Geef toegang…";
-"Allow microphone access" = "Geef toegang tot de microfoon";
 "Allowed" = "Toegestaan";
 "Allow…" = "Sta toe…";
 "Anonymous usage data shows which features to work on next." = "Anonieme gebruiksgegevens laten zien waaraan we hierna moeten werken.";
@@ -106,7 +103,6 @@
 "Detect language" = "Detecteer taal";
 "Detect" = "Detecteer";
 "Development build" = "Ontwikkelversie";
-"Dictate in any app instead of typing." = "Dicteer in elke app in plaats van te typen.";
 "Dictation is free forever. The AI features are part of Waft+: free for %lld days, then %@ once." = "Dicteren blijft altijd gratis. De AI-functies horen bij Waft+: %lld dagen gratis, daarna eenmalig %@.";
 "Dictation key" = "Dicteertoets";
 "Dictation" = "Dicteren";
@@ -151,7 +147,7 @@
 "Help improve Waft" = "Help Waft te verbeteren";
 "History" = "Geschiedenis";
 "Hold %@ to dictate" = "Houd %@ ingedrukt om te dicteren";
-"Hold %@" = "Houd %@ ingedrukt";
+"Hold %@, speak, and let go. The text appears at the cursor." = "Houd %@ ingedrukt, spreek en laat los. De tekst verschijnt bij de cursor.";
 "Hold or double-tap" = "Ingedrukt houden of tweemaal drukken";
 "Hold" = "Ingedrukt houden";
 "How often you use each feature, never your words or audio." = "Hoe vaak je elke functie gebruikt, nooit je woorden of audio.";
@@ -174,7 +170,6 @@
 "Left Control" = "Linker Control";
 "Left Option" = "Linker Option";
 "Left Shift" = "Linker Shift";
-"Let go" = "Laat los";
 "License key" = "Licentiesleutel";
 "License" = "Licentie";
 "Licensed to %@. Thank you!" = "Licentie op naam van %@. Bedankt!";
@@ -220,9 +215,8 @@
 "Off" = "Uit";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "Ollama, LM Studio, llama.cpp, MLX of Jan op de server op dit adres; de tekst gaat alleen daarheen.";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on this Mac; the text never leaves it." = "Ollama, LM Studio, llama.cpp, MLX of Jan op deze Mac; de tekst verlaat je Mac nooit.";
-"On macOS 27, it's under Device Control and Data Access." = "In macOS 27 staat dit onder ‘Apparaatbeheer en gegevenstoegang’.";
+"On macOS 27, Accessibility is under Device Control and Data Access." = "In macOS 27 staat Toegankelijkheid onder ‘Apparaatbeheer en gegevenstoegang’.";
 "On-device dictation for macOS with AI cleanup." = "Lokaal dicteren voor macOS met AI-opschoning.";
-"Open System Settings" = "Open Systeeminstellingen";
 "Open Translator" = "Open vertaler";
 "Open Waft again to get to Settings." = "Open Waft opnieuw om naar Instellingen te gaan.";
 "Open at login" = "Open bij inloggen";
@@ -330,7 +324,6 @@
 "Space" = "Spatie";
 "Speak %@ to get %@, and %@ to get %@." = "Spreek %@ voor tekst in het %@ en %@ voor tekst in het %@.";
 "Speak any of %lld languages and get another, one way or both." = "Spreek een van de %lld talen en krijg een andere, in één of beide richtingen.";
-"Speak" = "Spreek";
 "Speech model failed" = "Fout in spraakmodel";
 "Speech model failed: %@" = "Fout in spraakmodel: %@";
 "Speech model ready" = "Spraakmodel gereed";
@@ -343,8 +336,7 @@
 "System default" = "Systeemstandaard";
 "Talk while holding the key" = "Spreek terwijl je de toets ingedrukt houdt";
 "Tap %@ to dictate" = "Druk op %@ om te dicteren";
-"Tap %@" = "Druk op %@";
-"Tap again" = "Druk nogmaals";
+"Tap %@, speak, and tap it again. The text appears at the cursor." = "Druk op %@, spreek en druk nogmaals. De tekst verschijnt bij de cursor.";
 "Tap to start and stop" = "Druk om te starten en te stoppen";
 "Tap" = "Kort drukken";
 "Term" = "Term";
@@ -376,7 +368,6 @@
 "The speech model isn't available. Retry from the menu." = "Het spraakmodel is niet beschikbaar. Probeer het opnieuw via het menu.";
 "The speech model isn't loaded." = "Het spraakmodel is niet geladen.";
 "The speech model isn't ready yet." = "Het spraakmodel is nog niet gereed.";
-"The text appears at the cursor." = "De tekst verschijnt bij de cursor.";
 "The translator and the shortcut that translates selected text." = "De vertaler en de toetscombinatie die geselecteerde tekst vertaalt.";
 "The translator is part of Waft+" = "De vertaler hoort bij Waft+";
 "The translator needs a %@ API key." = "De vertaler heeft een API-sleutel van %@ nodig.";
@@ -439,13 +430,11 @@
 "Waft is listening" = "Waft luistert";
 "Waft keeps no dictations while Keep history is off." = "Waft bewaart geen dictaten zolang ‘Bewaar geschiedenis’ uit staat.";
 "Waft listens for these languages." = "Waft herkent deze talen.";
-"Waft listens only while you dictate, and the audio stays on your Mac." = "Waft luistert alleen terwijl je dicteert, en de audio blijft op je Mac.";
+"Waft lives here" = "Waft staat hier";
 "Waft lives in the menu bar. %@ switches to the next mode." = "Waft staat in de menubalk. %@ schakelt naar de volgende modus.";
 "Waft lives in the menu bar." = "Waft staat in de menubalk.";
 "Waft needs both to type for you." = "Waft heeft beide nodig om voor je te typen.";
-"Waft needs it to notice the key and paste your text. Turn on Waft in the list that opens." = "Waft heeft dit nodig om de toets te herkennen en je tekst te plakken. Zet Waft aan in de lijst die verschijnt.";
 "Waft records up to %lld minutes at a time." = "Waft neemt maximaal %lld minuten per keer op.";
-"Waft starts listening." = "Waft begint te luisteren.";
 "Waft writes" = "Waft schrijft";
 "Waft" = "Waft";
 "Waft+ feature" = "Functie van Waft+";
@@ -476,7 +465,6 @@
 "Your mode" = "Eigen modus";
 "Your modes" = "Eigen modi";
 "Your own modes" = "Eigen modi";
-"Your speech is recognized on this Mac." = "Je spraak wordt op deze Mac herkend.";
 "Your words appear here" = "Je woorden verschijnen hier";
 "Your words, audio, dictionary, and the names of apps and files." = "Je woorden, audio, woordenboek en de namen van apps en bestanden.";
 "add your %@ API key in Settings › AI Models" = "voeg je API-sleutel van %@ toe in Instellingen › AI-modellen";

@@ -1,5 +1,4 @@
 import SwiftUI
-import WaftCore
 
 struct OnboardingView: View {
     private static let topInset: CGFloat = 56
@@ -28,11 +27,7 @@ struct OnboardingView: View {
     private var step: some View {
         switch model.onboarding.step {
         case .welcome:
-            WelcomeStep(keyTitle: model.settings.settings.pushToTalkKey.title, start: model.settings.settings.dictationStart)
-        case .microphone:
-            PermissionStep(permission: .microphone, monitor: model.permissions)
-        case .accessibility:
-            PermissionStep(permission: .accessibility, monitor: model.permissions)
+            WelcomeStep(model: model)
         case .practice:
             PracticeStep(model: model)
         case .usage:
@@ -49,12 +44,10 @@ private struct OnboardingFooter: View {
     let onboarding: OnboardingModel
 
     private var primaryTitle: LocalizedStringKey {
-        switch (onboarding.pendingStatus, onboarding.step) {
-        case (.denied, _): "Open System Settings"
-        case (.notDetermined, _): "Allow Access…"
-        case (_, .welcome): "Get Started"
-        case (_, .microphone), (_, .accessibility), (_, .practice), (_, .usage): "Continue"
-        case (_, .done): "Done"
+        switch onboarding.step {
+        case .welcome: "Get Started"
+        case .practice, .usage: "Continue"
+        case .done: "Done"
         }
     }
 
@@ -85,11 +78,10 @@ private struct OnboardingFooter: View {
             Button("Don't Share") { onboarding.answerUsage(shares: false) }
             Button("Share") { onboarding.answerUsage(shares: true) }
         } else {
-            Button(primaryTitle) {
-                Task { await onboarding.proceed() }
-            }
-            .buttonStyle(PushButtonStyle(isProminent: true))
-            .keyboardShortcut(.defaultAction)
+            Button(primaryTitle) { onboarding.proceed() }
+                .buttonStyle(PushButtonStyle(isProminent: true))
+                .disabled(!onboarding.canProceed)
+                .keyboardShortcut(.defaultAction)
         }
     }
 }
