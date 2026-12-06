@@ -20,7 +20,6 @@
 "A soft chime when recording starts and stops." = "録音の開始時と終了時にやわらかなチャイムが鳴ります。";
 "AI Model" = "AIモデル";
 "AI model" = "AIモデル";
-"AI modes keep the model chosen in AI Model." = "AIAIモデルは、「AIモデル」で選択したモデルをそのまま使用します。";
 "AI modes need Waft+" = "AIモードにはWaft+が必要です";
 "AI modes need a %@ API key." = "AIモードには%@のAPIキーが必要です。";
 "AI modes need a local server and model." = "AIモードにはローカルサーバとモデルが必要です。";
@@ -53,6 +52,7 @@
 "Back" = "戻る";
 "Both lists are saved as a JSON file you can edit." = "どちらのリストも、編集できるJSONファイルとして保存されます。";
 "Bought Waft+? Paste the key from your license email." = "Waft+を購入済みの場合は、ライセンスメールに記載されたキーをペーストしてください。";
+"Built-in modes, your modes, and a mode for each app" = "標準のモード、自分のモード、アプリごとのモード";
 "Buy for %@" = "%@で購入";
 "Cancel" = "キャンセル";
 "Change it anytime in Settings › General." = "「設定」›「一般」でいつでも変更できます。";
@@ -66,6 +66,7 @@
 "Choose Retry Last Dictation in the Waft menu." = "Waftメニューで「直前の音声入力を再試行」を選択してください。";
 "Choose" = "選択";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "自分のキーで使うClaudeやOpenAI、またはMac上のローカルモデル。";
+"Claude, OpenAI, or a local server, the key, and the instructions" = "Claude、OpenAI、またはローカルサーバ、キー、指示";
 "Clean and Formal" = "「清書」と「フォーマル」";
 "Clean" = "清書";
 "Clean, Formal, and Translate need an AI model." = "「清書」、「フォーマル」、「翻訳」にはAIモデルが必要です。";
@@ -140,6 +141,7 @@
 "General" = "一般";
 "Get Started" = "始める";
 "Get an API key" = "APIキーを取得";
+"Guide" = "ガイド";
 "Hands-free" = "ハンズフリー";
 "Heard as" = "聞き間違い";
 "Help improve Waft" = "Waftの改善に協力";
@@ -177,6 +179,7 @@
 "Listening…" = "聞き取り中…";
 "Local server" = "ローカルサーバ";
 "Locked" = "ロック中";
+"Login, the menu bar, permissions, and updates" = "ログイン、メニューバー、アクセス許可、アップデート";
 "Lower other sounds while recording" = "録音中はほかのサウンドを小さくする";
 "MP3, M4A, WAV, MP4, MOV, and more" = "MP3、M4A、WAV、MP4、MOVなど";
 "Make modes with your own instructions, or tune the built-in ones." = "自分の指示でモードを作ったり、標準のモードを調整したりできます。";
@@ -191,6 +194,7 @@
 "More" = "その他";
 "Name" = "名前";
 "Names and words that come out wrong." = "正しく認識されない名前や単語を登録します。";
+"Names, words, and snippets" = "名前、単語、定型文";
 "New Mode" = "新規モード";
 "Next mode: %@" = "次のモード：%@";
 "Next page" = "次のページ";
@@ -319,11 +323,11 @@
 "Space" = "スペース";
 "Speak %@ to get %@, and %@ to get %@." = "%1$@で話すと%2$@に、%3$@で話すと%4$@に翻訳されます。";
 "Speak any of %lld languages and get another, one way or both." = "%lld言語のいずれかで話すと別の言語に翻訳されます。一方向にも双方向にも対応します。";
-"Speech Model" = "音声認識モデル";
 "Speech model failed" = "音声認識モデルのエラー";
 "Speech model failed: %@" = "音声認識モデルのエラー：%@";
 "Speech model ready" = "音声認識モデルの準備完了";
 "Speech model" = "音声認識モデル";
+"Speech" = "音声";
 "Spoken language" = "話す言語";
 "Step %lld of %lld" = "ステップ%lld（全%lldステップ）";
 "Suggested" = "候補";
@@ -348,8 +352,10 @@
 "That shortcut is already used for “%@”. Choose another one." = "そのショートカットはすでに「%@」に使用されています。別のショートカットを選択してください。";
 "The chosen microphone can't be used." = "選択したマイクを使用できません。";
 "The file has no sound to transcribe." = "このファイルには文字起こしできるオーディオがありません。";
+"The key, how to start, the microphone, and sounds" = "キー、開始方法、マイク、サウンド";
 "The languages you chose in Settings › Dictation." = "「設定」›「音声入力」で選択した言語です。";
-"The local server's model, chosen in AI Model." = "「AIモデル」で選択した、ローカルサーバのモデルです。";
+"The languages you speak and the speech model" = "話す言語と音声認識モデル";
+"The local server's model, chosen above." = "ローカルサーバのモデル(上で選択)。";
 "The microphone didn't start." = "マイクを起動できませんでした。";
 "The microphone has no input channels." = "マイクに入力チャンネルがありません。";
 "The microphone stopped after an audio device changed." = "オーディオデバイスが変わったため、マイクが停止しました。";
@@ -365,9 +371,11 @@
 "The speech model isn't loaded." = "音声認識モデルが読み込まれていません。";
 "The speech model isn't ready yet." = "音声認識モデルの準備がまだできていません。";
 "The translator and the shortcut that translates selected text." = "翻訳ツールと、選択したテキストを翻訳するショートカットです。";
+"The translator can use its own model." = "翻訳ツールは別のモデルを使えます。";
 "The translator is part of Waft+" = "翻訳ツールはWaft+の機能です";
 "The translator needs a %@ API key." = "翻訳ツールには%@のAPIキーが必要です。";
 "The translator needs a local server and model." = "翻訳ツールにはローカルサーバとモデルが必要です。";
+"The trial, the license, and what Waft+ adds" = "無料体験、ライセンス、Waft+で使える機能";
 "There's no speech in this file." = "このファイルには話し声が含まれていません。";
 "These apps get their own mode." = "これらのアプリには個別のモードが適用されます。";
 "They work in any app." = "どのアプリでも使えます。";
@@ -446,6 +454,8 @@
 "When off, Waft copies the text and you paste it yourself." = "オフにすると、Waftはテキストをコピーするだけになり、ペーストは手動で行います。";
 "When the speech model is ready, click the box, hold %@, and say “Hello, Waft”." = "音声認識モデルの準備ができたら、入力欄をクリックし、%@キーを押したまま「こんにちは、Waft」と話してください。";
 "When the speech model is ready, click the box, tap %@, say “Hello, Waft”, and tap it again." = "音声認識モデルの準備ができたら、入力欄をクリックし、%@キーを押して「こんにちは、Waft」と話してから、もう一度押してください。";
+"Where everything is" = "設定の場所";
+"Which languages to translate into, and the translator's shortcuts" = "翻訳先の言語と翻訳ツールのショートカット";
 "Whisper runs on this Mac, so audio never leaves it." = "WhisperはこのMac上で動作するため、音声がMacの外に出ることはありません。";
 "Without AI" = "AIなし";
 "Words dictated each day for the last %lld days" = "過去%lld日間に音声入力した日ごとの単語数";
@@ -457,6 +467,7 @@
 "You're all set" = "準備ができました";
 "Your changes to these instructions are deleted." = "この指示への変更は削除されます。";
 "Your choice" = "あなたの選択";
+"Your dictations and statistics" = "音声入力の履歴と統計";
 "Your free trial has ended." = "無料トライアルは終了しました。";
 "Your mode" = "自分のモード";
 "Your modes" = "自分のモード";

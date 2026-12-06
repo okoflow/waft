@@ -52,6 +52,8 @@ struct ModesSettingsPane: View {
         }
         .motion(Motion.layout, value: settings.settings.customModes)
 
+        AppModesSection(settings: settings, pro: pro, state: state)
+
         SettingsSection("Shortcut", subtitle: "It works in any app.") {
             ShortcutRow(action: .modeCycle, settings: settings, shortcuts: shortcuts, recorder: shortcutRecorder)
         }

@@ -23,13 +23,15 @@ struct SettingsPaneView: View {
     @ViewBuilder
     private var content: some View {
         switch state.selection {
+        case .guide:
+            GuideSettingsPane(state: state)
+
         case .dictation:
             DictationSettingsPane(settings: model.settings, keyRecorder: model.keyRecorder)
 
-        case .languages:
-            LanguagesSettingsPane(settings: model.settings)
+        case .speech:
+            LanguagesSection(settings: model.settings)
 
-        case .speechModel:
             SpeechModelSection(settings: model.settings, controller: model.speechModelController, pro: model.pro, state: state)
 
         case .dictionary:
@@ -44,9 +46,6 @@ struct SettingsPaneView: View {
                 pro: model.pro,
                 state: state,
             )
-
-        case .apps:
-            AppsSettingsPane(settings: model.settings, pro: model.pro, state: state)
 
         case .aiModel:
             AIModelSettingsPane(model: model, state: state)

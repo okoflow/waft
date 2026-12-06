@@ -20,7 +20,6 @@
 "A soft chime when recording starts and stops." = "A soft chime when recording starts and stops.";
 "AI Model" = "AI Model";
 "AI model" = "AI model";
-"AI modes keep the model chosen in AI Model." = "AI modes keep the model chosen in AI Model.";
 "AI modes need Waft+" = "AI modes need Waft+";
 "AI modes need a %@ API key." = "AI modes need a %@ API key.";
 "AI modes need a local server and model." = "AI modes need a local server and model.";
@@ -53,6 +52,7 @@
 "Back" = "Back";
 "Both lists are saved as a JSON file you can edit." = "Both lists are saved as a JSON file you can edit.";
 "Bought Waft+? Paste the key from your license email." = "Bought Waft+? Paste the key from your license email.";
+"Built-in modes, your modes, and a mode for each app" = "Built-in modes, your modes, and a mode for each app";
 "Buy for %@" = "Buy for %@";
 "Cancel" = "Cancel";
 "Change it anytime in Settings › General." = "Change it anytime in Settings › General.";
@@ -66,6 +66,7 @@
 "Choose Retry Last Dictation in the Waft menu." = "Choose Retry Last Dictation in the Waft menu.";
 "Choose" = "Choose";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude or OpenAI with your own key, or a local model on your Mac.";
+"Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI, or a local server, the key, and the instructions";
 "Clean and Formal" = "Clean and Formal";
 "Clean" = "Clean";
 "Clean, Formal, and Translate need an AI model." = "Clean, Formal, and Translate need an AI model.";
@@ -140,6 +141,7 @@
 "General" = "General";
 "Get Started" = "Get Started";
 "Get an API key" = "Get an API key";
+"Guide" = "Guide";
 "Hands-free" = "Hands-free";
 "Heard as" = "Heard as";
 "Help improve Waft" = "Help improve Waft";
@@ -177,6 +179,7 @@
 "Listening…" = "Listening…";
 "Local server" = "Local server";
 "Locked" = "Locked";
+"Login, the menu bar, permissions, and updates" = "Login, the menu bar, permissions, and updates";
 "Lower other sounds while recording" = "Lower other sounds while recording";
 "MP3, M4A, WAV, MP4, MOV, and more" = "MP3, M4A, WAV, MP4, MOV, and more";
 "Make modes with your own instructions, or tune the built-in ones." = "Make modes with your own instructions, or tune the built-in ones.";
@@ -191,6 +194,7 @@
 "More" = "More";
 "Name" = "Name";
 "Names and words that come out wrong." = "Names and words that come out wrong.";
+"Names, words, and snippets" = "Names, words, and snippets";
 "New Mode" = "New Mode";
 "Next mode: %@" = "Next mode: %@";
 "Next page" = "Next page";
@@ -319,11 +323,11 @@
 "Space" = "Space";
 "Speak %@ to get %@, and %@ to get %@." = "Speak %@ to get %@, and %@ to get %@.";
 "Speak any of %lld languages and get another, one way or both." = "Speak any of %lld languages and get another, one way or both.";
-"Speech Model" = "Speech Model";
 "Speech model failed" = "Speech model failed";
 "Speech model failed: %@" = "Speech model failed: %@";
 "Speech model ready" = "Speech model ready";
 "Speech model" = "Speech model";
+"Speech" = "Speech";
 "Spoken language" = "Spoken language";
 "Step %lld of %lld" = "Step %lld of %lld";
 "Suggested" = "Suggested";
@@ -348,8 +352,10 @@
 "That shortcut is already used for “%@”. Choose another one." = "That shortcut is already used for “%@”. Choose another one.";
 "The chosen microphone can't be used." = "The chosen microphone can't be used.";
 "The file has no sound to transcribe." = "The file has no sound to transcribe.";
+"The key, how to start, the microphone, and sounds" = "The key, how to start, the microphone, and sounds";
 "The languages you chose in Settings › Dictation." = "The languages you chose in Settings › Dictation.";
-"The local server's model, chosen in AI Model." = "The local server's model, chosen in AI Model.";
+"The languages you speak and the speech model" = "The languages you speak and the speech model";
+"The local server's model, chosen above." = "The local server's model, chosen above.";
 "The microphone didn't start." = "The microphone didn't start.";
 "The microphone has no input channels." = "The microphone has no input channels.";
 "The microphone stopped after an audio device changed." = "The microphone stopped after an audio device changed.";
@@ -365,9 +371,11 @@
 "The speech model isn't loaded." = "The speech model isn't loaded.";
 "The speech model isn't ready yet." = "The speech model isn't ready yet.";
 "The translator and the shortcut that translates selected text." = "The translator and the shortcut that translates selected text.";
+"The translator can use its own model." = "The translator can use its own model.";
 "The translator is part of Waft+" = "The translator is part of Waft+";
 "The translator needs a %@ API key." = "The translator needs a %@ API key.";
 "The translator needs a local server and model." = "The translator needs a local server and model.";
+"The trial, the license, and what Waft+ adds" = "The trial, the license, and what Waft+ adds";
 "There's no speech in this file." = "There's no speech in this file.";
 "These apps get their own mode." = "These apps get their own mode.";
 "They work in any app." = "They work in any app.";
@@ -446,6 +454,8 @@
 "When off, Waft copies the text and you paste it yourself." = "When off, Waft copies the text and you paste it yourself.";
 "When the speech model is ready, click the box, hold %@, and say “Hello, Waft”." = "When the speech model is ready, click the box, hold %@, and say “Hello, Waft”.";
 "When the speech model is ready, click the box, tap %@, say “Hello, Waft”, and tap it again." = "When the speech model is ready, click the box, tap %@, say “Hello, Waft”, and tap it again.";
+"Where everything is" = "Where everything is";
+"Which languages to translate into, and the translator's shortcuts" = "Which languages to translate into, and the translator's shortcuts";
 "Whisper runs on this Mac, so audio never leaves it." = "Whisper runs on this Mac, so audio never leaves it.";
 "Without AI" = "Without AI";
 "Words dictated each day for the last %lld days" = "Words dictated each day for the last %lld days";
@@ -457,6 +467,7 @@
 "You're all set" = "You're all set";
 "Your changes to these instructions are deleted." = "Your changes to these instructions are deleted.";
 "Your choice" = "Your choice";
+"Your dictations and statistics" = "Your dictations and statistics";
 "Your free trial has ended." = "Your free trial has ended.";
 "Your mode" = "Your mode";
 "Your modes" = "Your modes";

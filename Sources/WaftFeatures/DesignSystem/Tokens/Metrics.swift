@@ -23,6 +23,7 @@ enum Metrics {
     static let focusRingWidth: CGFloat = 3
     static let hitTargetOutset: CGFloat = 4
     static let tileSize: CGFloat = 24
+    static let guideTileSize: CGFloat = 30
     static let rowTileSize: CGFloat = 28
     static let heroTileSize: CGFloat = 72
     static let pageIconSize: CGFloat = 96

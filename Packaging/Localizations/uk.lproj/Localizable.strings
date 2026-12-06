@@ -20,7 +20,6 @@
 "A soft chime when recording starts and stops." = "Мʼякий дзвін на початку й наприкінці запису.";
 "AI Model" = "Модель ШІ";
 "AI model" = "Модель ШІ";
-"AI modes keep the model chosen in AI Model." = "Модель ШІ ШІ використовують модель, вибрану в розділі «Модель ШІ».";
 "AI modes need Waft+" = "для режимів ШІ потрібен Waft+";
 "AI modes need a %@ API key." = "Для режимів ШІ потрібен ключ API %@.";
 "AI modes need a local server and model." = "Для режимів ШІ потрібні локальний сервер і модель.";
@@ -53,6 +52,7 @@
 "Back" = "Назад";
 "Both lists are saved as a JSON file you can edit." = "Обидва списки зберігаються у файлі JSON, який можна редагувати.";
 "Bought Waft+? Paste the key from your license email." = "Уже придбали Waft+? Вставте ключ із листа з ліцензією.";
+"Built-in modes, your modes, and a mode for each app" = "Вбудовані режими, ваші режими та режим для кожної програми";
 "Buy for %@" = "Купити за %@";
 "Cancel" = "Скасувати";
 "Change it anytime in Settings › General." = "Це можна змінити будь-коли в Параметрах › Загальні.";
@@ -66,6 +66,7 @@
 "Choose Retry Last Dictation in the Waft menu." = "Виберіть «Повторити останнє диктування» в меню Waft.";
 "Choose" = "Вибрати";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude чи OpenAI з вашим ключем або локальна модель на вашому Mac.";
+"Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI або локальний сервер, ключ та інструкції";
 "Clean and Formal" = "«Чистовий» і «Діловий»";
 "Clean" = "Чистовий";
 "Clean, Formal, and Translate need an AI model." = "Для режимів «Чистовий», «Діловий» і «Переклад» потрібна модель ШІ.";
@@ -140,6 +141,7 @@
 "General" = "Загальні";
 "Get Started" = "Почати";
 "Get an API key" = "Отримати ключ API";
+"Guide" = "Огляд";
 "Hands-free" = "Без рук";
 "Heard as" = "Розпізнається як";
 "Help improve Waft" = "Допоможіть покращити Waft";
@@ -177,6 +179,7 @@
 "Listening…" = "Слухаю…";
 "Local server" = "Локальний сервер";
 "Locked" = "Заблоковано";
+"Login, the menu bar, permissions, and updates" = "Вхід, рядок меню, дозволи та оновлення";
 "Lower other sounds while recording" = "Приглушувати інші звуки під час запису";
 "MP3, M4A, WAV, MP4, MOV, and more" = "MP3, M4A, WAV, MP4, MOV та інші";
 "Make modes with your own instructions, or tune the built-in ones." = "Створюйте режими з власними інструкціями або налаштовуйте вбудовані.";
@@ -191,6 +194,7 @@
 "More" = "Більше";
 "Name" = "Назва";
 "Names and words that come out wrong." = "Імена й слова, які розпізнаються неправильно.";
+"Names, words, and snippets" = "Імена, слова та фрагменти";
 "New Mode" = "Новий режим";
 "Next mode: %@" = "Наступний режим: %@";
 "Next page" = "Наступна сторінка";
@@ -319,11 +323,11 @@
 "Space" = "Пробіл";
 "Speak %@ to get %@, and %@ to get %@." = "%@ → %@, а %@ → %@.";
 "Speak any of %lld languages and get another, one way or both." = "Говоріть будь-якою з %lld мов і отримуйте текст іншою — в один бік або в обидва.";
-"Speech Model" = "Модель мовлення";
 "Speech model failed" = "Помилка моделі мовлення";
 "Speech model failed: %@" = "Помилка моделі мовлення: %@";
 "Speech model ready" = "Модель мовлення готова";
 "Speech model" = "Модель мовлення";
+"Speech" = "Мовлення";
 "Spoken language" = "Мова диктування";
 "Step %lld of %lld" = "Крок %lld з %lld";
 "Suggested" = "Рекомендовані";
@@ -348,8 +352,10 @@
 "That shortcut is already used for “%@”. Choose another one." = "Ця комбінація вже призначена для дії «%@». Виберіть іншу.";
 "The chosen microphone can't be used." = "Не вдається використати вибраний мікрофон.";
 "The file has no sound to transcribe." = "У файлі немає звуку для розпізнавання.";
+"The key, how to start, the microphone, and sounds" = "Клавіша, спосіб запуску, мікрофон і звуки";
 "The languages you chose in Settings › Dictation." = "Мови, вибрані в Параметрах › Диктування.";
-"The local server's model, chosen in AI Model." = "Модель локального сервера, вибрана в розділі «Модель ШІ».";
+"The languages you speak and the speech model" = "Мови, якими ви говорите, і модель мовлення";
+"The local server's model, chosen above." = "Модель локального сервера, вибрана вище.";
 "The microphone didn't start." = "Мікрофон не запустився.";
 "The microphone has no input channels." = "Мікрофон не має вхідних каналів.";
 "The microphone stopped after an audio device changed." = "Мікрофон зупинився після зміни аудіопристрою.";
@@ -365,9 +371,11 @@
 "The speech model isn't loaded." = "Модель мовлення не завантажено.";
 "The speech model isn't ready yet." = "Модель мовлення ще не готова.";
 "The translator and the shortcut that translates selected text." = "Перекладач і комбінація клавіш, яка перекладає виділений текст.";
+"The translator can use its own model." = "Перекладач може використовувати власну модель.";
 "The translator is part of Waft+" = "Перекладач входить до Waft+";
 "The translator needs a %@ API key." = "Для перекладача потрібен ключ API %@.";
 "The translator needs a local server and model." = "Для перекладача потрібні локальний сервер і модель.";
+"The trial, the license, and what Waft+ adds" = "Пробний період, ліцензія і що дає Waft+";
 "There's no speech in this file." = "У цьому файлі немає мовлення.";
 "These apps get their own mode." = "Ці програми мають власний режим.";
 "They work in any app." = "Працюють у будь-якій програмі.";
@@ -446,6 +454,8 @@
 "When off, Waft copies the text and you paste it yourself." = "Якщо вимкнено, Waft копіює текст, а вставляєте його ви.";
 "When the speech model is ready, click the box, hold %@, and say “Hello, Waft”." = "Коли модель мовлення буде готова, клацніть у полі, утримуйте %@ і скажіть «Привіт, Waft».";
 "When the speech model is ready, click the box, tap %@, say “Hello, Waft”, and tap it again." = "Коли модель мовлення буде готова, клацніть у полі, натисніть %@, скажіть «Привіт, Waft» і натисніть клавішу ще раз.";
+"Where everything is" = "Де що знаходиться";
+"Which languages to translate into, and the translator's shortcuts" = "Якими мовами перекладати та сполучення клавіш перекладача";
 "Whisper runs on this Mac, so audio never leaves it." = "Whisper працює на цьому Mac, тож звук нікуди не передається.";
 "Without AI" = "Без ШІ";
 "Words dictated each day for the last %lld days" = "Слова, продиктовані за кожен з останніх %lld днів";
@@ -457,6 +467,7 @@
 "You're all set" = "Усе готово";
 "Your changes to these instructions are deleted." = "Ваші зміни в цих інструкціях буде видалено.";
 "Your choice" = "Вибір за вами";
+"Your dictations and statistics" = "Ваші диктування та статистика";
 "Your free trial has ended." = "Безкоштовний пробний період закінчився.";
 "Your mode" = "Ваш режим";
 "Your modes" = "Ваші режими";

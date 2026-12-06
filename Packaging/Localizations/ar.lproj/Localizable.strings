@@ -20,7 +20,6 @@
 "A soft chime when recording starts and stops." = "نغمة خفيفة عند بدء التسجيل وإيقافه.";
 "AI Model" = "نموذج الذكاء الاصطناعي";
 "AI model" = "نموذج الذكاء الاصطناعي";
-"AI modes keep the model chosen in AI Model." = "تواصل أنماط الذكاء الاصطناعي استخدام النموذج المختار في نموذج الذكاء الاصطناعي.";
 "AI modes need Waft+" = "تحتاج أنماط الذكاء الاصطناعي إلى Waft+‎";
 "AI modes need a %@ API key." = "تحتاج أنماط الذكاء الاصطناعي إلى مفتاح API من %@.";
 "AI modes need a local server and model." = "تحتاج أنماط الذكاء الاصطناعي إلى خادم محلي ونموذج.";
@@ -53,6 +52,7 @@
 "Back" = "رجوع";
 "Both lists are saved as a JSON file you can edit." = "تُحفظ القائمتان في ملف JSON يمكنك تعديله.";
 "Bought Waft+? Paste the key from your license email." = "هل اشتريت Waft+‎؟ الصق المفتاح من رسالة الترخيص.";
+"Built-in modes, your modes, and a mode for each app" = "الأنماط المضمّنة، وأنماطك، ونمط لكل تطبيق";
 "Buy for %@" = "شراء مقابل %@";
 "Cancel" = "إلغاء";
 "Change it anytime in Settings › General." = "يمكنك تغيير ذلك في أي وقت من الإعدادات › عام.";
@@ -66,6 +66,7 @@
 "Choose Retry Last Dictation in the Waft menu." = "اختر \"إعادة محاولة آخر عملية إملاء\" من قائمة Waft.";
 "Choose" = "اختر";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "استخدم Claude أو OpenAI بمفتاحك الخاص، أو نموذجًا محليًا على الـ Mac الخاص بك.";
+"Claude, OpenAI, or a local server, the key, and the instructions" = "Claude أو OpenAI أو خادم محلي، والمفتاح، والتعليمات";
 "Clean and Formal" = "النمطان \"منقّح\" و\"رسمي\"";
 "Clean" = "منقّح";
 "Clean, Formal, and Translate need an AI model." = "تحتاج الأنماط \"منقّح\" و\"رسمي\" و\"ترجمة\" إلى نموذج ذكاء اصطناعي.";
@@ -140,6 +141,7 @@
 "General" = "عام";
 "Get Started" = "البدء";
 "Get an API key" = "الحصول على مفتاح API";
+"Guide" = "الدليل";
 "Hands-free" = "دون استخدام اليدين";
 "Heard as" = "يُسمع على أنه";
 "Help improve Waft" = "ساعد في تحسين Waft";
@@ -177,6 +179,7 @@
 "Listening…" = "يجري الاستماع…";
 "Local server" = "الخادم المحلي";
 "Locked" = "مقفل";
+"Login, the menu bar, permissions, and updates" = "تسجيل الدخول، وشريط القوائم، والأذونات، والتحديثات";
 "Lower other sounds while recording" = "خفض الأصوات الأخرى أثناء التسجيل";
 "MP3, M4A, WAV, MP4, MOV, and more" = "ملفات MP3 و M4A و WAV و MP4 و MOV وغيرها";
 "Make modes with your own instructions, or tune the built-in ones." = "أنشئ أنماطًا بتعليماتك الخاصة، أو عدّل الأنماط المضمّنة.";
@@ -191,6 +194,7 @@
 "More" = "المزيد";
 "Name" = "الاسم";
 "Names and words that come out wrong." = "أسماء وكلمات تُكتب بشكل خاطئ.";
+"Names, words, and snippets" = "الأسماء والكلمات والمقتطفات";
 "New Mode" = "نمط جديد";
 "Next mode: %@" = "النمط التالي: %@";
 "Next page" = "الصفحة التالية";
@@ -319,11 +323,11 @@
 "Space" = "مسافة";
 "Speak %@ to get %@, and %@ to get %@." = "تحدّث باللغة %@ لتحصل على %@، وباللغة %@ لتحصل على %@.";
 "Speak any of %lld languages and get another, one way or both." = "تحدّث بأي لغة من %lld لغة واحصل على النص بلغة أخرى، في اتجاه واحد أو في الاتجاهين.";
-"Speech Model" = "نموذج الكلام";
 "Speech model failed" = "خطأ في نموذج الكلام";
 "Speech model failed: %@" = "خطأ في نموذج الكلام: %@";
 "Speech model ready" = "نموذج الكلام جاهز";
 "Speech model" = "نموذج الكلام";
+"Speech" = "الكلام";
 "Spoken language" = "لغة الكلام";
 "Step %lld of %lld" = "الخطوة %lld من %lld";
 "Suggested" = "مقترحة";
@@ -348,8 +352,10 @@
 "That shortcut is already used for “%@”. Choose another one." = "هذا الاختصار مستخدم بالفعل للإجراء \"%@\". اختر اختصارًا آخر.";
 "The chosen microphone can't be used." = "يتعذر استخدام الميكروفون المختار.";
 "The file has no sound to transcribe." = "لا يحتوي الملف على صوت لتحويله إلى نص.";
+"The key, how to start, the microphone, and sounds" = "المفتاح، وطريقة البدء، والميكروفون، والأصوات";
 "The languages you chose in Settings › Dictation." = "اللغات التي اخترتها في الإعدادات › الإملاء.";
-"The local server's model, chosen in AI Model." = "نموذج الخادم المحلي، المختار في نموذج الذكاء الاصطناعي.";
+"The languages you speak and the speech model" = "اللغات التي تتحدثها ونموذج الكلام";
+"The local server's model, chosen above." = "نموذج الخادم المحلي، المختار أعلاه.";
 "The microphone didn't start." = "لم يبدأ الميكروفون العمل.";
 "The microphone has no input channels." = "لا توجد قنوات إدخال في الميكروفون.";
 "The microphone stopped after an audio device changed." = "توقف الميكروفون بعد تغيّر أحد أجهزة الصوت.";
@@ -365,9 +371,11 @@
 "The speech model isn't loaded." = "لم يتم تحميل نموذج الكلام.";
 "The speech model isn't ready yet." = "نموذج الكلام ليس جاهزًا بعد.";
 "The translator and the shortcut that translates selected text." = "المترجم والاختصار الذي يترجم النص المحدد.";
+"The translator can use its own model." = "يمكن للمترجم استخدام نموذج خاص به.";
 "The translator is part of Waft+" = "المترجم جزء من Waft+‎";
 "The translator needs a %@ API key." = "يحتاج المترجم إلى مفتاح API من %@.";
 "The translator needs a local server and model." = "يحتاج المترجم إلى خادم محلي ونموذج.";
+"The trial, the license, and what Waft+ adds" = "الفترة التجريبية، والترخيص، وما يضيفه Waft+";
 "There's no speech in this file." = "لا يوجد كلام في هذا الملف.";
 "These apps get their own mode." = "لهذه التطبيقات نمط خاص بها.";
 "They work in any app." = "تعمل في أي تطبيق.";
@@ -446,6 +454,8 @@
 "When off, Waft copies the text and you paste it yourself." = "عند الإيقاف، ينسخ Waft النص لتلصقه بنفسك.";
 "When the speech model is ready, click the box, hold %@, and say “Hello, Waft”." = "عندما يصبح نموذج الكلام جاهزًا، انقر على الحقل، واضغط مطولًا على %@، وقل \"مرحبًا يا Waft\".";
 "When the speech model is ready, click the box, tap %@, say “Hello, Waft”, and tap it again." = "عندما يصبح نموذج الكلام جاهزًا، انقر على الحقل، واضغط على %@، وقل \"مرحبًا يا Waft\"، ثم اضغط عليه مرة أخرى.";
+"Where everything is" = "أين تجد كل شيء";
+"Which languages to translate into, and the translator's shortcuts" = "اللغات التي تُترجم إليها، واختصارات المترجم";
 "Whisper runs on this Mac, so audio never leaves it." = "يعمل Whisper على هذا الـ Mac، لذا لا يغادره الصوت أبدًا.";
 "Without AI" = "دون ذكاء اصطناعي";
 "Words dictated each day for the last %lld days" = "الكلمات المملاة يوميًا خلال آخر %lld أيام";
@@ -457,6 +467,7 @@
 "You're all set" = "كل شيء جاهز";
 "Your changes to these instructions are deleted." = "سيتم حذف التغييرات التي أجريتها على هذه التعليمات.";
 "Your choice" = "القرار لك";
+"Your dictations and statistics" = "إملاءاتك وإحصاءاتك";
 "Your free trial has ended." = "انتهت تجربتك المجانية.";
 "Your mode" = "نمطك";
 "Your modes" = "أنماطك";

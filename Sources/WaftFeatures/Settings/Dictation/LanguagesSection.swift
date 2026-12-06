@@ -2,7 +2,7 @@ import Foundation
 import SwiftUI
 import WaftCore
 
-struct LanguagesSettingsPane: View {
+struct LanguagesSection: View {
     @Bindable var settings: SettingsModel
 
     private var selection: LanguageSelection {

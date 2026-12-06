@@ -20,7 +20,6 @@
 "A soft chime when recording starts and stops." = "開始和停止錄音時會發出柔和的提示音。";
 "AI Model" = "AI模型";
 "AI model" = "AI模型";
-"AI modes keep the model chosen in AI Model." = "AIAI模型會繼續使用在「AI模型」中選擇的模型。";
 "AI modes need Waft+" = "AI模式需要Waft+";
 "AI modes need a %@ API key." = "AI模式需要%@ API金鑰。";
 "AI modes need a local server and model." = "AI模式需要本機伺服器和模型。";
@@ -53,6 +52,7 @@
 "Back" = "返回";
 "Both lists are saved as a JSON file you can edit." = "兩個列表都會儲存成可編輯的JSON檔案。";
 "Bought Waft+? Paste the key from your license email." = "已購買Waft+？請貼上授權電子郵件中的授權碼。";
+"Built-in modes, your modes, and a mode for each app" = "內建模式、自訂模式和每個 App 的模式";
 "Buy for %@" = "以%@購買";
 "Cancel" = "取消";
 "Change it anytime in Settings › General." = "可隨時在「設定」›「一般」中更改。";
@@ -66,6 +66,7 @@
 "Choose Retry Last Dictation in the Waft menu." = "請在Waft選單中選擇「重試上次聽寫」。";
 "Choose" = "選擇";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "以你自己的金鑰使用Claude或OpenAI，或使用Mac上的本機模型。";
+"Claude, OpenAI, or a local server, the key, and the instructions" = "Claude、OpenAI 或本機伺服器，密鑰和指令";
 "Clean and Formal" = "「潤飾」和「正式」模式";
 "Clean" = "潤飾";
 "Clean, Formal, and Translate need an AI model." = "「潤飾」、「正式」和「翻譯」需要AI模型。";
@@ -140,6 +141,7 @@
 "General" = "一般";
 "Get Started" = "開始使用";
 "Get an API key" = "取得API金鑰";
+"Guide" = "指南";
 "Hands-free" = "免持";
 "Heard as" = "誤聽為";
 "Help improve Waft" = "協助改進Waft";
@@ -177,6 +179,7 @@
 "Listening…" = "正在聆聽⋯";
 "Local server" = "本機伺服器";
 "Locked" = "已鎖定";
+"Login, the menu bar, permissions, and updates" = "登入、選單列、權限和更新";
 "Lower other sounds while recording" = "錄音時降低其他聲音";
 "MP3, M4A, WAV, MP4, MOV, and more" = "MP3、M4A、WAV、MP4、MOV等";
 "Make modes with your own instructions, or tune the built-in ones." = "用你自己的指示建立模式，或調整內建模式。";
@@ -191,6 +194,7 @@
 "More" = "更多";
 "Name" = "名稱";
 "Names and words that come out wrong." = "常被辨識錯誤的名稱和字詞。";
+"Names, words, and snippets" = "名稱、字詞和片段";
 "New Mode" = "新模式";
 "Next mode: %@" = "下一個模式：%@";
 "Next page" = "下一頁";
@@ -319,11 +323,11 @@
 "Space" = "空白鍵";
 "Speak %@ to get %@, and %@ to get %@." = "說%1$@會翻譯成%2$@，說%3$@會翻譯成%4$@。";
 "Speak any of %lld languages and get another, one way or both." = "說出%lld種語言中的任一種，即可翻譯成另一種，支援單向或雙向。";
-"Speech Model" = "語音辨識模型";
 "Speech model failed" = "語音辨識模型發生錯誤";
 "Speech model failed: %@" = "語音辨識模型發生錯誤：%@";
 "Speech model ready" = "語音辨識模型已就緒";
 "Speech model" = "語音辨識模型";
+"Speech" = "語音";
 "Spoken language" = "辨識語言";
 "Step %lld of %lld" = "第%lld步（共%lld步）";
 "Suggested" = "建議";
@@ -348,8 +352,10 @@
 "That shortcut is already used for “%@”. Choose another one." = "該快速鍵已用於「%@」。請選擇其他快速鍵。";
 "The chosen microphone can't be used." = "無法使用所選的麥克風。";
 "The file has no sound to transcribe." = "此檔案沒有可轉錄的聲音。";
+"The key, how to start, the microphone, and sounds" = "按鍵、開始方式、麥克風和聲音";
 "The languages you chose in Settings › Dictation." = "你在「設定」›「聽寫」中選擇的語言。";
-"The local server's model, chosen in AI Model." = "本機伺服器的模型，在「AI模型」中選擇。";
+"The languages you speak and the speech model" = "你說的語言和語音辨識模型";
+"The local server's model, chosen above." = "本機伺服器的模型，在上方選擇。";
 "The microphone didn't start." = "麥克風未能啟動。";
 "The microphone has no input channels." = "麥克風沒有輸入聲道。";
 "The microphone stopped after an audio device changed." = "音訊裝置變更後，麥克風已停止。";
@@ -365,9 +371,11 @@
 "The speech model isn't loaded." = "語音辨識模型尚未載入。";
 "The speech model isn't ready yet." = "語音辨識模型尚未就緒。";
 "The translator and the shortcut that translates selected text." = "翻譯工具，以及翻譯所選文字的快速鍵。";
+"The translator can use its own model." = "翻譯工具可以使用單獨的模型。";
 "The translator is part of Waft+" = "「翻譯工具」是Waft+的功能";
 "The translator needs a %@ API key." = "翻譯工具需要%@ API金鑰。";
 "The translator needs a local server and model." = "翻譯工具需要本機伺服器和模型。";
+"The trial, the license, and what Waft+ adds" = "試用、授權以及 Waft+ 增加的功能";
 "There's no speech in this file." = "此檔案中沒有語音。";
 "These apps get their own mode." = "這些App會使用各自的模式。";
 "They work in any app." = "在任何App中都能使用。";
@@ -446,6 +454,8 @@
 "When off, Waft copies the text and you paste it yourself." = "關閉時，Waft只會拷貝文字，由你自行貼上。";
 "When the speech model is ready, click the box, hold %@, and say “Hello, Waft”." = "語音辨識模型就緒後，按一下輸入框，按住%@，然後說「你好，Waft」。";
 "When the speech model is ready, click the box, tap %@, say “Hello, Waft”, and tap it again." = "語音辨識模型就緒後，按一下輸入框，按一下%@，說「你好，Waft」，然後再按一下。";
+"Where everything is" = "各項設定的位置";
+"Which languages to translate into, and the translator's shortcuts" = "翻譯成哪種語言，以及翻譯工具的快速鍵";
 "Whisper runs on this Mac, so audio never leaves it." = "Whisper在此Mac上執行，因此音訊絕不會離開此Mac。";
 "Without AI" = "未使用AI";
 "Words dictated each day for the last %lld days" = "過去%lld天每天聽寫的字詞數";
@@ -457,6 +467,7 @@
 "You're all set" = "設定完成";
 "Your changes to these instructions are deleted." = "你對這些指示所做的變更將會刪除。";
 "Your choice" = "由你決定";
+"Your dictations and statistics" = "你的聽寫記錄和統計";
 "Your free trial has ended." = "你的免費試用已結束。";
 "Your mode" = "自訂模式";
 "Your modes" = "自訂模式";

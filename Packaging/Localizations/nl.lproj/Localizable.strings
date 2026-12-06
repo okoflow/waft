@@ -20,7 +20,6 @@
 "A soft chime when recording starts and stops." = "Een zacht belletje bij het begin en einde van de opname.";
 "AI Model" = "AI-model";
 "AI model" = "AI-model";
-"AI modes keep the model chosen in AI Model." = "AI-modi gebruiken het model dat je hebt gekozen bij ‘AI-model’.";
 "AI modes need Waft+" = "AI-modi vereisen Waft+";
 "AI modes need a %@ API key." = "AI-modi hebben een API-sleutel van %@ nodig.";
 "AI modes need a local server and model." = "AI-modi hebben een lokale server en een model nodig.";
@@ -53,6 +52,7 @@
 "Back" = "Vorige";
 "Both lists are saved as a JSON file you can edit." = "Beide lijsten worden bewaard in een JSON-bestand dat je kunt wijzigen.";
 "Bought Waft+? Paste the key from your license email." = "Waft+ gekocht? Plak de sleutel uit de e-mail met je licentie.";
+"Built-in modes, your modes, and a mode for each app" = "Ingebouwde modi, eigen modi en een modus per app";
 "Buy for %@" = "Koop voor %@";
 "Cancel" = "Annuleer";
 "Change it anytime in Settings › General." = "Je kunt dit altijd wijzigen in Instellingen › Algemeen.";
@@ -66,6 +66,7 @@
 "Choose Retry Last Dictation in the Waft menu." = "Kies ‘Probeer laatste dictaat opnieuw’ in het Waft-menu.";
 "Choose" = "Kies";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude of OpenAI met je eigen sleutel, of een lokaal model op je Mac.";
+"Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI of een lokale server, de sleutel en de instructies";
 "Clean and Formal" = "‘Netjes’ en ‘Formeel’";
 "Clean" = "Netjes";
 "Clean, Formal, and Translate need an AI model." = "‘Netjes’, ‘Formeel’ en ‘Vertalen’ hebben een AI-model nodig.";
@@ -140,6 +141,7 @@
 "General" = "Algemeen";
 "Get Started" = "Aan de slag";
 "Get an API key" = "Vraag een API-sleutel aan";
+"Guide" = "Gids";
 "Hands-free" = "Handsfree";
 "Heard as" = "Herkend als";
 "Help improve Waft" = "Help Waft te verbeteren";
@@ -177,6 +179,7 @@
 "Listening…" = "Luisteren…";
 "Local server" = "Lokale server";
 "Locked" = "Vergrendeld";
+"Login, the menu bar, permissions, and updates" = "Inloggen, menubalk, toestemmingen en updates";
 "Lower other sounds while recording" = "Zet andere geluiden zachter tijdens opname";
 "MP3, M4A, WAV, MP4, MOV, and more" = "MP3, M4A, WAV, MP4, MOV en meer";
 "Make modes with your own instructions, or tune the built-in ones." = "Maak modi met je eigen instructies of pas de ingebouwde aan.";
@@ -191,6 +194,7 @@
 "More" = "Meer";
 "Name" = "Naam";
 "Names and words that come out wrong." = "Namen en woorden die verkeerd worden herkend.";
+"Names, words, and snippets" = "Namen, woorden en tekstfragmenten";
 "New Mode" = "Nieuwe modus";
 "Next mode: %@" = "Volgende modus: %@";
 "Next page" = "Volgende pagina";
@@ -319,11 +323,11 @@
 "Space" = "Spatie";
 "Speak %@ to get %@, and %@ to get %@." = "Spreek %@ voor tekst in het %@ en %@ voor tekst in het %@.";
 "Speak any of %lld languages and get another, one way or both." = "Spreek een van de %lld talen en krijg een andere, in één of beide richtingen.";
-"Speech Model" = "Spraakmodel";
 "Speech model failed" = "Fout in spraakmodel";
 "Speech model failed: %@" = "Fout in spraakmodel: %@";
 "Speech model ready" = "Spraakmodel gereed";
 "Speech model" = "Spraakmodel";
+"Speech" = "Spraak";
 "Spoken language" = "Gesproken taal";
 "Step %lld of %lld" = "Stap %lld van %lld";
 "Suggested" = "Suggesties";
@@ -348,8 +352,10 @@
 "That shortcut is already used for “%@”. Choose another one." = "Die toetscombinatie wordt al gebruikt voor ‘%@’. Kies een andere.";
 "The chosen microphone can't be used." = "De gekozen microfoon kan niet worden gebruikt.";
 "The file has no sound to transcribe." = "Het bestand bevat geen geluid om te transcriberen.";
+"The key, how to start, the microphone, and sounds" = "De toets, hoe je begint, de microfoon en geluiden";
 "The languages you chose in Settings › Dictation." = "De talen die je hebt gekozen in Instellingen › Dicteren.";
-"The local server's model, chosen in AI Model." = "Het model van de lokale server, gekozen bij ‘AI-model’.";
+"The languages you speak and the speech model" = "De talen die je spreekt en het spraakmodel";
+"The local server's model, chosen above." = "Het model van de lokale server, hierboven gekozen.";
 "The microphone didn't start." = "De microfoon is niet gestart.";
 "The microphone has no input channels." = "De microfoon heeft geen invoerkanalen.";
 "The microphone stopped after an audio device changed." = "De microfoon is gestopt nadat een audioapparaat is gewijzigd.";
@@ -365,9 +371,11 @@
 "The speech model isn't loaded." = "Het spraakmodel is niet geladen.";
 "The speech model isn't ready yet." = "Het spraakmodel is nog niet gereed.";
 "The translator and the shortcut that translates selected text." = "De vertaler en de toetscombinatie die geselecteerde tekst vertaalt.";
+"The translator can use its own model." = "De vertaler kan een eigen model gebruiken.";
 "The translator is part of Waft+" = "De vertaler hoort bij Waft+";
 "The translator needs a %@ API key." = "De vertaler heeft een API-sleutel van %@ nodig.";
 "The translator needs a local server and model." = "De vertaler heeft een lokale server en een model nodig.";
+"The trial, the license, and what Waft+ adds" = "De proefperiode, de licentie en wat Waft+ toevoegt";
 "There's no speech in this file." = "Dit bestand bevat geen spraak.";
 "These apps get their own mode." = "Deze apps krijgen een eigen modus.";
 "They work in any app." = "Ze werken in elke app.";
@@ -446,6 +454,8 @@
 "When off, Waft copies the text and you paste it yourself." = "Als dit uit staat, kopieert Waft de tekst en plak je hem zelf.";
 "When the speech model is ready, click the box, hold %@, and say “Hello, Waft”." = "Zodra het spraakmodel gereed is, klik je in het veld, houd je %@ ingedrukt en zeg je ‘Hallo, Waft’.";
 "When the speech model is ready, click the box, tap %@, say “Hello, Waft”, and tap it again." = "Zodra het spraakmodel gereed is, klik je in het veld, druk je op %@, zeg je ‘Hallo, Waft’ en druk je er nogmaals op.";
+"Where everything is" = "Waar alles staat";
+"Which languages to translate into, and the translator's shortcuts" = "Naar welke talen je vertaalt, en de sneltoetsen van de vertaler";
 "Whisper runs on this Mac, so audio never leaves it." = "Whisper draait op deze Mac, dus de audio verlaat je Mac nooit.";
 "Without AI" = "Zonder AI";
 "Words dictated each day for the last %lld days" = "Gedicteerde woorden per dag in de afgelopen %lld dagen";
@@ -457,6 +467,7 @@
 "You're all set" = "Alles is klaar";
 "Your changes to these instructions are deleted." = "Je wijzigingen in deze instructies worden verwijderd.";
 "Your choice" = "Jouw keuze";
+"Your dictations and statistics" = "Je dicteringen en statistieken";
 "Your free trial has ended." = "Je gratis proefperiode is afgelopen.";
 "Your mode" = "Eigen modus";
 "Your modes" = "Eigen modi";

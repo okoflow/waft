@@ -3,11 +3,16 @@ import WaftCore
 @testable import WaftFeatures
 
 struct SettingsWindowStateTests {
+    @Test
+    func `opens on the guide`() {
+        #expect(SettingsWindowState().selection == .guide)
+    }
+
     @Test(arguments: [
-        (SettingsPane.dictation, 1, SettingsPane.languages),
-        (.dictation, -1, .dictation),
+        (SettingsPane.dictation, 1, SettingsPane.speech),
+        (.guide, -1, .guide),
         (.pro, 1, .pro),
-        (.dictation, 4, .modes),
+        (.dictation, 3, .modes),
     ])
     func `moves the selection by an offset within the panes`(selected: SettingsPane, offset: Int, moved: SettingsPane) {
         let state = SettingsWindowState()

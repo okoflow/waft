@@ -20,7 +20,6 @@
 "A soft chime when recording starts and stops." = "צליל עדין בתחילת ההקלטה ובסופה.";
 "AI Model" = "מודל בינה מלאכותית";
 "AI model" = "מודל בינה מלאכותית";
-"AI modes keep the model chosen in AI Model." = "מצבי בינה מלאכותית ממשיכים להשתמש במודל שנבחר ב״מודל בינה מלאכותית״.";
 "AI modes need Waft+" = "מצבי בינה מלאכותית דורשים Waft+‎";
 "AI modes need a %@ API key." = "מצבי בינה מלאכותית דורשים מפתח API של %@.";
 "AI modes need a local server and model." = "מצבי בינה מלאכותית דורשים שרת מקומי ומודל.";
@@ -53,6 +52,7 @@
 "Back" = "חזרה";
 "Both lists are saved as a JSON file you can edit." = "שתי הרשימות נשמרות בקובץ JSON שניתן לערוך.";
 "Bought Waft+? Paste the key from your license email." = "כבר רכשת את Waft+‎? יש להדביק את המפתח מהודעת הדוא״ל עם הרישיון.";
+"Built-in modes, your modes, and a mode for each app" = "מצבים מובנים, המצבים שלך ומצב לכל אפליקציה";
 "Buy for %@" = "רכישה תמורת %@";
 "Cancel" = "ביטול";
 "Change it anytime in Settings › General." = "אפשר לשנות זאת בכל עת ב״הגדרות״ › ״כללי״.";
@@ -66,6 +66,7 @@
 "Choose Retry Last Dictation in the Waft menu." = "יש לבחור ״ניסיון חוזר להכתבה האחרונה״ בתפריט של Waft.";
 "Choose" = "בחירה";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "שימוש ב-Claude או ב-OpenAI עם מפתח משלך, או במודל מקומי ב-Mac שלך.";
+"Claude, OpenAI, or a local server, the key, and the instructions" = "Claude,‏ OpenAI או שרת מקומי, המפתח וההוראות";
 "Clean and Formal" = "המצבים ״נקי״ ו״רשמי״";
 "Clean" = "נקי";
 "Clean, Formal, and Translate need an AI model." = "המצבים ״נקי״, ״רשמי״ ו״תרגום״ דורשים מודל בינה מלאכותית.";
@@ -140,6 +141,7 @@
 "General" = "כללי";
 "Get Started" = "התחלה";
 "Get an API key" = "קבלת מפתח API";
+"Guide" = "מדריך";
 "Hands-free" = "ללא ידיים";
 "Heard as" = "מזוהה בתור";
 "Help improve Waft" = "סיוע בשיפור Waft";
@@ -177,6 +179,7 @@
 "Listening…" = "בהאזנה…";
 "Local server" = "שרת מקומי";
 "Locked" = "נעול";
+"Login, the menu bar, permissions, and updates" = "התחברות, שורת התפריטים, הרשאות ועדכונים";
 "Lower other sounds while recording" = "הנמכת צלילים אחרים בזמן ההקלטה";
 "MP3, M4A, WAV, MP4, MOV, and more" = "קבצים מסוג MP3, M4A, WAV, MP4, MOV ועוד";
 "Make modes with your own instructions, or tune the built-in ones." = "באפשרותך ליצור מצבים עם הוראות משלך או לכוונן את המצבים המובנים.";
@@ -191,6 +194,7 @@
 "More" = "עוד";
 "Name" = "שם";
 "Names and words that come out wrong." = "שמות ומילים שמזוהים באופן שגוי.";
+"Names, words, and snippets" = "שמות, מילים וקטעי טקסט";
 "New Mode" = "מצב חדש";
 "Next mode: %@" = "מעבר למצב הבא: %@";
 "Next page" = "העמוד הבא";
@@ -319,11 +323,11 @@
 "Space" = "רווח";
 "Speak %@ to get %@, and %@ to get %@." = "דיבור ב%@ מתורגם ל%@, ודיבור ב%@ מתורגם ל%@.";
 "Speak any of %lld languages and get another, one way or both." = "ניתן לדבר בכל אחת מ-%lld שפות ולקבל מלל בשפה אחרת, בכיוון אחד או בשניהם.";
-"Speech Model" = "מודל זיהוי דיבור";
 "Speech model failed" = "שגיאה במודל זיהוי הדיבור";
 "Speech model failed: %@" = "שגיאה במודל זיהוי הדיבור: %@";
 "Speech model ready" = "מודל זיהוי הדיבור מוכן";
 "Speech model" = "מודל זיהוי דיבור";
+"Speech" = "דיבור";
 "Spoken language" = "שפת הדיבור";
 "Step %lld of %lld" = "שלב %lld מתוך %lld";
 "Suggested" = "הצעות";
@@ -348,8 +352,10 @@
 "That shortcut is already used for “%@”. Choose another one." = "קיצור זה כבר בשימוש עבור ״%@״. יש לבחור קיצור אחר.";
 "The chosen microphone can't be used." = "לא ניתן להשתמש במיקרופון שנבחר.";
 "The file has no sound to transcribe." = "אין בקובץ שמע לתמלול.";
+"The key, how to start, the microphone, and sounds" = "המקש, איך להתחיל, המיקרופון והצלילים";
 "The languages you chose in Settings › Dictation." = "השפות שנבחרו ב״הגדרות״ › ״הכתבה״.";
-"The local server's model, chosen in AI Model." = "המודל של השרת המקומי, שנבחר ב״מודל בינה מלאכותית״.";
+"The languages you speak and the speech model" = "השפות שאתה מדבר ומודל זיהוי הדיבור";
+"The local server's model, chosen above." = "המודל של השרת המקומי, שנבחר למעלה.";
 "The microphone didn't start." = "המיקרופון לא הופעל.";
 "The microphone has no input channels." = "למיקרופון אין ערוצי קלט.";
 "The microphone stopped after an audio device changed." = "המיקרופון הפסיק לפעול לאחר החלפה של התקן שמע.";
@@ -365,9 +371,11 @@
 "The speech model isn't loaded." = "מודל זיהוי הדיבור לא נטען.";
 "The speech model isn't ready yet." = "מודל זיהוי הדיבור עדיין לא מוכן.";
 "The translator and the shortcut that translates selected text." = "המתרגם והקיצור שמתרגם את המלל שנבחר.";
+"The translator can use its own model." = "המתרגם יכול להשתמש במודל משלו.";
 "The translator is part of Waft+" = "המתרגם כלול ב-Waft+‎";
 "The translator needs a %@ API key." = "המתרגם דורש מפתח API של %@.";
 "The translator needs a local server and model." = "המתרגם דורש שרת מקומי ומודל.";
+"The trial, the license, and what Waft+ adds" = "תקופת הניסיון, הרישיון ומה ש‑Waft+ מוסיף";
 "There's no speech in this file." = "אין דיבור בקובץ זה.";
 "These apps get their own mode." = "ליישומים אלה יש מצב משלהם.";
 "They work in any app." = "הם פועלים בכל יישום.";
@@ -446,6 +454,8 @@
 "When off, Waft copies the text and you paste it yourself." = "כשהאפשרות כבויה, Waft מעתיק את המלל ויש להדביק אותו ידנית.";
 "When the speech model is ready, click the box, hold %@, and say “Hello, Waft”." = "כשמודל זיהוי הדיבור יהיה מוכן, יש ללחוץ על התיבה, להחזיק את %@ ולומר ״שלום, Waft״.";
 "When the speech model is ready, click the box, tap %@, say “Hello, Waft”, and tap it again." = "כשמודל זיהוי הדיבור יהיה מוכן, יש ללחוץ על התיבה, ללחוץ על %@, לומר ״שלום, Waft״ וללחוץ עליו שוב.";
+"Where everything is" = "איפה נמצא כל דבר";
+"Which languages to translate into, and the translator's shortcuts" = "לאילו שפות לתרגם, וקיצורי המקלדת של המתרגם";
 "Whisper runs on this Mac, so audio never leaves it." = "המודל Whisper פועל ב-Mac זה, כך שהשמע אף פעם לא יוצא ממנו.";
 "Without AI" = "ללא בינה מלאכותית";
 "Words dictated each day for the last %lld days" = "מילים שהוכתבו בכל יום ב-%lld הימים האחרונים";
@@ -457,6 +467,7 @@
 "You're all set" = "הכול מוכן";
 "Your changes to these instructions are deleted." = "השינויים שלך בהוראות אלה יימחקו.";
 "Your choice" = "הבחירה שלך";
+"Your dictations and statistics" = "ההכתבות והסטטיסטיקה שלך";
 "Your free trial has ended." = "תקופת הניסיון ללא תשלום הסתיימה.";
 "Your mode" = "המצב שלך";
 "Your modes" = "המצבים שלך";

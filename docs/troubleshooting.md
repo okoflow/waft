@@ -42,7 +42,7 @@ When macOS asks for your password because Waft wants to use confidential informa
 | Symptom | Fix |
 | --- | --- |
 | The first word is cut off | The microphone takes a moment to start: speak a beat after you press the key |
-| The wrong language | Enable only the languages you speak in Settings › Languages, or choose one as the **Spoken language**; [Languages](usage.md#languages) names those that get mixed up |
+| The wrong language | Enable only the languages you speak in Settings › Speech, or choose one as the **Spoken language**; [Languages](usage.md#languages) names those that get mixed up |
 | Names and terms come out wrong | Add them to the dictionary, with the spellings Whisper writes under **Heard as** |
 | It hears the wrong microphone | Set **Microphone** in Settings › Dictation to the one you speak into |
 
