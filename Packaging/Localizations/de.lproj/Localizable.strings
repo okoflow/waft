@@ -63,7 +63,7 @@
 "Checking…" = "Wird geprüft …";
 "Choose File…" = "Datei auswählen …";
 "Choose Languages…" = "Sprachen auswählen …";
-"Choose Retry Last Dictation in the Waft menu." = "Wähle „Letztes Diktat erneut versuchen“ im Waft-Menü.";
+"Choose Retry Last Dictation in the menu bar panel." = "Wähle „Letztes Diktat erneut versuchen“ im Panel in der Menüleiste.";
 "Choose" = "Auswählen";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude oder OpenAI mit eigenem Schlüssel oder ein lokales Modell auf deinem Mac.";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI oder ein lokaler Server, der Schlüssel und die Anweisungen";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "Das gewählte Mikrofon kann nicht verwendet werden.";
 "The file has no sound to transcribe." = "Die Datei enthält keinen Ton zum Transkribieren.";
 "The key, how to start, the microphone, and sounds" = "Die Taste, der Start, das Mikrofon und Töne";
-"The languages you chose in Settings › Dictation." = "Die Sprachen, die du unter Einstellungen › Diktieren gewählt hast.";
+"The languages you chose in Settings › Speech." = "Die Sprachen, die du unter Einstellungen › Spracherkennung gewählt hast.";
 "The languages you speak and the speech model" = "Deine Sprachen und das Spracherkennungsmodell";
 "The local server's model, chosen above." = "Das Modell des lokalen Servers, oben gewählt.";
 "The microphone didn't start." = "Das Mikrofon ließ sich nicht starten.";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "Das Spracherkennungsmodell %@ wurde nicht heruntergeladen.";
 "The speech model doesn't know one of the chosen languages." = "Das Spracherkennungsmodell kennt eine der gewählten Sprachen nicht.";
 "The speech model has no tokenizer." = "Das Spracherkennungsmodell hat keinen Tokenizer.";
-"The speech model isn't available. Retry from the menu." = "Das Spracherkennungsmodell ist nicht verfügbar. Versuche es über das Menü erneut.";
+"The speech model isn't available. Retry from the menu bar panel." = "Das Spracherkennungsmodell ist nicht verfügbar. Versuche es über das Panel in der Menüleiste erneut.";
 "The speech model isn't loaded." = "Das Spracherkennungsmodell ist nicht geladen.";
 "The speech model isn't ready yet." = "Das Spracherkennungsmodell ist noch nicht bereit.";
 "The translator and the shortcut that translates selected text." = "Der Übersetzer und der Tastaturkurzbefehl, der ausgewählten Text übersetzt.";

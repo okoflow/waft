@@ -63,7 +63,7 @@
 "Checking…" = "Verifica in corso…";
 "Choose File…" = "Scegli file…";
 "Choose Languages…" = "Scegli le lingue…";
-"Choose Retry Last Dictation in the Waft menu." = "Scegli “Riprova l’ultima dettatura” nel menu di Waft.";
+"Choose Retry Last Dictation in the menu bar panel." = "Scegli “Riprova l’ultima dettatura” nel pannello della barra dei menu.";
 "Choose" = "Scegli";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude o OpenAI con la tua chiave, oppure un modello locale sul tuo Mac.";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI o un server locale, la chiave e le istruzioni";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "Non è possibile usare il microfono scelto.";
 "The file has no sound to transcribe." = "Il file non contiene audio da trascrivere.";
 "The key, how to start, the microphone, and sounds" = "Il tasto, come iniziare, il microfono e i suoni";
-"The languages you chose in Settings › Dictation." = "Le lingue scelte in Impostazioni › Dettatura.";
+"The languages you chose in Settings › Speech." = "Le lingue scelte in Impostazioni › Voce.";
 "The languages you speak and the speech model" = "Le lingue che parli e il modello vocale";
 "The local server's model, chosen above." = "Il modello del server locale, scelto sopra.";
 "The microphone didn't start." = "Il microfono non si è avviato.";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "Il modello vocale %@ non è stato scaricato.";
 "The speech model doesn't know one of the chosen languages." = "Il modello vocale non conosce una delle lingue scelte.";
 "The speech model has no tokenizer." = "Il modello vocale non ha un tokenizer.";
-"The speech model isn't available. Retry from the menu." = "Il modello vocale non è disponibile. Riprova dal menu.";
+"The speech model isn't available. Retry from the menu bar panel." = "Il modello vocale non è disponibile. Riprova dal pannello della barra dei menu.";
 "The speech model isn't loaded." = "Il modello vocale non è caricato.";
 "The speech model isn't ready yet." = "Il modello vocale non è ancora pronto.";
 "The translator and the shortcut that translates selected text." = "Il traduttore e la scorciatoia che traduce il testo selezionato.";

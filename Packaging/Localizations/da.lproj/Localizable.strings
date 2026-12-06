@@ -63,7 +63,7 @@
 "Checking…" = "Kontrollerer…";
 "Choose File…" = "Vælg arkiv…";
 "Choose Languages…" = "Vælg sprog…";
-"Choose Retry Last Dictation in the Waft menu." = "Vælg Prøv seneste diktering igen i Waft-menuen.";
+"Choose Retry Last Dictation in the menu bar panel." = "Vælg Prøv seneste diktering igen i panelet på menulinjen.";
 "Choose" = "Vælg";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude eller OpenAI med din egen nøgle eller en lokal model på din Mac.";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI eller en lokal server, nøglen og instruktionerne";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "Den valgte mikrofon kan ikke bruges.";
 "The file has no sound to transcribe." = "Arkivet indeholder ingen lyd at transskribere.";
 "The key, how to start, the microphone, and sounds" = "Tasten, hvordan du starter, mikrofonen og lyde";
-"The languages you chose in Settings › Dictation." = "De sprog, du har valgt i Indstillinger › Diktering.";
+"The languages you chose in Settings › Speech." = "De sprog, du har valgt i Indstillinger › Tale.";
 "The languages you speak and the speech model" = "De sprog, du taler, og talemodellen";
 "The local server's model, chosen above." = "Den lokale servers model, valgt ovenfor.";
 "The microphone didn't start." = "Mikrofonen startede ikke.";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "Talemodellen %@ er ikke hentet.";
 "The speech model doesn't know one of the chosen languages." = "Talemodellen kender ikke et af de valgte sprog.";
 "The speech model has no tokenizer." = "Talemodellen har ingen tokenizer.";
-"The speech model isn't available. Retry from the menu." = "Talemodellen er ikke tilgængelig. Prøv igen fra menuen.";
+"The speech model isn't available. Retry from the menu bar panel." = "Talemodellen er ikke tilgængelig. Prøv igen fra panelet på menulinjen.";
 "The speech model isn't loaded." = "Talemodellen er ikke indlæst.";
 "The speech model isn't ready yet." = "Talemodellen er ikke klar endnu.";
 "The translator and the shortcut that translates selected text." = "Oversætteren og genvejen, der oversætter markeret tekst.";

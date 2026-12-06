@@ -63,7 +63,7 @@
 "Checking…" = "בודק…";
 "Choose File…" = "בחירת קובץ…";
 "Choose Languages…" = "בחירת שפות…";
-"Choose Retry Last Dictation in the Waft menu." = "יש לבחור ״ניסיון חוזר להכתבה האחרונה״ בתפריט של Waft.";
+"Choose Retry Last Dictation in the menu bar panel." = "יש לבחור ״ניסיון חוזר להכתבה האחרונה״ בחלונית שבשורת התפריטים.";
 "Choose" = "בחירה";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "שימוש ב-Claude או ב-OpenAI עם מפתח משלך, או במודל מקומי ב-Mac שלך.";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude,‏ OpenAI או שרת מקומי, המפתח וההוראות";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "לא ניתן להשתמש במיקרופון שנבחר.";
 "The file has no sound to transcribe." = "אין בקובץ שמע לתמלול.";
 "The key, how to start, the microphone, and sounds" = "המקש, איך להתחיל, המיקרופון והצלילים";
-"The languages you chose in Settings › Dictation." = "השפות שנבחרו ב״הגדרות״ › ״הכתבה״.";
+"The languages you chose in Settings › Speech." = "השפות שנבחרו ב״הגדרות״ › ״דיבור״.";
 "The languages you speak and the speech model" = "השפות שאתה מדבר ומודל זיהוי הדיבור";
 "The local server's model, chosen above." = "המודל של השרת המקומי, שנבחר למעלה.";
 "The microphone didn't start." = "המיקרופון לא הופעל.";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "מודל זיהוי הדיבור %@ לא הורד.";
 "The speech model doesn't know one of the chosen languages." = "מודל זיהוי הדיבור לא מכיר את אחת השפות שנבחרו.";
 "The speech model has no tokenizer." = "למודל זיהוי הדיבור חסר רכיב ה-tokenizer.";
-"The speech model isn't available. Retry from the menu." = "מודל זיהוי הדיבור אינו זמין. ניתן לנסות שוב מהתפריט.";
+"The speech model isn't available. Retry from the menu bar panel." = "מודל זיהוי הדיבור אינו זמין. ניתן לנסות שוב מהחלונית שבשורת התפריטים.";
 "The speech model isn't loaded." = "מודל זיהוי הדיבור לא נטען.";
 "The speech model isn't ready yet." = "מודל זיהוי הדיבור עדיין לא מוכן.";
 "The translator and the shortcut that translates selected text." = "המתרגם והקיצור שמתרגם את המלל שנבחר.";

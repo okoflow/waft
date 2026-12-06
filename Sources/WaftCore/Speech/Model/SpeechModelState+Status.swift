@@ -18,7 +18,7 @@ extension SpeechModelState {
         case .downloading: return statusText
         case .loading: return String(localized: "Preparing the speech model, about a minute the first time…")
         case .ready: return nil
-        case .failed: return String(localized: "The speech model isn't available. Retry from the menu.")
+        case .failed: return String(localized: "The speech model isn't available. Retry from the menu bar panel.")
         }
     }
 

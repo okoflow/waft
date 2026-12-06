@@ -63,7 +63,7 @@
 "Checking…" = "確認中…";
 "Choose File…" = "ファイルを選択…";
 "Choose Languages…" = "言語を選択…";
-"Choose Retry Last Dictation in the Waft menu." = "Waftメニューで「直前の音声入力を再試行」を選択してください。";
+"Choose Retry Last Dictation in the menu bar panel." = "メニューバーのパネルで「直前の音声入力を再試行」を選択してください。";
 "Choose" = "選択";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "自分のキーで使うClaudeやOpenAI、またはMac上のローカルモデル。";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude、OpenAI、またはローカルサーバ、キー、指示";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "選択したマイクを使用できません。";
 "The file has no sound to transcribe." = "このファイルには文字起こしできるオーディオがありません。";
 "The key, how to start, the microphone, and sounds" = "キー、開始方法、マイク、サウンド";
-"The languages you chose in Settings › Dictation." = "「設定」›「音声入力」で選択した言語です。";
+"The languages you chose in Settings › Speech." = "「設定」›「音声」で選択した言語です。";
 "The languages you speak and the speech model" = "話す言語と音声認識モデル";
 "The local server's model, chosen above." = "ローカルサーバのモデル(上で選択)。";
 "The microphone didn't start." = "マイクを起動できませんでした。";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "音声認識モデル「%@」がダウンロードされていません。";
 "The speech model doesn't know one of the chosen languages." = "選択した言語のいずれかに、音声認識モデルが対応していません。";
 "The speech model has no tokenizer." = "音声認識モデルにトークナイザがありません。";
-"The speech model isn't available. Retry from the menu." = "音声認識モデルを利用できません。メニューから再試行してください。";
+"The speech model isn't available. Retry from the menu bar panel." = "音声認識モデルを利用できません。メニューバーのパネルから再試行してください。";
 "The speech model isn't loaded." = "音声認識モデルが読み込まれていません。";
 "The speech model isn't ready yet." = "音声認識モデルの準備がまだできていません。";
 "The translator and the shortcut that translates selected text." = "翻訳ツールと、選択したテキストを翻訳するショートカットです。";

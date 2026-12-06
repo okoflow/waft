@@ -63,7 +63,7 @@
 "Checking…" = "Sprawdzam…";
 "Choose File…" = "Wybierz plik…";
 "Choose Languages…" = "Wybierz języki…";
-"Choose Retry Last Dictation in the Waft menu." = "Wybierz „Ponów ostatnie dyktowanie” w menu Waft.";
+"Choose Retry Last Dictation in the menu bar panel." = "Wybierz „Ponów ostatnie dyktowanie” w panelu na pasku menu.";
 "Choose" = "Wybierz";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude lub OpenAI z własnym kluczem albo model lokalny na Twoim Macu.";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI lub serwer lokalny, klucz i instrukcje";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "Nie można użyć wybranego mikrofonu.";
 "The file has no sound to transcribe." = "Plik nie zawiera dźwięku do transkrypcji.";
 "The key, how to start, the microphone, and sounds" = "Klawisz, sposób rozpoczęcia, mikrofon i dźwięki";
-"The languages you chose in Settings › Dictation." = "Języki wybrane w Ustawieniach › Dyktowanie.";
+"The languages you chose in Settings › Speech." = "Języki wybrane w Ustawieniach › Mowa.";
 "The languages you speak and the speech model" = "Języki, którymi mówisz, i model mowy";
 "The local server's model, chosen above." = "Model serwera lokalnego, wybrany powyżej.";
 "The microphone didn't start." = "Nie udało się uruchomić mikrofonu.";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "Model mowy %@ nie został pobrany.";
 "The speech model doesn't know one of the chosen languages." = "Model mowy nie obsługuje jednego z wybranych języków.";
 "The speech model has no tokenizer." = "Model mowy nie ma tokenizera.";
-"The speech model isn't available. Retry from the menu." = "Model mowy jest niedostępny. Ponów próbę z menu.";
+"The speech model isn't available. Retry from the menu bar panel." = "Model mowy jest niedostępny. Ponów próbę z panelu na pasku menu.";
 "The speech model isn't loaded." = "Model mowy nie jest wczytany.";
 "The speech model isn't ready yet." = "Model mowy nie jest jeszcze gotowy.";
 "The translator and the shortcut that translates selected text." = "Tłumacz i skrót, który tłumaczy zaznaczony tekst.";

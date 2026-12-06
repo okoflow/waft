@@ -63,7 +63,7 @@
 "Checking…" = "Проверка…";
 "Choose File…" = "Выбрать файл…";
 "Choose Languages…" = "Выбрать языки…";
-"Choose Retry Last Dictation in the Waft menu." = "Выберите «Повторить последнюю диктовку» в меню Waft.";
+"Choose Retry Last Dictation in the menu bar panel." = "Выберите «Повторить последнюю диктовку» на панели в строке меню.";
 "Choose" = "Выбрать";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude или OpenAI с вашим ключом либо локальная модель на вашем Mac.";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI или локальный сервер, ключ и инструкции";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "Не удаётся использовать выбранный микрофон.";
 "The file has no sound to transcribe." = "В файле нет звука для расшифровки.";
 "The key, how to start, the microphone, and sounds" = "Клавиша, способ запуска, микрофон и звуки";
-"The languages you chose in Settings › Dictation." = "Языки, выбранные в Настройках › Диктовка.";
+"The languages you chose in Settings › Speech." = "Языки, выбранные в Настройках › Речь.";
 "The languages you speak and the speech model" = "Языки, на которых вы говорите, и модель речи";
 "The local server's model, chosen above." = "Модель локального сервера, выбранная выше.";
 "The microphone didn't start." = "Микрофон не запустился.";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "Модель речи %@ не загружена.";
 "The speech model doesn't know one of the chosen languages." = "Модель речи не поддерживает один из выбранных языков.";
 "The speech model has no tokenizer." = "У модели речи нет токенизатора.";
-"The speech model isn't available. Retry from the menu." = "Модель речи недоступна. Повторите попытку в меню.";
+"The speech model isn't available. Retry from the menu bar panel." = "Модель речи недоступна. Повторите попытку на панели в строке меню.";
 "The speech model isn't loaded." = "Модель речи не загружена в память.";
 "The speech model isn't ready yet." = "Модель речи ещё не готова.";
 "The translator and the shortcut that translates selected text." = "Переводчик и сочетание клавиш, которое переводит выделенный текст.";

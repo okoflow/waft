@@ -63,7 +63,7 @@
 "Checking…" = "Controleren…";
 "Choose File…" = "Kies bestand…";
 "Choose Languages…" = "Kies talen…";
-"Choose Retry Last Dictation in the Waft menu." = "Kies ‘Probeer laatste dictaat opnieuw’ in het Waft-menu.";
+"Choose Retry Last Dictation in the menu bar panel." = "Kies ‘Probeer laatste dictaat opnieuw’ in het paneel in de menubalk.";
 "Choose" = "Kies";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude of OpenAI met je eigen sleutel, of een lokaal model op je Mac.";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI of een lokale server, de sleutel en de instructies";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "De gekozen microfoon kan niet worden gebruikt.";
 "The file has no sound to transcribe." = "Het bestand bevat geen geluid om te transcriberen.";
 "The key, how to start, the microphone, and sounds" = "De toets, hoe je begint, de microfoon en geluiden";
-"The languages you chose in Settings › Dictation." = "De talen die je hebt gekozen in Instellingen › Dicteren.";
+"The languages you chose in Settings › Speech." = "De talen die je hebt gekozen in Instellingen › Spraak.";
 "The languages you speak and the speech model" = "De talen die je spreekt en het spraakmodel";
 "The local server's model, chosen above." = "Het model van de lokale server, hierboven gekozen.";
 "The microphone didn't start." = "De microfoon is niet gestart.";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "Het spraakmodel %@ is niet gedownload.";
 "The speech model doesn't know one of the chosen languages." = "Het spraakmodel kent een van de gekozen talen niet.";
 "The speech model has no tokenizer." = "Het spraakmodel heeft geen tokenizer.";
-"The speech model isn't available. Retry from the menu." = "Het spraakmodel is niet beschikbaar. Probeer het opnieuw via het menu.";
+"The speech model isn't available. Retry from the menu bar panel." = "Het spraakmodel is niet beschikbaar. Probeer het opnieuw via het paneel in de menubalk.";
 "The speech model isn't loaded." = "Het spraakmodel is niet geladen.";
 "The speech model isn't ready yet." = "Het spraakmodel is nog niet gereed.";
 "The translator and the shortcut that translates selected text." = "De vertaler en de toetscombinatie die geselecteerde tekst vertaalt.";

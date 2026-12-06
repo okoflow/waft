@@ -63,7 +63,7 @@
 "Checking…" = "正在检查…";
 "Choose File…" = "选取文件…";
 "Choose Languages…" = "选取语言…";
-"Choose Retry Last Dictation in the Waft menu." = "请在Waft菜单中选择“重试上次听写”。";
+"Choose Retry Last Dictation in the menu bar panel." = "请在菜单栏面板中选择“重试上次听写”。";
 "Choose" = "选取";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "使用自己密钥的Claude或OpenAI，或Mac上的本地模型。";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude、OpenAI 或本地服务器，密钥和指令";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "无法使用所选的麦克风。";
 "The file has no sound to transcribe." = "此文件没有可转写的音频。";
 "The key, how to start, the microphone, and sounds" = "按键、开始方式、麦克风和声音";
-"The languages you chose in Settings › Dictation." = "你在“设置”›“听写”中选择的语言。";
+"The languages you chose in Settings › Speech." = "你在“设置”›“语音”中选择的语言。";
 "The languages you speak and the speech model" = "你说的语言和语音识别模型";
 "The local server's model, chosen above." = "本地服务器的模型，在上方选择。";
 "The microphone didn't start." = "麦克风未能启动。";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "尚未下载语音识别模型“%@”。";
 "The speech model doesn't know one of the chosen languages." = "语音识别模型不支持所选语言中的一种。";
 "The speech model has no tokenizer." = "语音识别模型缺少分词器。";
-"The speech model isn't available. Retry from the menu." = "语音识别模型不可用。请从菜单中重试。";
+"The speech model isn't available. Retry from the menu bar panel." = "语音识别模型不可用。请从菜单栏面板中重试。";
 "The speech model isn't loaded." = "语音识别模型未载入。";
 "The speech model isn't ready yet." = "语音识别模型尚未就绪。";
 "The translator and the shortcut that translates selected text." = "翻译工具，以及翻译所选文本的快捷键。";
