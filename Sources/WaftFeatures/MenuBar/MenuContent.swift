@@ -27,14 +27,15 @@ struct MenuContent: View {
 
         Divider()
 
-        DictationMenu(
-            settings: model.settings,
-            pro: model.pro,
-            app: model.frontmostApp.app,
-            shortcutTitle: model.shortcuts.title(for: .modeCycle),
-            showPro: { model.showSettings(.pro) },
-            chooseLanguages: { model.showSettings(.dictation) },
-        )
+        ModeMenu(settings: model.settings, pro: model.pro, shortcutTitle: model.shortcuts.title(for: .modeCycle)) {
+            model.showSettings(.pro)
+        }
+
+        if let app = model.frontmostApp.app {
+            AppModeMenu(app: app, settings: model.settings, pro: model.pro) { model.showSettings(.pro) }
+        }
+
+        LanguageMenu(settings: model.settings) { model.showSettings(.dictation) }
 
         Divider()
 
@@ -42,16 +43,19 @@ struct MenuContent: View {
             Button("Retry Last Dictation", action: model.queue.retryFailedDictation)
         }
 
-        RecentMenu(history: model.history, queue: model.queue) { model.showSettings(.history) }
+        Button("Copy Last Dictation", action: model.queue.copyLatestTranscript)
+            .disabled(model.queue.latestTranscript == nil)
+
+        RecentMenu(history: model.history) { model.showSettings(.history) }
+
+        Button(model.transcription.isLocked ? "Transcribe File (Waft+)…" : "Transcribe File…") {
+            model.showTranscription()
+        }
 
         Button(model.translator.isLocked ? "Translator (Waft+)…" : "Translator…") {
             model.showTranslator()
         }
         .keyboardShortcut(translatorShortcut)
-
-        Button(model.transcription.isLocked ? "Transcribe File (Waft+)…" : "Transcribe File…") {
-            model.showTranscription()
-        }
 
         Divider()
 

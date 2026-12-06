@@ -8,9 +8,6 @@
 "%@ rejected the API key" = "%@ ปฏิเสธคีย์ API";
 "%@ returned an error" = "%@ ส่งข้อผิดพลาดกลับมา";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "ภาษา%@ ฟังดูคล้ายกัน ถ้า Waft สับสน ให้เลือกภาษาใดภาษาหนึ่งเป็นภาษาที่พูด";
-"%@ · %@ → %@" = "%@ · %@ → %@";
-"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
-"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · ผิดพลาดน้อยกว่า ช้ากว่า %lld–%lld เท่า";
 "%@ · quickest" = "%@ · เร็วที่สุด";
 "%@'s answer couldn't be used" = "ไม่สามารถใช้คำตอบจาก %@ ได้";
@@ -56,6 +53,7 @@
 "Apps that use this mode go back to the default mode." = "แอปที่ใช้โหมดนี้จะกลับไปใช้โหมดเริ่มต้น";
 "Apps" = "แอป";
 "Audio and video files, transcribed on this Mac." = "ถอดเสียงจากไฟล์เสียงและวิดีโอบน Mac เครื่องนี้";
+"Automatic (%@)" = "อัตโนมัติ (%@)";
 "Automatic" = "อัตโนมัติ";
 "Back" = "ย้อนกลับ";
 "Both lists are saved as a JSON file you can edit." = "ทั้งสองรายการบันทึกไว้ในไฟล์ JSON ที่คุณแก้ไขได้";
@@ -158,7 +156,6 @@
 "Hold" = "กดค้าง";
 "How often you use each feature, never your words or audio." = "ความถี่ที่คุณใช้แต่ละคุณสมบัติ ไม่มีคำพูดหรือเสียงของคุณ";
 "How to start" = "วิธีเริ่ม";
-"I speak" = "ภาษาที่พูด";
 "Included" = "รวมอยู่แล้ว";
 "Install Update…" = "ติดตั้งรายการอัปเดต…";
 "Instructions" = "คำสั่ง";
@@ -170,6 +167,7 @@
 "Key %lld" = "ปุ่ม %lld";
 "Key saved" = "บันทึกคีย์แล้ว";
 "Language" = "ภาษา";
+"Language: %@" = "ภาษา: %@";
 "Languages" = "ภาษา";
 "Last %lld days" = "%lld วันที่ผ่านมา";
 "Left Command" = "Command ซ้าย";

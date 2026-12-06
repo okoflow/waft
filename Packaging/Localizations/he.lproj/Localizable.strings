@@ -8,9 +8,6 @@
 "%@ rejected the API key" = "מפתח ה-API נדחה על ידי %@";
 "%@ returned an error" = "התקבלה שגיאה מ-%@";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "השפות %@ נשמעות דומות. אם Waft מתבלבל ביניהן, יש לבחור באחת מהן כשפת הדיבור.";
-"%@ · %@ → %@" = "%@ · %@ → %@";
-"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
-"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · פחות שגיאות, איטי פי %lld–%lld";
 "%@ · quickest" = "%@ · המהיר ביותר";
 "%@'s answer couldn't be used" = "לא ניתן היה להשתמש בתשובה של %@";
@@ -56,6 +53,7 @@
 "Apps that use this mode go back to the default mode." = "יישומים שמשתמשים במצב זה יחזרו למצב ברירת המחדל.";
 "Apps" = "יישומים";
 "Audio and video files, transcribed on this Mac." = "קובצי שמע ווידאו, מתומללים ב-Mac זה.";
+"Automatic (%@)" = "אוטומטי (%@)";
 "Automatic" = "אוטומטי";
 "Back" = "חזרה";
 "Both lists are saved as a JSON file you can edit." = "שתי הרשימות נשמרות בקובץ JSON שניתן לערוך.";
@@ -158,7 +156,6 @@
 "Hold" = "לחיצה ארוכה";
 "How often you use each feature, never your words or audio." = "באיזו תדירות נעשה שימוש בכל מאפיין, לעולם לא המילים או השמע שלך.";
 "How to start" = "אופן ההפעלה";
-"I speak" = "אני מדבר/ת";
 "Included" = "כלול";
 "Install Update…" = "התקנת העדכון…";
 "Instructions" = "הוראות";
@@ -170,6 +167,7 @@
 "Key %lld" = "מקש %lld";
 "Key saved" = "המפתח נשמר";
 "Language" = "שפה";
+"Language: %@" = "שפה: %@";
 "Languages" = "שפות";
 "Last %lld days" = "%lld הימים האחרונים";
 "Left Command" = "מקש Command השמאלי";

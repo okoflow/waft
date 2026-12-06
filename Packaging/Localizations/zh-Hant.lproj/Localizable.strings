@@ -8,9 +8,6 @@
 "%@ rejected the API key" = "%@拒絕了API金鑰";
 "%@ returned an error" = "%@傳回了錯誤";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@的發音相近。若Waft將它們混淆，請將其中一種設為辨識語言。";
-"%@ · %@ → %@" = "%@ · %@ → %@";
-"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
-"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · 錯誤較少，慢%lld–%lld倍";
 "%@ · quickest" = "%@ · 最快";
 "%@'s answer couldn't be used" = "無法使用%@的回應";
@@ -56,6 +53,7 @@
 "Apps that use this mode go back to the default mode." = "使用此模式的App將改回預設模式。";
 "Apps" = "App";
 "Audio and video files, transcribed on this Mac." = "在此Mac上轉錄音訊和影片檔案。";
+"Automatic (%@)" = "自動（%@）";
 "Automatic" = "自動";
 "Back" = "返回";
 "Both lists are saved as a JSON file you can edit." = "兩個列表都會儲存成可編輯的JSON檔案。";
@@ -158,7 +156,6 @@
 "Hold" = "按住";
 "How often you use each feature, never your words or audio." = "僅包含各項功能的使用次數，絕不包含你說的內容或音訊。";
 "How to start" = "啟動方式";
-"I speak" = "我說";
 "Included" = "已包含";
 "Install Update…" = "安裝更新項目⋯";
 "Instructions" = "指示";
@@ -170,6 +167,7 @@
 "Key %lld" = "按鍵%lld";
 "Key saved" = "金鑰已儲存";
 "Language" = "語言";
+"Language: %@" = "語言：%@";
 "Languages" = "語言";
 "Last %lld days" = "過去%lld天";
 "Left Command" = "左側Command鍵";

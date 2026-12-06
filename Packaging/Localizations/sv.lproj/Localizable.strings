@@ -8,9 +8,6 @@
 "%@ rejected the API key" = "%@ avvisade API-nyckeln";
 "%@ returned an error" = "%@ svarade med ett fel";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "Språken %@ låter lika. Om Waft blandar ihop dem väljer du ett av dem som talat språk.";
-"%@ · %@ → %@" = "%@ · %@ → %@";
-"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
-"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · färre fel, %lld–%lld× långsammare";
 "%@ · quickest" = "%@ · snabbast";
 "%@'s answer couldn't be used" = "svaret från %@ kunde inte användas";
@@ -56,6 +53,7 @@
 "Apps that use this mode go back to the default mode." = "Appar som använder det här läget återgår till standardläget.";
 "Apps" = "Appar";
 "Audio and video files, transcribed on this Mac." = "Ljud- och videofiler, transkriberade på den här datorn.";
+"Automatic (%@)" = "Automatiskt (%@)";
 "Automatic" = "Automatiskt";
 "Back" = "Tillbaka";
 "Both lists are saved as a JSON file you can edit." = "Båda listorna sparas i en JSON-fil som du kan redigera.";
@@ -158,7 +156,6 @@
 "Hold" = "Håll ned";
 "How often you use each feature, never your words or audio." = "Hur ofta du använder varje funktion, aldrig dina ord eller ljud.";
 "How to start" = "Så startar du";
-"I speak" = "Jag talar";
 "Included" = "Ingår";
 "Install Update…" = "Installera uppdatering…";
 "Instructions" = "Instruktioner";
@@ -170,6 +167,7 @@
 "Key %lld" = "Tangent %lld";
 "Key saved" = "Nyckeln har sparats";
 "Language" = "Språk";
+"Language: %@" = "Språk: %@";
 "Languages" = "Språk";
 "Last %lld days" = "Senaste %lld dagarna";
 "Left Command" = "Vänster kommandotangent";

@@ -8,9 +8,6 @@
 "%@ rejected the API key" = "%@가 API 키를 거부함";
 "%@ returned an error" = "%@에서 오류를 반환함";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@는 발음이 비슷합니다. Waft가 혼동하면 그중 하나를 ‘말하는 언어’로 선택하세요.";
-"%@ · %@ → %@" = "%@ · %@ → %@";
-"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
-"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · 오류가 적음, %lld~%lld배 느림";
 "%@ · quickest" = "%@ · 가장 빠름";
 "%@'s answer couldn't be used" = "%@의 응답을 사용할 수 없음";
@@ -56,6 +53,7 @@
 "Apps that use this mode go back to the default mode." = "이 모드를 쓰는 앱은 기본 모드로 돌아갑니다.";
 "Apps" = "앱";
 "Audio and video files, transcribed on this Mac." = "오디오 및 비디오 파일을 이 Mac에서 전사합니다.";
+"Automatic (%@)" = "자동(%@)";
 "Automatic" = "자동";
 "Back" = "뒤로";
 "Both lists are saved as a JSON file you can edit." = "두 목록 모두 편집할 수 있는 JSON 파일로 저장됩니다.";
@@ -158,7 +156,6 @@
 "Hold" = "길게 누르기";
 "How often you use each feature, never your words or audio." = "각 기능의 사용 횟수만 보내며, 말한 내용이나 오디오는 보내지 않습니다.";
 "How to start" = "시작 방법";
-"I speak" = "말하는 언어";
 "Included" = "사용 가능";
 "Install Update…" = "업데이트 설치…";
 "Instructions" = "지시문";
@@ -170,6 +167,7 @@
 "Key %lld" = "키 %lld";
 "Key saved" = "키 저장됨";
 "Language" = "언어";
+"Language: %@" = "언어: %@";
 "Languages" = "언어";
 "Last %lld days" = "최근 %lld일";
 "Left Command" = "왼쪽 Command";

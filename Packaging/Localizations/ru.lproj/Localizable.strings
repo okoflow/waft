@@ -8,9 +8,6 @@
 "%@ rejected the API key" = "%@ не принимает ключ API";
 "%@ returned an error" = "%@ сообщает об ошибке";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@ звучат похоже. Если Waft их путает, выберите один из них как язык речи.";
-"%@ · %@ → %@" = "%@ · %@ → %@";
-"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
-"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · меньше ошибок, в %lld–%lld раза медленнее";
 "%@ · quickest" = "%@ · самая быстрая";
 "%@'s answer couldn't be used" = "не удалось использовать ответ (%@)";
@@ -56,6 +53,7 @@
 "Apps that use this mode go back to the default mode." = "Приложения с этим режимом вернутся к режиму по умолчанию.";
 "Apps" = "Приложения";
 "Audio and video files, transcribed on this Mac." = "Аудио и видео расшифровываются прямо на этом Mac.";
+"Automatic (%@)" = "Автоматически (%@)";
 "Automatic" = "Автоматически";
 "Back" = "Назад";
 "Both lists are saved as a JSON file you can edit." = "Оба списка хранятся в файле JSON, который можно править.";
@@ -158,7 +156,6 @@
 "Hold" = "Удерживать";
 "How often you use each feature, never your words or audio." = "Только то, как часто вы используете каждую функцию. Ваши слова и аудио не передаются.";
 "How to start" = "Как начинать";
-"I speak" = "Я говорю";
 "Included" = "Доступно";
 "Install Update…" = "Установить обновление…";
 "Instructions" = "Инструкции";
@@ -170,6 +167,7 @@
 "Key %lld" = "Клавиша %lld";
 "Key saved" = "Ключ сохранён";
 "Language" = "Язык";
+"Language: %@" = "Язык: %@";
 "Languages" = "Языки";
 "Last %lld days" = "Последние %lld дней";
 "Left Command" = "Левый Command";

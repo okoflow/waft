@@ -8,9 +8,6 @@
 "%@ rejected the API key" = "%@ API anahtarını reddetti";
 "%@ returned an error" = "%@ bir hata döndürdü";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@ birbirine benziyor. Waft bunları karıştırırsa birini konuşulan dil olarak seçin.";
-"%@ · %@ → %@" = "%@ · %@ → %@";
-"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
-"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · daha az hata, %lld–%lld kat daha yavaş";
 "%@ · quickest" = "%@ · en hızlı";
 "%@'s answer couldn't be used" = "%@ kullanılamayan bir yanıt döndürdü";
@@ -56,6 +53,7 @@
 "Apps that use this mode go back to the default mode." = "Bu modu kullanan uygulamalar saptanmış moda döner.";
 "Apps" = "Uygulamalar";
 "Audio and video files, transcribed on this Mac." = "Bu Mac’te yazıya çevrilen ses ve video dosyaları.";
+"Automatic (%@)" = "Otomatik (%@)";
 "Automatic" = "Otomatik";
 "Back" = "Geri";
 "Both lists are saved as a JSON file you can edit." = "İki liste de düzenleyebileceğiniz bir JSON dosyasında saklanır.";
@@ -158,7 +156,6 @@
 "Hold" = "Basılı tut";
 "How often you use each feature, never your words or audio." = "Her özelliği ne sıklıkta kullandığınız; sözleriniz veya sesiniz asla.";
 "How to start" = "Başlatma yöntemi";
-"I speak" = "Konuştuğum dil";
 "Included" = "Dahil";
 "Install Update…" = "Güncellemeyi Yükle…";
 "Instructions" = "Talimatlar";
@@ -170,6 +167,7 @@
 "Key %lld" = "Tuş %lld";
 "Key saved" = "Anahtar kaydedildi";
 "Language" = "Dil";
+"Language: %@" = "Dil: %@";
 "Languages" = "Diller";
 "Last %lld days" = "Son %lld gün";
 "Left Command" = "Sol Komut";

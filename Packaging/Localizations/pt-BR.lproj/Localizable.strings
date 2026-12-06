@@ -8,9 +8,6 @@
 "%@ rejected the API key" = "%@ rejeitou a chave de API";
 "%@ returned an error" = "%@ retornou um erro";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@ soam parecidos. Se o Waft os confundir, escolha um como idioma falado.";
-"%@ · %@ → %@" = "%@ · %@ → %@";
-"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
-"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · menos erros, %lld–%lld× mais lento";
 "%@ · quickest" = "%@ · o mais rápido";
 "%@'s answer couldn't be used" = "%@ retornou uma resposta inutilizável";
@@ -56,6 +53,7 @@
 "Apps that use this mode go back to the default mode." = "Os apps que usam este modo voltam ao modo padrão.";
 "Apps" = "Apps";
 "Audio and video files, transcribed on this Mac." = "Arquivos de áudio e vídeo, transcritos neste Mac.";
+"Automatic (%@)" = "Automático (%@)";
 "Automatic" = "Automático";
 "Back" = "Voltar";
 "Both lists are saved as a JSON file you can edit." = "As duas listas ficam em um arquivo JSON que você pode editar.";
@@ -158,7 +156,6 @@
 "Hold" = "Manter pressionado";
 "How often you use each feature, never your words or audio." = "Com que frequência você usa cada recurso, nunca suas palavras nem o áudio.";
 "How to start" = "Como começar";
-"I speak" = "Eu falo";
 "Included" = "Incluído";
 "Install Update…" = "Instalar Atualização…";
 "Instructions" = "Instruções";
@@ -170,6 +167,7 @@
 "Key %lld" = "Tecla %lld";
 "Key saved" = "Chave salva";
 "Language" = "Idioma";
+"Language: %@" = "Idioma: %@";
 "Languages" = "Idiomas";
 "Last %lld days" = "Últimos %lld dias";
 "Left Command" = "Command Esquerda";

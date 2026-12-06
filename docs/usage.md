@@ -26,14 +26,14 @@ The dictation key is <kbd>right ⌥</kbd>. To change it, click **Dictation key**
 
 ![Settings with the languages](../.github/screenshots/languages.jpg)
 
-Waft understands 45 languages. Add the ones you speak with **Add Language** in Settings › Dictation, and Waft detects which one you speak each time; fewer languages detect faster and more accurately. To skip detection, choose a **Spoken language** there or under **I speak** in the menu. Translate detects the language when the spoken one is the language it translates into.
+Waft understands 45 languages. Add the ones you speak with **Add Language** in Settings › Dictation, and Waft detects which one you speak each time; fewer languages detect faster and more accurately. To skip detection, choose a **Spoken language** there or in the **Language** menu.
 
 - Languages that sound alike get mixed up when enabled together, such as Russian and Ukrainian, Danish and Norwegian, Indonesian and Malay, or Serbian, Croatian, and Bosnian. Choose the one you speak as the **Spoken language**.
 - Chinese and Serbian have a **Writing system** in Settings › Dictation: Simplified or Traditional characters, and Latin or Cyrillic letters. Waft converts what you dictate, transcribe, or translate into that language into it, but not what your own modes, an edit by voice, or a fix of selected text return.
 
 ## Modes
 
-Light is the default. Choose a mode under **Mode** in the dictation submenu of the menu or in Settings › Writing, or press <kbd>⌃</kbd><kbd>⌥</kbd><kbd>M</kbd> for the next one.
+Light is the default. Choose a mode under **Mode** in the menu or in Settings › Writing, or press <kbd>⌃</kbd><kbd>⌥</kbd><kbd>M</kbd> for the next one.
 
 | Mode | What it does | AI model |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Light is the default. Choose a mode under **Mode** in the dictation submenu of t
 | Translate | Translates into **Translate into** in Settings › Writing, English by default. **Two-way with** adds a second language, so with English and Russian each comes out in the other | Yes |
 | Your modes | Follow the instructions you wrote | Yes |
 
-The menu's dictation row names the mode and the languages, such as "Light · Automatic" or "Translate · Automatic → English". Its submenu holds **Mode**, **I speak**, and, in Translate, **Translate into**. With **Two-way with**, Waft also goes by the alphabet of what it heard, so a short phrase in Russian that Whisper takes for English still comes out in English. The HUD names the direction, such as "Russian → English".
+In Translate, a **Spoken language** that is also **Translate into** doesn't apply, and Waft detects the language you speak. With **Two-way with**, Waft also goes by the alphabet of what it heard, so a short phrase in Russian that Whisper takes for English still comes out in English. The HUD names the direction, such as "Russian → English".
 
 When the AI model can't be used, Waft pastes the Light text and the HUD shows "Without AI". [The AI modes use Light](troubleshooting.md#the-ai-modes-use-light) lists the reasons.
 
@@ -69,7 +69,7 @@ Choose the **Provider** in Settings › AI Models, Claude by default.
 - **New Mode** under **Your modes** adds a mode from a name and instructions, such as "reply as a short, friendly email and sign with my name". Where they say nothing, Waft removes hesitations, fixes grammar and punctuation, and keeps your language.
 - **Delete Mode…** removes one. Apps that used it switch to the default mode, or to Light if it was the default.
 - **Run** in **Try it** on a mode's page runs the sentence under **You say** through your AI model, without the dictionary.
-- Give an app its own mode, such as Formal in Mail, with **Mode in *app*** in the dictation submenu while the app is in front, or **Add App…** in Settings › Writing › Apps.
+- Give an app its own mode, such as Formal in Mail, with **Mode in *app*** in the menu while the app is in front, or **Add App…** in Settings › Writing › Apps.
 
 ## Editing by voice
 
@@ -142,7 +142,7 @@ Four shortcuts work in any app. To change one, click it and press a key with Com
 
 ![The menu bar menu](../.github/screenshots/menu.jpg)
 
-Waft lives in the menu bar and shows in the Dock only while Settings, the setup guide, the file transcription window, or an update prompt is open. Under **Recent Dictations**, **Copy Last Dictation** copies the latest text, pasted or not, within 10 minutes of the dictation, and the list below it one of your last five.
+Waft lives in the menu bar and shows in the Dock only while Settings, the setup guide, the file transcription window, or an update prompt is open. **Copy Last Dictation** copies the latest text, pasted or not, within 10 minutes of the dictation, and **Recent Dictations** one of your last five.
 
 **Retry Last Dictation** appears for 10 minutes after a recognition that failed, in whole or in part, and copies its text. Only the latest dictation that needs it can be retried: one that fails or misses a part takes the place of an earlier one, and one that Waft recognizes in full leaves the earlier one in the menu. A retry of a dictation that missed a part puts the whole text in place of the part in the history, and the statistics count the dictation once.
 

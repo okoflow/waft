@@ -8,9 +8,6 @@
 "%@ rejected the API key" = "%@ heeft de API-sleutel geweigerd";
 "%@ returned an error" = "%@ heeft een fout gemeld";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@ lijken qua klank op elkaar. Als Waft ze verwart, kies er dan één als gesproken taal.";
-"%@ · %@ → %@" = "%@ · %@ → %@";
-"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
-"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · minder fouten, %lld–%lld× trager";
 "%@ · quickest" = "%@ · het snelst";
 "%@'s answer couldn't be used" = "het antwoord van %@ was onbruikbaar";
@@ -56,6 +53,7 @@
 "Apps that use this mode go back to the default mode." = "Apps die deze modus gebruiken, gaan terug naar de standaardmodus.";
 "Apps" = "Apps";
 "Audio and video files, transcribed on this Mac." = "Audio- en videobestanden, getranscribeerd op deze Mac.";
+"Automatic (%@)" = "Automatisch (%@)";
 "Automatic" = "Automatisch";
 "Back" = "Vorige";
 "Both lists are saved as a JSON file you can edit." = "Beide lijsten worden bewaard in een JSON-bestand dat je kunt wijzigen.";
@@ -158,7 +156,6 @@
 "Hold" = "Ingedrukt houden";
 "How often you use each feature, never your words or audio." = "Hoe vaak je elke functie gebruikt, nooit je woorden of audio.";
 "How to start" = "Zo start je";
-"I speak" = "Ik spreek";
 "Included" = "Inbegrepen";
 "Install Update…" = "Installeer update…";
 "Instructions" = "Instructies";
@@ -170,6 +167,7 @@
 "Key %lld" = "Toets %lld";
 "Key saved" = "Sleutel bewaard";
 "Language" = "Taal";
+"Language: %@" = "Taal: %@";
 "Languages" = "Talen";
 "Last %lld days" = "Afgelopen %lld dagen";
 "Left Command" = "Linker Command";

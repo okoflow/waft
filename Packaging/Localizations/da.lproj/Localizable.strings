@@ -8,9 +8,6 @@
 "%@ rejected the API key" = "%@ afviste API-nøglen";
 "%@ returned an error" = "%@ svarede med en fejl";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@ lyder ens. Hvis Waft forveksler dem, skal du vælge ét af dem som talesprog.";
-"%@ · %@ → %@" = "%@ · %@ → %@";
-"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
-"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · færre fejl, %lld–%lld× langsommere";
 "%@ · quickest" = "%@ · hurtigst";
 "%@'s answer couldn't be used" = "svaret fra %@ kunne ikke bruges";
@@ -56,6 +53,7 @@
 "Apps that use this mode go back to the default mode." = "Apps, der bruger denne tilstand, går tilbage til standardtilstanden.";
 "Apps" = "Apps";
 "Audio and video files, transcribed on this Mac." = "Lyd- og videoarkiver, transskriberet på denne Mac.";
+"Automatic (%@)" = "Automatisk (%@)";
 "Automatic" = "Automatisk";
 "Back" = "Tilbage";
 "Both lists are saved as a JSON file you can edit." = "Begge lister gemmes i et JSON-arkiv, som du kan redigere.";
@@ -158,7 +156,6 @@
 "Hold" = "Hold nede";
 "How often you use each feature, never your words or audio." = "Hvor ofte du bruger hver funktion, aldrig dine ord eller lyd.";
 "How to start" = "Sådan starter du";
-"I speak" = "Jeg taler";
 "Included" = "Inkluderet";
 "Install Update…" = "Installer opdatering…";
 "Instructions" = "Instruktioner";
@@ -170,6 +167,7 @@
 "Key %lld" = "Tast %lld";
 "Key saved" = "Nøgle gemt";
 "Language" = "Sprog";
+"Language: %@" = "Sprog: %@";
 "Languages" = "Sprog";
 "Last %lld days" = "Seneste %lld dage";
 "Left Command" = "Venstre Kommando";

@@ -8,9 +8,6 @@
 "%@ rejected the API key" = "%@ rejected the API key";
 "%@ returned an error" = "%@ returned an error";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@ sound alike. If Waft mixes them up, choose one as the spoken language.";
-"%@ · %@ → %@" = "%@ · %@ → %@";
-"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
-"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · fewer mistakes, %lld–%lld× slower";
 "%@ · quickest" = "%@ · quickest";
 "%@'s answer couldn't be used" = "%@'s answer couldn't be used";
@@ -56,6 +53,7 @@
 "Apps that use this mode go back to the default mode." = "Apps that use this mode go back to the default mode.";
 "Apps" = "Apps";
 "Audio and video files, transcribed on this Mac." = "Audio and video files, transcribed on this Mac.";
+"Automatic (%@)" = "Automatic (%@)";
 "Automatic" = "Automatic";
 "Back" = "Back";
 "Both lists are saved as a JSON file you can edit." = "Both lists are saved as a JSON file you can edit.";
@@ -158,7 +156,6 @@
 "Hold" = "Hold";
 "How often you use each feature, never your words or audio." = "How often you use each feature, never your words or audio.";
 "How to start" = "How to start";
-"I speak" = "I speak";
 "Included" = "Included";
 "Install Update…" = "Install Update…";
 "Instructions" = "Instructions";
@@ -170,6 +167,7 @@
 "Key %lld" = "Key %lld";
 "Key saved" = "Key saved";
 "Language" = "Language";
+"Language: %@" = "Language: %@";
 "Languages" = "Languages";
 "Last %lld days" = "Last %lld days";
 "Left Command" = "Left Command";
