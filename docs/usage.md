@@ -14,7 +14,7 @@ Hold the dictation key, speak, and let go. After pasting, the HUD at the top of 
 
 ### The dictation key
 
-The dictation key is <kbd>right ⌥</kbd>. To change it, click **Dictation key** in Settings › Dictation and press Option, Command, Shift, or Control on either side, Fn (🌐), or a function key. Keys that type text and the editing key don't work. **How to start** in the same pane sets what the key does:
+The dictation key is <kbd>right ⌥</kbd>. To change it, click **Dictation key** in Settings › Dictation and press Option, Command, Shift, or Control on either side, Fn (🌐), or a function key. Keys that type text and the editing key don't work. **How to start** on the same page sets what the key does:
 
 | How to start                 | What the key does                                                           |
 | ---------------------------- | --------------------------------------------------------------------------- |
@@ -41,7 +41,7 @@ Light is the default. Choose a mode under **Mode** in the menu bar panel or in S
 | Light | Removes hesitations such as "um", tidies the spacing, capitalizes, and adds a period. In 19 languages, "new line" or "new paragraph", said as a phrase of its own with a short pause around it, starts one | No |
 | Clean | Also removes filler words and false starts, keeps your final version in your language, and fixes grammar and punctuation. Spoken punctuation such as "comma", dates, times, and amounts become marks and digits, and an explicit enumeration, such as "first…, second…", goes on numbered lines | Yes |
 | Formal | Clean in a polite business tone, keeping how you address the reader (*du* or *Sie*) | Yes |
-| Translate | Translates into **Translate into** in Settings › Translation, English by default. **Two-way with** adds a second language, so with English and Russian each comes out in the other | Yes |
+| Translate | Translates into **Translate into** under **Translate mode** in Settings › Translation, English by default. **Two-way with** adds a second language, so with English and Russian each comes out in the other | Yes |
 | Your modes | Follow the instructions you wrote | Yes |
 
 In Translate, a **Spoken language** that is also **Translate into** doesn't apply, and Waft detects the language you speak. With **Two-way with**, Waft also goes by the alphabet of what it heard, so a short phrase in Russian that Whisper takes for English still comes out in English. The HUD names the direction, such as "Russian → English".
@@ -81,7 +81,7 @@ Waft reads the selection through Accessibility, so an edit doesn't work in an ap
 
 **Translator…** in the menu bar panel, or <kbd>⌃</kbd><kbd>⌥</kbd><kbd>T</kbd> in any app, opens a floating panel with your text on the left and its translation on the right. Type or paste up to 5,000 characters, or dictate; the AI model translates when you stop typing.
 
-- The left half detects the language unless you choose one. The right half translates into **Translate into**, English by default, and text already in that language into **Two-way with**, as Translate does. Change **Translate into** in the panel, and both in Settings › Translation.
+- The left half detects the language unless you choose one. The right half translates into **Translate into**, English by default, and text already in that language into **Two-way with**, as Translate does. Change **Translate into** in the panel, and both under **Translator** in Settings › Translation.
 - When the text is in one of the two languages on the right, Waft goes by that instead of the language you chose on the left and shows "detected" next to it.
 - A click on the translation copies all of it; select a part to copy only that. The arrows between the halves, or <kbd>⌘</kbd><kbd>⇧</kbd><kbd>S</kbd>, swap the texts and the languages.
 - <kbd>Esc</kbd>, a click outside the panel, or switching apps or desktops closes it, and the text is there the next time you open it.
@@ -163,7 +163,7 @@ To hide the icon, turn off **Show in menu bar** in Settings › General. Dictati
 
 ## Updates
 
-Waft checks for updates once a day and asks before installing one. To check only with **Check Now** in Settings › General or **Check for Updates…** under **⋯** in the menu bar panel, turn off **Check for updates automatically** there. Waft installs only an update signed with the project's key.
+Waft checks for updates once a day and asks before installing one. To check only with **Check Now** in Settings › General or **Check for Updates…** under **⋯** in the menu bar panel, turn off **Check for updates automatically** in Settings › General. Waft installs only an update signed with the project's key.
 
 ## Waft+
 
