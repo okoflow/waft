@@ -20,8 +20,8 @@ struct HistoryModelTests {
     }
 
     @Test
-    func `offers the five newest entries for the menu`() {
-        #expect(model(entries: 7).recentEntries.map(\.text) == ["Entry 7", "Entry 6", "Entry 5", "Entry 4", "Entry 3"])
+    func `offers the three newest entries for the menu bar panel`() {
+        #expect(model(entries: 7).recentEntries.map(\.text) == ["Entry 7", "Entry 6", "Entry 5"])
     }
 
     @Test
