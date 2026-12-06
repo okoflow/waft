@@ -131,6 +131,15 @@ custom_rules:
       - doccomment
     message: Say it with a name, a type, or a log message instead of a comment.
 
+  no_logical_operators:
+    included:
+      - Sources/.*\.swift
+    name: No Logical Operators
+    regex: '&&|\|\|'
+    excluded_match_kinds:
+      - string
+    message: Separate conditions with commas, return early from a guard, or use [first, second].contains(true).
+
   no_nil_coalescing:
     name: No Nil-Coalescing
     regex: '\?\?'

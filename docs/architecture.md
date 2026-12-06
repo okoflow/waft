@@ -27,7 +27,7 @@ flowchart TD
 
 `WaftCore` has a folder per domain, `WaftPlatform` per area of the system, and `WaftFeatures` per feature, each named after what it holds; `WaftSpeech` is flat. New code goes into the folder it belongs to, or a new one beside it: a rule that needs no system access into `WaftCore`, code that touches macOS or the network into a `WaftPlatform` adapter behind a `WaftCore` interface, and state and views into `WaftFeatures`.
 
-In `WaftFeatures`, a model or view that one screen uses lives with that screen. `App` holds `AppModel`, which builds every model from `AppDependencies` and wires them together, `Models` holds the state that several features share, `DesignSystem` what several views share, and `Settings` has a folder per pane.
+In `WaftFeatures`, a model or view that one screen uses lives with that screen. `App` holds `AppModel`, which builds every model from `AppDependencies` and wires them together, `Models` holds the state that several features share, `DesignSystem` what several views share, and `Settings` has a folder per page, `Shared` for what several pages use, and `Window` for the window around them.
 
 `Tests` has a Swift Testing target for every module but `Waft`, laid out as [Tests](../CONTRIBUTING.md#tests) describes. `Packaging` holds the rest of the app bundle and the Homebrew cask template, and `scripts` the shell scripts that `make` runs.
 

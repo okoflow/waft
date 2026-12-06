@@ -13,7 +13,9 @@ struct PermissionRow: View {
     }
 
     private var needsReAdding: Bool {
-        permission == .accessibility && !isGranted && offersRequest && relaunch != nil && monitor.needsAccessibilityReAdded
+        guard permission == .accessibility, !isGranted, offersRequest, relaunch != nil else { return false }
+
+        return monitor.needsAccessibilityReAdded
     }
 
     var body: some View {

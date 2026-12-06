@@ -4,7 +4,7 @@ struct MenuFooter: View {
     let model: AppModel
 
     private var hasMore: Bool {
-        model.pro.license == nil || model.updates.isAvailable
+        [model.pro.license == nil, model.updates.isAvailable].contains(true)
     }
 
     var body: some View {

@@ -142,7 +142,7 @@ final class OnboardingModel {
 
     private func shows(_ step: Step) -> Bool {
         switch step {
-        case .welcome: !isResuming || !missingPermissions.isEmpty
+        case .welcome: [!isResuming, !missingPermissions.isEmpty].contains(true)
         case .practice, .done: !isResuming
         case .usage: asksAboutUsage
         }

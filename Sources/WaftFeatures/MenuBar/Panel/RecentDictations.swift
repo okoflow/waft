@@ -2,8 +2,6 @@ import SwiftUI
 import WaftCore
 
 struct RecentDictations: View {
-    private static let count = 3
-
     let history: HistoryModel
     let copied: CopyFeedback<Date>
     let canCopyLatest: Bool
@@ -11,7 +9,7 @@ struct RecentDictations: View {
     let showHistory: () -> Void
 
     var body: some View {
-        let entries = Array(history.recentEntries.prefix(Self.count))
+        let entries = history.recentEntries
 
         VStack(alignment: .leading, spacing: Metrics.inlineSpacing) {
             HStack {
@@ -81,7 +79,7 @@ private struct RecentRow: View {
                 Spacer(minLength: 0)
 
                 trailing
-                    .foregroundStyle(isNewest || isCopied ? Palette.accentText : Palette.secondaryText)
+                    .foregroundStyle([isNewest, isCopied].contains(true) ? Palette.accentText : Palette.secondaryText)
             }
             .font(.rowDetail)
             .padding(.horizontal, Metrics.rowPadding)

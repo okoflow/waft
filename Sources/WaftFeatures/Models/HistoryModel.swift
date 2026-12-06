@@ -21,7 +21,7 @@ final class HistoryModel {
     }
 
     private static let pageSize = 50
-    private static let recentCount = 5
+    private static let recentCount = 3
 
     private(set) var history: DictationHistory
     private(set) var hasUnreadableHistory = false
