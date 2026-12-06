@@ -5,6 +5,7 @@ extension Font {
     static let heroTitle = Font.system(size: 26, weight: .bold)
     static let proTitle = Font.system(size: 22, weight: .bold)
     static let sectionTitle = Font.system(size: 13, weight: .bold)
+    static let panelHeading = Font.system(size: 11, weight: .semibold)
     static let sidebarGroup = Font.system(size: 11, weight: .semibold)
     static let rowTitle = Font.system(size: 13)
     static let rowDetail = Font.system(size: 11)

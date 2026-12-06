@@ -39,4 +39,9 @@ enum Metrics {
     static let windowPadding: CGFloat = 24
     static let windowSpacing: CGFloat = 20
     static let translatorTextSize: CGFloat = 16
+    static let panelWidth: CGFloat = 360
+    static let panelPadding: CGFloat = 12
+    static let panelSpacing: CGFloat = 12
+    static let choiceSpacing: CGFloat = 2
+    static let choicePadding: CGFloat = 9
 }

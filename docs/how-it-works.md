@@ -13,7 +13,7 @@ A press shorter than 0.3 seconds is a tap, and with **Hold or double-tap**, a se
 Waft skips recordings without speech, such as silence, key clicks, or steady noise. The rest goes to the speech model you chose, run on Core ML by [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift).
 
 - Whisper gets your dictionary terms as a hint, as many as fit in 200 characters.
-- Waft splits a long recording at pauses and recognizes it piece by piece. A piece that fails leaves a gap: Waft delivers the rest, shows "Part of the dictation is missing", and keeps the recording for **Retry Last Dictation** in the menu. The dictation fails only when the other pieces give no text.
+- Waft splits a long recording at pauses and recognizes it piece by piece. A piece that fails leaves a gap: Waft delivers the rest, shows "Part of the dictation is missing", and keeps the recording for **Retry Last Dictation** in the menu bar panel. The dictation fails only when the other pieces give no text.
 - A conversion into your writing system leaves your dictionary terms as you wrote them. Serbian converted from Latin to Cyrillic also keeps in Latin letters words with q, w, x, or y, digits, inner capitals, or two to four capitals, such as GitHub or API.
 - Waft drops segments that Whisper is unsure of, that repeat themselves, or that hold only a tag such as `[music]` or a stock phrase such as "Thanks for watching", and keeps the rest of the dictation.
 
@@ -75,5 +75,5 @@ Core ML compiles the model for your chip the first time it loads, which takes ab
 
 - Choosing the other model downloads and loads it while the current one keeps recognizing speech. Waft then deletes the files of the replaced model.
 - Without Waft+, Waft moves from Accurate to Fast the same way, so dictation never stops: Accurate keeps recognizing speech until Fast is downloaded and loaded, and only then does Waft delete it. The move starts when you remove your license and, after the trial ends, at your next dictation or the next launch, whichever comes first.
-- While Fast downloads, the line under **Speech model** in Settings › Dictation shows the download and says that Waft keeps using Accurate until Fast is ready. If the download fails, such as offline, Waft goes on with Accurate, and **Retry** there, **Retry Speech Model** in the menu, or the next launch tries again.
+- While Fast downloads, the line under **Speech model** in Settings › Dictation shows the download and says that Waft keeps using Accurate until Fast is ready. If the download fails, such as offline, Waft goes on with Accurate, and **Retry** there, **Retry Speech Model** in the menu bar panel, or the next launch tries again.
 - Changing the enabled languages reloads the model. A press while no model is loaded records nothing; the HUD says what the model is doing.

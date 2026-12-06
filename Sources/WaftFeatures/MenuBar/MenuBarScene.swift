@@ -19,12 +19,12 @@ package struct MenuBarScene: Scene {
         )
 
         MenuBarExtra(isInserted: isInserted) {
-            MenuContent(model: model)
+            MenuPanel(model: model)
         } label: {
             Image(nsImage: WaftMark.image)
                 .accessibilityLabel("Waft")
         }
-        .menuBarExtraStyle(.menu)
+        .menuBarExtraStyle(.window)
     }
 
     package init(model: AppModel) {

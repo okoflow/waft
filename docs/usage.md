@@ -26,14 +26,14 @@ The dictation key is <kbd>right ⌥</kbd>. To change it, click **Dictation key**
 
 ![Settings with the languages](../.github/screenshots/languages.jpg)
 
-Waft understands 45 languages. Add the ones you speak with **Add Language** in Settings › Dictation, and Waft detects which one you speak each time; fewer languages detect faster and more accurately. To skip detection, choose a **Spoken language** there or in the **Language** menu.
+Waft understands 45 languages. Add the ones you speak with **Add Language** in Settings › Dictation, and Waft detects which one you speak each time; fewer languages detect faster and more accurately. To skip detection, choose a **Spoken language** there or under **I speak** in the menu bar panel.
 
 - Languages that sound alike get mixed up when enabled together, such as Russian and Ukrainian, Danish and Norwegian, Indonesian and Malay, or Serbian, Croatian, and Bosnian. Choose the one you speak as the **Spoken language**.
 - Chinese and Serbian have a **Writing system** in Settings › Dictation: Simplified or Traditional characters, and Latin or Cyrillic letters. Waft converts what you dictate, transcribe, or translate into that language into it, but not what your own modes, an edit by voice, or a fix of selected text return.
 
 ## Modes
 
-Light is the default. Choose a mode under **Mode** in the menu or in Settings › Writing, or press <kbd>⌃</kbd><kbd>⌥</kbd><kbd>M</kbd> for the next one.
+Light is the default. Choose a mode under **Mode** in the menu bar panel or in Settings › Writing, or press <kbd>⌃</kbd><kbd>⌥</kbd><kbd>M</kbd> for the next one.
 
 | Mode | What it does | AI model |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ Choose the **Provider** in Settings › AI Models, Claude by default.
 - **New Mode** under **Your modes** adds a mode from a name and instructions, such as "reply as a short, friendly email and sign with my name". Where they say nothing, Waft removes hesitations, fixes grammar and punctuation, and keeps your language.
 - **Delete Mode…** removes one. Apps that used it switch to the default mode, or to Light if it was the default.
 - **Run** in **Try it** on a mode's page runs the sentence under **You say** through your AI model, without the dictionary.
-- Give an app its own mode, such as Formal in Mail, with **Mode in *app*** in the menu while the app is in front, or **Add App…** in Settings › Writing › Apps.
+- Give an app its own mode, such as Formal in Mail, under **In *app*** in the menu bar panel while the app is in front, or **Add App…** in Settings › Writing › Apps.
 
 ## Editing by voice
 
@@ -79,7 +79,7 @@ Waft reads the selection through Accessibility, so an edit doesn't work in an ap
 
 ## Translator
 
-**Translator…** in the menu, or <kbd>⌃</kbd><kbd>⌥</kbd><kbd>T</kbd> in any app, opens a floating panel with your text on the left and its translation on the right. Type or paste up to 5,000 characters, or dictate; the AI model translates when you stop typing.
+**Translator…** in the menu bar panel, or <kbd>⌃</kbd><kbd>⌥</kbd><kbd>T</kbd> in any app, opens a floating panel with your text on the left and its translation on the right. Type or paste up to 5,000 characters, or dictate; the AI model translates when you stop typing.
 
 - The left half detects the language unless you choose one. The right half translates into **Translate into**, English by default, and text already in that language into **Two-way with**, as Translate does. Change **Translate into** in the panel, and both in Settings › Translator.
 - When the text is in one of the two languages on the right, Waft goes by that instead of the language you chose on the left and shows "detected" next to it.
@@ -99,7 +99,7 @@ Waft reads the selection through Accessibility, or copies it with <kbd>⌘</kbd>
 
 ## Transcribing files
 
-**Transcribe File…** in the menu opens a window for recordings and videos. Drop a file on it or click **Choose File…**. Whisper transcribes it on your Mac in the language it detects or the one you choose under **Language**, with no mode or dictionary. Copy the text, or click **Save Text…** or **Save Subtitles…** for SRT subtitles. Dictation keeps working meanwhile.
+**Transcribe File…** in the menu bar panel opens a window for recordings and videos. Drop a file on it or click **Choose File…**. Whisper transcribes it on your Mac in the language it detects or the one you choose under **Language**, with no mode or dictionary. Copy the text, or click **Save Text…** or **Save Subtitles…** for SRT subtitles. Dictation keeps working meanwhile.
 
 ## Dictionary and snippets
 
@@ -138,13 +138,18 @@ Four shortcuts work in any app. To change one, click it and press a key with Com
 | **Translate selected text** | <kbd>⌃</kbd><kbd>⌥</kbd><kbd>⇧</kbd><kbd>T</kbd> | Settings › Translator |
 | **Fix selected text**       | <kbd>⌃</kbd><kbd>⌥</kbd><kbd>F</kbd>             | Settings › Translator |
 
-## The menu
+## The menu bar panel
 
-![The menu bar menu](../.github/screenshots/menu.jpg)
+![The menu bar panel](../.github/screenshots/menu.jpg)
 
-Waft lives in the menu bar and shows in the Dock only while Settings, the setup guide, the file transcription window, or an update prompt is open. **Copy Last Dictation** copies the latest text, pasted or not, within 10 minutes of the dictation, and **Recent Dictations** one of your last five.
+Waft lives in the menu bar and shows in the Dock only while Settings, the setup guide, the file transcription window, or an update prompt is open. Clicking its icon opens a panel:
 
-**Retry Last Dictation** appears for 10 minutes after a recognition that failed, in whole or in part, and copies its text. Only the latest dictation that needs it can be retried: one that fails or misses a part takes the place of an earlier one, and one that Waft recognizes in full leaves the earlier one in the menu. A retry of a dictation that missed a part puts the whole text in place of the part in the history, and the statistics count the dictation once.
+- The line on top says whether Waft is ready and which key starts a dictation. Above it, a button such as **Finish Setup…** or **Install Update…** shows when something needs you.
+- **Mode**, **I speak**, and **In *app*** are rows of buttons: the highlighted one applies, and a click on another switches to it. **Translate into** joins them while Translate applies, and **+** opens the list of languages in Settings › Dictation. A row that doesn't fit wraps to a second line.
+- **Recent** lists your last three dictations; click one to copy it, or **Show History** for the rest. With nothing in the history, **Copy Last Dictation** copies the latest text, pasted or not, within 10 minutes of the dictation.
+- At the bottom are **Transcribe File…**, **Translator…**, Settings, and Quit. **⋯** holds **Unlock Waft+…** and **Check for Updates…** when they apply.
+
+**Retry Last Dictation** appears for 10 minutes after a recognition that failed, in whole or in part, and copies its text. Only the latest dictation that needs it can be retried: one that fails or misses a part takes the place of an earlier one, and one that Waft recognizes in full leaves the earlier one in the panel. A retry of a dictation that missed a part puts the whole text in place of the part in the history, and the statistics count the dictation once.
 
 To hide the icon, turn off **Show in menu bar** in Settings › General. Dictation and the shortcuts keep working, and opening Waft again brings up Settings.
 
@@ -156,7 +161,7 @@ To hide the icon, turn off **Show in menu bar** in Settings › General. Dictati
 
 ## Updates
 
-Waft checks for updates once a day and asks before installing one. To check only with **Check Now** in Settings › General or **Check for Updates…** in the menu, turn off **Check for updates automatically** there. Waft installs only an update signed with the project's key.
+Waft checks for updates once a day and asks before installing one. To check only with **Check Now** in Settings › General or **Check for Updates…** under **⋯** in the menu bar panel, turn off **Check for updates automatically** there. Waft installs only an update signed with the project's key.
 
 ## Waft+
 

@@ -26,6 +26,7 @@ package final class AppModel {
     let modeTryout: TryoutModel
     let translator: TranslatorModel
     let translatorTryout: TryoutModel
+    let copiedRecent = CopyFeedback<Date>()
 
     private let usage: UsageReporter
     private let modeSwitcher: ModeSwitcher
