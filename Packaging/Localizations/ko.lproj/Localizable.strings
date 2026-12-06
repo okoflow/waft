@@ -94,7 +94,7 @@
 "Couldn't translate the text" = "텍스트를 번역할 수 없음";
 "Counted on this Mac: words and time, never the text." = "이 Mac에서 단어 수와 시간만 집계하며 텍스트는 기록하지 않습니다.";
 "Day" = "날짜";
-"Default" = "기본값";
+"Default (%@)" = "기본값 (%@)";
 "Delete Mode" = "모드 삭제";
 "Delete Mode…" = "모드 삭제…";
 "Delete “%@”?" = "‘%@’ 모드를 삭제하겠습니까?";

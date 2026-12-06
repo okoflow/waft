@@ -8,7 +8,7 @@ struct DictationChoices: View {
     let showPro: () -> Void
     let chooseLanguages: () -> Void
 
-    private var modeOptions: [Choice<Mode?>] {
+    private var modeOptions: [Choice<Mode>] {
         settings.settings.modes.map { mode in
             Choice(value: mode, title: Text(settings.settings.title(of: mode)), needsWaftPlus: pro.locks(mode))
         }
@@ -36,8 +36,6 @@ struct DictationChoices: View {
 
     var body: some View {
         ChoiceRow(Text("Mode"), options: modeOptions, selection: settings.settings.mode) { mode in
-            guard let mode else { return }
-
             select(mode) { settings.settings.mode = mode }
         }
 
@@ -58,11 +56,7 @@ struct DictationChoices: View {
         }
 
         if let app {
-            ChoiceRow(
-                Text("In \(app.name)"),
-                options: [Choice(value: nil, title: Text("Default"))] + modeOptions,
-                selection: settings.settings.appModes.mode(for: app.bundleIdentifier),
-            ) { mode in
+            AppModeRow(app: app, settings: settings, pro: pro) { mode in
                 select(mode) { settings.settings.appModes.set(mode, for: app.bundleIdentifier) }
             }
         }
@@ -76,5 +70,55 @@ struct DictationChoices: View {
         }
 
         apply()
+    }
+}
+
+private struct AppModeRow: View {
+    let app: RunningApp
+    let settings: SettingsModel
+    let pro: ProModel
+    let select: (Mode?) -> Void
+
+    private var ownMode: Mode? {
+        settings.settings.appModes.mode(for: app.bundleIdentifier)
+    }
+
+    private var defaultTitle: String {
+        String(localized: "Default (\(settings.settings.title(of: settings.settings.mode)))")
+    }
+
+    private var current: String {
+        guard let ownMode else { return defaultTitle }
+
+        return settings.settings.title(of: ownMode)
+    }
+
+    private var selection: Binding<Mode?> {
+        Binding(get: { ownMode }, set: select)
+    }
+
+    var body: some View {
+        let shape = RoundedRectangle(cornerRadius: Metrics.largeControlRadius, style: .continuous)
+
+        HStack(spacing: Metrics.controlSpacing) {
+            Text("In \(app.name)")
+                .font(.control)
+
+            Spacer(minLength: 0)
+
+            MenuPicker("In \(app.name)", selection: selection, current: current) {
+                Text(defaultTitle).tag(Mode?.none)
+
+                ForEach(settings.settings.modes, id: \.self) { mode in
+                    pro.optionTitle(of: mode, in: settings.settings).tag(Mode?.some(mode))
+                }
+            }
+        }
+        .padding(.horizontal, Metrics.rowPadding)
+        .frame(minHeight: Metrics.largeControlHeight)
+        .background(Palette.panelCard, in: shape)
+        .overlay {
+            shape.strokeBorder(Palette.cardBorder, lineWidth: 1)
+        }
     }
 }

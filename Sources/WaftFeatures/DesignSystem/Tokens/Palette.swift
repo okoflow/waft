@@ -12,7 +12,8 @@ enum Palette {
     static let cardBorder = Color(nsColor: dynamic(light: (0, 0.04), dark: (1, 0.05)))
     static let control = Color(nsColor: dynamic(light: (0, 0.08), dark: (1, 0.12)))
     static let controlPressed = Color(nsColor: dynamic(light: (0, 0.14), dark: (1, 0.2)))
-    static let choice = Color(nsColor: hex(light: 0xFFFFFF, dark: 0x5A5A5E))
+    static let panel = Color(nsColor: hex(light: 0xF2F2F7, dark: 0x1C1C1E))
+    static let panelCard = Color(nsColor: hex(light: 0xFFFFFF, dark: 0x2C2C2E))
     static let field = Color(nsColor: hex(light: 0xFFFFFF, dark: 0x3A3A3D))
     static let fieldBorder = Color(nsColor: dynamic(light: (0, 0.12), dark: (1, 0.14)))
     static let dropZoneBorder = Color(nsColor: dynamic(light: (0, 0.18), dark: (1, 0.2)))
@@ -22,6 +23,8 @@ enum Palette {
     static let warning = Color.orange
     static let danger = Color.red
     static let accent = Color(nsColor: hex(light: 0x7C3AED, dark: 0x8B5CF6))
+    static let accentFill = Color(nsColor: hex(light: 0x7C3AED, dark: 0x7C3AED))
+    static let accentText = Color(nsColor: hex(light: 0x7C3AED, dark: 0xA78BFA))
     static let plusTint = Color(nsColor: hex(light: 0xF1EDFD, dark: 0x241F38))
     static let pressedOpacity = 0.82
     static let disabledOpacity = 0.4

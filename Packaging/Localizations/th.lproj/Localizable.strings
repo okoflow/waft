@@ -94,7 +94,7 @@
 "Couldn't translate the text" = "ไม่สามารถแปลข้อความได้";
 "Counted on this Mac: words and time, never the text." = "นับบน Mac เครื่องนี้: เฉพาะจำนวนคำและเวลา ไม่เก็บข้อความ";
 "Day" = "วัน";
-"Default" = "ค่าเริ่มต้น";
+"Default (%@)" = "ค่าเริ่มต้น (%@)";
 "Delete Mode" = "ลบโหมด";
 "Delete Mode…" = "ลบโหมด…";
 "Delete “%@”?" = "ลบ “%@” หรือไม่";

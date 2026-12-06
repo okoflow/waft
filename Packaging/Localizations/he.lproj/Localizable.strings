@@ -94,7 +94,7 @@
 "Couldn't translate the text" = "לא ניתן היה לתרגם את המלל";
 "Counted on this Mac: words and time, never the text." = "נספרים ב-Mac זה: מילים וזמן, אף פעם לא המלל.";
 "Day" = "יום";
-"Default" = "ברירת המחדל";
+"Default (%@)" = "ברירת המחדל (%@)";
 "Delete Mode" = "מחיקת המצב";
 "Delete Mode…" = "מחיקת המצב…";
 "Delete “%@”?" = "למחוק את ״%@״?";

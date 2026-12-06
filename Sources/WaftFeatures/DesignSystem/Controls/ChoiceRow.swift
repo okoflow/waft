@@ -29,7 +29,7 @@ struct ChoiceRow<Value: Hashable, Accessory: View>: View {
                 .textCase(.uppercase)
                 .accessibilityAddTraits(.isHeader)
 
-            ChoiceBar(options: options, selection: selection, select: select) {
+            ChoiceBar(options: options, selection: selection, surface: .card, select: select) {
                 accessory
             }
         }

@@ -94,7 +94,7 @@
 "Couldn't translate the text" = "Não foi possível traduzir o texto";
 "Counted on this Mac: words and time, never the text." = "Contagem feita neste Mac: palavras e tempo, nunca o texto.";
 "Day" = "Dia";
-"Default" = "Predefinido";
+"Default (%@)" = "Predefinido (%@)";
 "Delete Mode" = "Apagar modo";
 "Delete Mode…" = "Apagar modo…";
 "Delete “%@”?" = "Apagar “%@”?";

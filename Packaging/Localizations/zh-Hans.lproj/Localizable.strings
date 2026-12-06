@@ -94,7 +94,7 @@
 "Couldn't translate the text" = "无法翻译文本";
 "Counted on this Mac: words and time, never the text." = "在此Mac上统计字词数和时间，从不记录文本。";
 "Day" = "日期";
-"Default" = "默认";
+"Default (%@)" = "默认 (%@)";
 "Delete Mode" = "删除模式";
 "Delete Mode…" = "删除模式…";
 "Delete “%@”?" = "要删除“%@”吗？";

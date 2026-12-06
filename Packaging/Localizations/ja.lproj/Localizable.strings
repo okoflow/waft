@@ -94,7 +94,7 @@
 "Couldn't translate the text" = "テキストを翻訳できませんでした";
 "Counted on this Mac: words and time, never the text." = "このMac上で集計します。数えるのは単語数と時間だけで、テキストは記録しません。";
 "Day" = "日付";
-"Default" = "デフォルト";
+"Default (%@)" = "デフォルト (%@)";
 "Delete Mode" = "モードを削除";
 "Delete Mode…" = "モードを削除…";
 "Delete “%@”?" = "「%@」を削除しますか？";

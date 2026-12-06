@@ -94,7 +94,7 @@
 "Couldn't translate the text" = "Metin çevrilemedi";
 "Counted on this Mac: words and time, never the text." = "Bu Mac’te sayılır: metnin kendisi değil, sözcükler ve süre.";
 "Day" = "Gün";
-"Default" = "Saptanmış";
+"Default (%@)" = "Saptanmış (%@)";
 "Delete Mode" = "Modu Sil";
 "Delete Mode…" = "Modu Sil…";
 "Delete “%@”?" = "“%@” silinsin mi?";
