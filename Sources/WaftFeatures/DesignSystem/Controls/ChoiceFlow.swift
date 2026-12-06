@@ -12,6 +12,7 @@ struct ChoiceFlow: Layout {
         let fits = balanced.allSatisfy { line in
             widths[line].reduce(0, +) + spacing * CGFloat(line.count - 1) <= width
         }
+
         guard fits, balanced.count == greedy.count else { return greedy }
 
         return balanced

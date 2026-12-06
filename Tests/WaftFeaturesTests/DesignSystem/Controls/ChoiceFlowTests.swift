@@ -11,7 +11,7 @@ struct ChoiceFlowTests {
     }
 
     @Test
-    func `moves the choices that don't fit to the next line`() {
+    func `moves the choices that do not fit to the next line`() {
         let lines = ChoiceFlow.lines(of: [40, 40, 40, 40], fitting: 100, spacing: 2)
 
         #expect(lines == [0 ..< 2, 2 ..< 4])
@@ -25,7 +25,7 @@ struct ChoiceFlowTests {
     }
 
     @Test
-    func `keeps a wide choice from an even split that doesn't fit`() {
+    func `keeps a wide choice from an even split that does not fit`() {
         let lines = ChoiceFlow.lines(of: [20, 20, 20, 90], fitting: 100, spacing: 2)
 
         #expect(lines == [0 ..< 3, 3 ..< 4])
