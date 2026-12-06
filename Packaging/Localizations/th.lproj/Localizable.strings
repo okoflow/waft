@@ -51,7 +51,6 @@
 "Apps that use this mode go back to the default mode." = "แอปที่ใช้โหมดนี้จะกลับไปใช้โหมดเริ่มต้น";
 "Apps" = "แอป";
 "Audio and video files, transcribed on this Mac." = "ถอดเสียงจากไฟล์เสียงและวิดีโอบน Mac เครื่องนี้";
-"Automatic (%@)" = "อัตโนมัติ (%@)";
 "Automatic" = "อัตโนมัติ";
 "Back" = "ย้อนกลับ";
 "Both lists are saved as a JSON file you can edit." = "ทั้งสองรายการบันทึกไว้ในไฟล์ JSON ที่คุณแก้ไขได้";
@@ -96,7 +95,6 @@
 "Couldn't translate the text" = "ไม่สามารถแปลข้อความได้";
 "Counted on this Mac: words and time, never the text." = "นับบน Mac เครื่องนี้: เฉพาะจำนวนคำและเวลา ไม่เก็บข้อความ";
 "Day" = "วัน";
-"Default (%@)" = "ค่าเริ่มต้น (%@)";
 "Default" = "ค่าเริ่มต้น";
 "Delete Mode" = "ลบโหมด";
 "Delete Mode…" = "ลบโหมด…";
@@ -154,6 +152,8 @@
 "Hold" = "กดค้าง";
 "How often you use each feature, never your words or audio." = "ความถี่ที่คุณใช้แต่ละคุณสมบัติ ไม่มีคำพูดหรือเสียงของคุณ";
 "How to start" = "วิธีเริ่ม";
+"I speak" = "ภาษาที่พูด";
+"In %@" = "ใน %@";
 "Included" = "รวมอยู่แล้ว";
 "Install Update…" = "ติดตั้งรายการอัปเดต…";
 "Instructions" = "คำสั่ง";
@@ -165,7 +165,6 @@
 "Key %lld" = "ปุ่ม %lld";
 "Key saved" = "บันทึกคีย์แล้ว";
 "Language" = "ภาษา";
-"Language: %@" = "ภาษา: %@";
 "Languages" = "ภาษา";
 "Last %lld days" = "%lld วันที่ผ่านมา";
 "Left Command" = "Command ซ้าย";
@@ -187,13 +186,12 @@
 "Makes fewer mistakes and is still quick." = "ผิดพลาดน้อยกว่าและยังเร็วอยู่";
 "Makes the fewest mistakes, but is slower and pricier." = "ผิดพลาดน้อยที่สุด แต่ช้ากว่าและแพงกว่า";
 "Microphone" = "ไมโครโฟน";
-"Mode in %@" = "โหมดใน %@";
-"Mode in %@: %@" = "โหมดใน %1$@: %2$@";
 "Mode name" = "ชื่อโหมด";
 "Mode" = "โหมด";
 "Mode: %@" = "โหมด: %@";
 "Model" = "โมเดล";
 "Modes" = "โหมด";
+"More" = "เพิ่มเติม";
 "Name" = "ชื่อ";
 "Names and words that come out wrong." = "ชื่อและคำที่มักออกมาผิด";
 "New Mode" = "โหมดใหม่";
@@ -250,7 +248,6 @@
 "Ready" = "พร้อม";
 "Ready: hold %@ and speak" = "พร้อมแล้ว: กด %@ ค้างไว้แล้วพูด";
 "Ready: tap %@ and speak" = "พร้อมแล้ว: กด %@ แล้วพูด";
-"Recent Dictations" = "การป้อนตามคำบอกล่าสุด";
 "Recent" = "ล่าสุด";
 "Recognizes speech more accurately, especially outside English." = "จำเสียงพูดได้แม่นยำกว่า โดยเฉพาะภาษาอื่นที่ไม่ใช่ภาษาอังกฤษ";
 "Recording failed" = "บันทึกเสียงไม่สำเร็จ";

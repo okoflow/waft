@@ -51,7 +51,6 @@
 "Apps that use this mode go back to the default mode." = "Bu modu kullanan uygulamalar saptanmış moda döner.";
 "Apps" = "Uygulamalar";
 "Audio and video files, transcribed on this Mac." = "Bu Mac’te yazıya çevrilen ses ve video dosyaları.";
-"Automatic (%@)" = "Otomatik (%@)";
 "Automatic" = "Otomatik";
 "Back" = "Geri";
 "Both lists are saved as a JSON file you can edit." = "İki liste de düzenleyebileceğiniz bir JSON dosyasında saklanır.";
@@ -96,7 +95,6 @@
 "Couldn't translate the text" = "Metin çevrilemedi";
 "Counted on this Mac: words and time, never the text." = "Bu Mac’te sayılır: metnin kendisi değil, sözcükler ve süre.";
 "Day" = "Gün";
-"Default (%@)" = "Saptanmış (%@)";
 "Default" = "Saptanmış";
 "Delete Mode" = "Modu Sil";
 "Delete Mode…" = "Modu Sil…";
@@ -154,6 +152,8 @@
 "Hold" = "Basılı tut";
 "How often you use each feature, never your words or audio." = "Her özelliği ne sıklıkta kullandığınız; sözleriniz veya sesiniz asla.";
 "How to start" = "Başlatma yöntemi";
+"I speak" = "Konuştuğum dil";
+"In %@" = "%@ uygulamasında";
 "Included" = "Dahil";
 "Install Update…" = "Güncellemeyi Yükle…";
 "Instructions" = "Talimatlar";
@@ -165,7 +165,6 @@
 "Key %lld" = "Tuş %lld";
 "Key saved" = "Anahtar kaydedildi";
 "Language" = "Dil";
-"Language: %@" = "Dil: %@";
 "Languages" = "Diller";
 "Last %lld days" = "Son %lld gün";
 "Left Command" = "Sol Komut";
@@ -187,13 +186,12 @@
 "Makes fewer mistakes and is still quick." = "Daha az hata yapar ve yine de hızlıdır.";
 "Makes the fewest mistakes, but is slower and pricier." = "En az hatayı yapar ama daha yavaş ve daha pahalıdır.";
 "Microphone" = "Mikrofon";
-"Mode in %@" = "%@ uygulamasında mod";
-"Mode in %@: %@" = "%@ uygulamasında mod: %@";
 "Mode name" = "Mod adı";
 "Mode" = "Mod";
 "Mode: %@" = "Mod: %@";
 "Model" = "Model";
 "Modes" = "Modlar";
+"More" = "Daha Fazla";
 "Name" = "Ad";
 "Names and words that come out wrong." = "Yanlış tanınan adlar ve sözcükler.";
 "New Mode" = "Yeni Mod";
@@ -250,7 +248,6 @@
 "Ready" = "Hazır";
 "Ready: hold %@ and speak" = "Hazır: %@ tuşunu basılı tutup konuşun";
 "Ready: tap %@ and speak" = "Hazır: %@ tuşuna basıp konuşun";
-"Recent Dictations" = "Son Dikteler";
 "Recent" = "Son kullanılanlar";
 "Recognizes speech more accurately, especially outside English." = "Konuşmayı daha doğru tanır, özellikle İngilizce dışındaki dillerde.";
 "Recording failed" = "Kayıt yapılamadı";

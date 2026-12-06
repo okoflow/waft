@@ -51,7 +51,6 @@
 "Apps that use this mode go back to the default mode." = "Apps that use this mode go back to the default mode.";
 "Apps" = "Apps";
 "Audio and video files, transcribed on this Mac." = "Audio and video files, transcribed on this Mac.";
-"Automatic (%@)" = "Automatic (%@)";
 "Automatic" = "Automatic";
 "Back" = "Back";
 "Both lists are saved as a JSON file you can edit." = "Both lists are saved as a JSON file you can edit.";
@@ -96,7 +95,6 @@
 "Couldn't translate the text" = "Couldn't translate the text";
 "Counted on this Mac: words and time, never the text." = "Counted on this Mac: words and time, never the text.";
 "Day" = "Day";
-"Default (%@)" = "Default (%@)";
 "Default" = "Default";
 "Delete Mode" = "Delete Mode";
 "Delete Mode…" = "Delete Mode…";
@@ -154,6 +152,8 @@
 "Hold" = "Hold";
 "How often you use each feature, never your words or audio." = "How often you use each feature, never your words or audio.";
 "How to start" = "How to start";
+"I speak" = "I speak";
+"In %@" = "In %@";
 "Included" = "Included";
 "Install Update…" = "Install Update…";
 "Instructions" = "Instructions";
@@ -165,7 +165,6 @@
 "Key %lld" = "Key %lld";
 "Key saved" = "Key saved";
 "Language" = "Language";
-"Language: %@" = "Language: %@";
 "Languages" = "Languages";
 "Last %lld days" = "Last %lld days";
 "Left Command" = "Left Command";
@@ -187,13 +186,12 @@
 "Makes fewer mistakes and is still quick." = "Makes fewer mistakes and is still quick.";
 "Makes the fewest mistakes, but is slower and pricier." = "Makes the fewest mistakes, but is slower and pricier.";
 "Microphone" = "Microphone";
-"Mode in %@" = "Mode in %@";
-"Mode in %@: %@" = "Mode in %@: %@";
 "Mode name" = "Mode name";
 "Mode" = "Mode";
 "Mode: %@" = "Mode: %@";
 "Model" = "Model";
 "Modes" = "Modes";
+"More" = "More";
 "Name" = "Name";
 "Names and words that come out wrong." = "Names and words that come out wrong.";
 "New Mode" = "New Mode";
@@ -250,7 +248,6 @@
 "Ready" = "Ready";
 "Ready: hold %@ and speak" = "Ready: hold %@ and speak";
 "Ready: tap %@ and speak" = "Ready: tap %@ and speak";
-"Recent Dictations" = "Recent Dictations";
 "Recent" = "Recent";
 "Recognizes speech more accurately, especially outside English." = "Recognizes speech more accurately, especially outside English.";
 "Recording failed" = "Recording failed";

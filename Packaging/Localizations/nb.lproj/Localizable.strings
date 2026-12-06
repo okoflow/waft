@@ -51,7 +51,6 @@
 "Apps that use this mode go back to the default mode." = "Apper som bruker denne modusen, går tilbake til standardmodusen.";
 "Apps" = "Apper";
 "Audio and video files, transcribed on this Mac." = "Lyd- og videofiler, transkribert på denne Macen.";
-"Automatic (%@)" = "Automatisk (%@)";
 "Automatic" = "Automatisk";
 "Back" = "Tilbake";
 "Both lists are saved as a JSON file you can edit." = "Begge listene lagres i en JSON-fil som du kan redigere.";
@@ -96,7 +95,6 @@
 "Couldn't translate the text" = "Kunne ikke oversette teksten";
 "Counted on this Mac: words and time, never the text." = "Telles på denne Macen: ord og tid, aldri teksten.";
 "Day" = "Dag";
-"Default (%@)" = "Standard (%@)";
 "Default" = "Standard";
 "Delete Mode" = "Slett modus";
 "Delete Mode…" = "Slett modus…";
@@ -154,6 +152,8 @@
 "Hold" = "Hold nede";
 "How often you use each feature, never your words or audio." = "Hvor ofte du bruker hver funksjon, aldri ordene dine eller lyd.";
 "How to start" = "Slik starter du";
+"I speak" = "Jeg snakker";
+"In %@" = "I %@";
 "Included" = "Inkludert";
 "Install Update…" = "Installer oppdatering…";
 "Instructions" = "Instruksjoner";
@@ -165,7 +165,6 @@
 "Key %lld" = "Tast %lld";
 "Key saved" = "Nøkkel lagret";
 "Language" = "Språk";
-"Language: %@" = "Språk: %@";
 "Languages" = "Språk";
 "Last %lld days" = "Siste %lld dager";
 "Left Command" = "Venstre Kommando-tast";
@@ -187,13 +186,12 @@
 "Makes fewer mistakes and is still quick." = "Gjør færre feil og er fortsatt rask.";
 "Makes the fewest mistakes, but is slower and pricier." = "Gjør færrest feil, men er tregere og dyrere.";
 "Microphone" = "Mikrofon";
-"Mode in %@" = "Modus i %@";
-"Mode in %@: %@" = "Modus i %@: %@";
 "Mode name" = "Modusnavn";
 "Mode" = "Modus";
 "Mode: %@" = "Modus: %@";
 "Model" = "Modell";
 "Modes" = "Moduser";
+"More" = "Mer";
 "Name" = "Navn";
 "Names and words that come out wrong." = "Navn og ord som blir feil.";
 "New Mode" = "Ny modus";
@@ -250,7 +248,6 @@
 "Ready" = "Klar";
 "Ready: hold %@ and speak" = "Klar: hold nede %@ og snakk";
 "Ready: tap %@ and speak" = "Klar: trykk på %@ og snakk";
-"Recent Dictations" = "Nylige dikteringer";
 "Recent" = "Nylig brukte";
 "Recognizes speech more accurately, especially outside English." = "Gjenkjenner tale mer nøyaktig, særlig på andre språk enn engelsk.";
 "Recording failed" = "Opptaket mislyktes";

@@ -51,7 +51,6 @@
 "Apps that use this mode go back to the default mode." = "이 모드를 쓰는 앱은 기본 모드로 돌아갑니다.";
 "Apps" = "앱";
 "Audio and video files, transcribed on this Mac." = "오디오 및 비디오 파일을 이 Mac에서 전사합니다.";
-"Automatic (%@)" = "자동(%@)";
 "Automatic" = "자동";
 "Back" = "뒤로";
 "Both lists are saved as a JSON file you can edit." = "두 목록 모두 편집할 수 있는 JSON 파일로 저장됩니다.";
@@ -96,7 +95,6 @@
 "Couldn't translate the text" = "텍스트를 번역할 수 없음";
 "Counted on this Mac: words and time, never the text." = "이 Mac에서 단어 수와 시간만 집계하며 텍스트는 기록하지 않습니다.";
 "Day" = "날짜";
-"Default (%@)" = "기본값(%@)";
 "Default" = "기본값";
 "Delete Mode" = "모드 삭제";
 "Delete Mode…" = "모드 삭제…";
@@ -154,6 +152,8 @@
 "Hold" = "길게 누르기";
 "How often you use each feature, never your words or audio." = "각 기능의 사용 횟수만 보내며, 말한 내용이나 오디오는 보내지 않습니다.";
 "How to start" = "시작 방법";
+"I speak" = "말하는 언어";
+"In %@" = "%@에서";
 "Included" = "사용 가능";
 "Install Update…" = "업데이트 설치…";
 "Instructions" = "지시문";
@@ -165,7 +165,6 @@
 "Key %lld" = "키 %lld";
 "Key saved" = "키 저장됨";
 "Language" = "언어";
-"Language: %@" = "언어: %@";
 "Languages" = "언어";
 "Last %lld days" = "최근 %lld일";
 "Left Command" = "왼쪽 Command";
@@ -187,13 +186,12 @@
 "Makes fewer mistakes and is still quick." = "오류가 적고 여전히 빠릅니다.";
 "Makes the fewest mistakes, but is slower and pricier." = "오류가 가장 적지만 더 느리고 비쌉니다.";
 "Microphone" = "마이크";
-"Mode in %@" = "%@용 모드";
-"Mode in %@: %@" = "%1$@용 모드: %2$@";
 "Mode name" = "모드 이름";
 "Mode" = "모드";
 "Mode: %@" = "모드: %@";
 "Model" = "모델";
 "Modes" = "모드";
+"More" = "더 보기";
 "Name" = "이름";
 "Names and words that come out wrong." = "잘못 인식되는 이름과 단어를 등록합니다.";
 "New Mode" = "새 모드";
@@ -250,7 +248,6 @@
 "Ready" = "준비됨";
 "Ready: hold %@ and speak" = "준비 완료: %@ 키를 누른 채로 말하세요";
 "Ready: tap %@ and speak" = "준비 완료: %@ 키를 누르고 말하세요";
-"Recent Dictations" = "최근 받아쓰기";
 "Recent" = "최근 사용";
 "Recognizes speech more accurately, especially outside English." = "특히 영어 외의 언어에서 음성을 더 정확하게 인식합니다.";
 "Recording failed" = "녹음 실패";

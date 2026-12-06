@@ -51,7 +51,6 @@
 "Apps that use this mode go back to the default mode." = "יישומים שמשתמשים במצב זה יחזרו למצב ברירת המחדל.";
 "Apps" = "יישומים";
 "Audio and video files, transcribed on this Mac." = "קובצי שמע ווידאו, מתומללים ב-Mac זה.";
-"Automatic (%@)" = "אוטומטי (%@)";
 "Automatic" = "אוטומטי";
 "Back" = "חזרה";
 "Both lists are saved as a JSON file you can edit." = "שתי הרשימות נשמרות בקובץ JSON שניתן לערוך.";
@@ -96,7 +95,6 @@
 "Couldn't translate the text" = "לא ניתן היה לתרגם את המלל";
 "Counted on this Mac: words and time, never the text." = "נספרים ב-Mac זה: מילים וזמן, אף פעם לא המלל.";
 "Day" = "יום";
-"Default (%@)" = "ברירת המחדל (%@)";
 "Default" = "ברירת המחדל";
 "Delete Mode" = "מחיקת המצב";
 "Delete Mode…" = "מחיקת המצב…";
@@ -154,6 +152,8 @@
 "Hold" = "לחיצה ארוכה";
 "How often you use each feature, never your words or audio." = "באיזו תדירות נעשה שימוש בכל מאפיין, לעולם לא המילים או השמע שלך.";
 "How to start" = "אופן ההפעלה";
+"I speak" = "אני מדבר/ת";
+"In %@" = "ב-%@";
 "Included" = "כלול";
 "Install Update…" = "התקנת העדכון…";
 "Instructions" = "הוראות";
@@ -165,7 +165,6 @@
 "Key %lld" = "מקש %lld";
 "Key saved" = "המפתח נשמר";
 "Language" = "שפה";
-"Language: %@" = "שפה: %@";
 "Languages" = "שפות";
 "Last %lld days" = "%lld הימים האחרונים";
 "Left Command" = "מקש Command השמאלי";
@@ -187,13 +186,12 @@
 "Makes fewer mistakes and is still quick." = "טועה פחות ועדיין מהיר.";
 "Makes the fewest mistakes, but is slower and pricier." = "המדויק ביותר, אך איטי ויקר יותר.";
 "Microphone" = "מיקרופון";
-"Mode in %@" = "מצב ב״%@״";
-"Mode in %@: %@" = "מצב ב״%@״: %@";
 "Mode name" = "שם המצב";
 "Mode" = "מצב";
 "Mode: %@" = "מצב: %@";
 "Model" = "מודל";
 "Modes" = "מצבים";
+"More" = "עוד";
 "Name" = "שם";
 "Names and words that come out wrong." = "שמות ומילים שמזוהים באופן שגוי.";
 "New Mode" = "מצב חדש";
@@ -250,7 +248,6 @@
 "Ready" = "מוכן";
 "Ready: hold %@ and speak" = "מוכן: יש להחזיק את %@ ולדבר";
 "Ready: tap %@ and speak" = "מוכן: יש ללחוץ על %@ ולדבר";
-"Recent Dictations" = "הכתבות אחרונות";
 "Recent" = "אחרונות";
 "Recognizes speech more accurately, especially outside English." = "מזהה דיבור בדיוק רב יותר, במיוחד בשפות שאינן אנגלית.";
 "Recording failed" = "ההקלטה נכשלה";
