@@ -50,7 +50,6 @@
 "Apps that use this mode go back to the default mode." = "ستعود التطبيقات التي تستخدم هذا النمط إلى النمط الافتراضي.";
 "Apps" = "التطبيقات";
 "Audio and video files, transcribed on this Mac." = "ملفات صوت وفيديو تُحوَّل إلى نص على هذا الـ Mac.";
-"Automatic (%@)" = "تلقائي (%@)";
 "Automatic" = "تلقائي";
 "Back" = "رجوع";
 "Both lists are saved as a JSON file you can edit." = "تُحفظ القائمتان في ملف JSON يمكنك تعديله.";
@@ -95,7 +94,6 @@
 "Couldn't translate the text" = "تعذرت ترجمة النص";
 "Counted on this Mac: words and time, never the text." = "تُحسب على هذا الـ Mac الكلمات والوقت فقط، ولا يُحسب النص أبدًا.";
 "Day" = "يوم";
-"Default (%@)" = "الافتراضي (%@)";
 "Default" = "الافتراضي";
 "Delete Mode" = "حذف النمط";
 "Delete Mode…" = "حذف النمط…";
@@ -152,6 +150,8 @@
 "Hold" = "الضغط مطولًا";
 "How often you use each feature, never your words or audio." = "عدد مرات استخدامك لكل ميزة، وليس كلماتك أو صوتك أبدًا.";
 "How to start" = "طريقة البدء";
+"I speak" = "أتحدث";
+"In %@" = "في %@";
 "Included" = "مُضمَّن";
 "Install Update…" = "تثبيت التحديث…";
 "Instructions" = "التعليمات";
@@ -163,7 +163,6 @@
 "Key %lld" = "مفتاح %lld";
 "Key saved" = "تم حفظ المفتاح";
 "Language" = "اللغة";
-"Language: %@" = "اللغة: %@";
 "Languages" = "اللغات";
 "Last %lld days" = "آخر %lld أيام";
 "Left Command" = "مفتاح Command الأيسر";
@@ -184,13 +183,12 @@
 "Makes fewer mistakes and is still quick." = "أخطاؤه أقل ويبقى سريعًا.";
 "Makes the fewest mistakes, but is slower and pricier." = "الأقل أخطاءً، لكنه أبطأ وأغلى.";
 "Microphone" = "الميكروفون";
-"Mode in %@" = "النمط في %@";
-"Mode in %@: %@" = "النمط في %@: %@";
 "Mode name" = "اسم النمط";
 "Mode" = "النمط";
 "Mode: %@" = "النمط: %@";
 "Model" = "النموذج";
 "Modes" = "الأنماط";
+"More" = "المزيد";
 "Name" = "الاسم";
 "Names and words that come out wrong." = "أسماء وكلمات تُكتب بشكل خاطئ.";
 "New Mode" = "نمط جديد";
@@ -247,7 +245,6 @@
 "Ready" = "جاهز";
 "Ready: hold %@ and speak" = "جاهز: اضغط مطولًا على %@ وتحدّث";
 "Ready: tap %@ and speak" = "جاهز: اضغط على %@ وتحدّث";
-"Recent Dictations" = "عمليات الإملاء الأخيرة";
 "Recent" = "الأخيرة";
 "Recognizes speech more accurately, especially outside English." = "يتعرف على الكلام بدقة أكبر، خاصةً في اللغات غير الإنجليزية.";
 "Recording failed" = "تعذر التسجيل";

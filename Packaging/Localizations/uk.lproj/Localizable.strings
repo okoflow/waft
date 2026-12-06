@@ -50,7 +50,6 @@
 "Apps that use this mode go back to the default mode." = "Програми з цим режимом повернуться до основного режиму.";
 "Apps" = "Програми";
 "Audio and video files, transcribed on this Mac." = "Аудіо- та відеофайли розпізнаються прямо на цьому Mac.";
-"Automatic (%@)" = "Автоматично (%@)";
 "Automatic" = "Автоматично";
 "Back" = "Назад";
 "Both lists are saved as a JSON file you can edit." = "Обидва списки зберігаються у файлі JSON, який можна редагувати.";
@@ -95,7 +94,6 @@
 "Couldn't translate the text" = "Не вдалося перекласти текст";
 "Counted on this Mac: words and time, never the text." = "Підраховуються на цьому Mac: слова й час, але ніколи не текст.";
 "Day" = "День";
-"Default (%@)" = "Основний (%@)";
 "Default" = "Основний";
 "Delete Mode" = "Видалити режим";
 "Delete Mode…" = "Видалити режим…";
@@ -152,6 +150,8 @@
 "Hold" = "Утримувати";
 "How often you use each feature, never your words or audio." = "Лише те, як часто ви користуєтеся кожною функцією. Ваші слова й аудіо не передаються.";
 "How to start" = "Як почати";
+"I speak" = "Я говорю";
+"In %@" = "У %@";
 "Included" = "Доступно";
 "Install Update…" = "Інсталювати оновлення…";
 "Instructions" = "Інструкції";
@@ -163,7 +163,6 @@
 "Key %lld" = "Клавіша %lld";
 "Key saved" = "Ключ збережено";
 "Language" = "Мова";
-"Language: %@" = "Мова: %@";
 "Languages" = "Мови";
 "Last %lld days" = "Останні %lld днів";
 "Left Command" = "Command зліва";
@@ -184,13 +183,12 @@
 "Makes fewer mistakes and is still quick." = "Помиляється рідше й усе ще швидка.";
 "Makes the fewest mistakes, but is slower and pricier." = "Помиляється найрідше, але повільніша й дорожча.";
 "Microphone" = "Мікрофон";
-"Mode in %@" = "Режим у програмі «%@»";
-"Mode in %@: %@" = "Режим у програмі «%@»: %@";
 "Mode name" = "Назва режиму";
 "Mode" = "Режим";
 "Mode: %@" = "Режим: %@";
 "Model" = "Модель";
 "Modes" = "Режими";
+"More" = "Більше";
 "Name" = "Назва";
 "Names and words that come out wrong." = "Імена й слова, які розпізнаються неправильно.";
 "New Mode" = "Новий режим";
@@ -247,7 +245,6 @@
 "Ready" = "Готово";
 "Ready: hold %@ and speak" = "Готово: утримуйте %@ і говоріть";
 "Ready: tap %@ and speak" = "Готово: натисніть %@ і говоріть";
-"Recent Dictations" = "Нещодавні диктування";
 "Recent" = "Нещодавні";
 "Recognizes speech more accurately, especially outside English." = "Точніше розпізнає мовлення, особливо не англійською.";
 "Recording failed" = "Не вдалося записати";

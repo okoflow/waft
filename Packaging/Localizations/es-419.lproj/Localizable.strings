@@ -50,7 +50,6 @@
 "Apps that use this mode go back to the default mode." = "Las apps que usan este modo vuelven al modo predeterminado.";
 "Apps" = "Apps";
 "Audio and video files, transcribed on this Mac." = "Archivos de audio y video, transcritos en esta Mac.";
-"Automatic (%@)" = "Automático (%@)";
 "Automatic" = "Automático";
 "Back" = "Atrás";
 "Both lists are saved as a JSON file you can edit." = "Ambas listas se guardan en un archivo JSON que puedes editar.";
@@ -95,7 +94,6 @@
 "Couldn't translate the text" = "No se pudo traducir el texto";
 "Counted on this Mac: words and time, never the text." = "En esta Mac se cuentan las palabras y el tiempo, nunca el texto.";
 "Day" = "Día";
-"Default (%@)" = "Predeterminado (%@)";
 "Default" = "Predeterminado";
 "Delete Mode" = "Eliminar modo";
 "Delete Mode…" = "Eliminar modo…";
@@ -152,6 +150,8 @@
 "Hold" = "Mantener presionada";
 "How often you use each feature, never your words or audio." = "Con qué frecuencia usas cada función, nunca tus palabras ni el audio.";
 "How to start" = "Cómo empezar";
+"I speak" = "Hablo";
+"In %@" = "En %@";
 "Included" = "Incluido";
 "Install Update…" = "Instalar actualización…";
 "Instructions" = "Instrucciones";
@@ -163,7 +163,6 @@
 "Key %lld" = "Tecla %lld";
 "Key saved" = "Clave guardada";
 "Language" = "Idioma";
-"Language: %@" = "Idioma: %@";
 "Languages" = "Idiomas";
 "Last %lld days" = "Últimos %lld días";
 "Left Command" = "Comando izquierda";
@@ -184,13 +183,12 @@
 "Makes fewer mistakes and is still quick." = "Comete menos errores y sigue siendo rápido.";
 "Makes the fewest mistakes, but is slower and pricier." = "Es el que menos errores comete, pero es más lento y caro.";
 "Microphone" = "Micrófono";
-"Mode in %@" = "Modo en %@";
-"Mode in %@: %@" = "Modo en %@: %@";
 "Mode name" = "Nombre del modo";
 "Mode" = "Modo";
 "Mode: %@" = "Modo: %@";
 "Model" = "Modelo";
 "Modes" = "Modos";
+"More" = "Más";
 "Name" = "Nombre";
 "Names and words that come out wrong." = "Nombres y palabras que se transcriben mal.";
 "New Mode" = "Nuevo modo";
@@ -247,7 +245,6 @@
 "Ready" = "Listo";
 "Ready: hold %@ and speak" = "Listo: mantén presionada la tecla %@ y habla";
 "Ready: tap %@ and speak" = "Listo: presiona la tecla %@ y habla";
-"Recent Dictations" = "Dictados recientes";
 "Recent" = "Recientes";
 "Recognizes speech more accurately, especially outside English." = "Reconoce la voz con más precisión, sobre todo en idiomas distintos del inglés.";
 "Recording failed" = "No se pudo grabar";

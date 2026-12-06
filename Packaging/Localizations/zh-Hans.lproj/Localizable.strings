@@ -50,7 +50,6 @@
 "Apps that use this mode go back to the default mode." = "使用此模式的App将改用默认模式。";
 "Apps" = "App";
 "Audio and video files, transcribed on this Mac." = "在此Mac上转写音频和视频文件。";
-"Automatic (%@)" = "自动（%@）";
 "Automatic" = "自动";
 "Back" = "返回";
 "Both lists are saved as a JSON file you can edit." = "两个列表都保存在可编辑的JSON文件中。";
@@ -95,7 +94,6 @@
 "Couldn't translate the text" = "无法翻译文本";
 "Counted on this Mac: words and time, never the text." = "在此Mac上统计字词数和时间，从不记录文本。";
 "Day" = "日期";
-"Default (%@)" = "默认（%@）";
 "Default" = "默认";
 "Delete Mode" = "删除模式";
 "Delete Mode…" = "删除模式…";
@@ -152,6 +150,8 @@
 "Hold" = "按住";
 "How often you use each feature, never your words or audio." = "仅包含各项功能的使用次数，绝不包含你说的内容或音频。";
 "How to start" = "开始方式";
+"I speak" = "我说";
+"In %@" = "在%@中";
 "Included" = "已包含";
 "Install Update…" = "安装更新…";
 "Instructions" = "指令";
@@ -163,7 +163,6 @@
 "Key %lld" = "按键%lld";
 "Key saved" = "密钥已保存";
 "Language" = "语言";
-"Language: %@" = "语言：%@";
 "Languages" = "语言";
 "Last %lld days" = "最近%lld天";
 "Left Command" = "左Command键";
@@ -184,13 +183,12 @@
 "Makes fewer mistakes and is still quick." = "错误更少，速度依然快。";
 "Makes the fewest mistakes, but is slower and pricier." = "错误最少，但更慢、更贵。";
 "Microphone" = "麦克风";
-"Mode in %@" = "模式（%@）";
-"Mode in %@: %@" = "模式（%1$@）：%2$@";
 "Mode name" = "模式名称";
 "Mode" = "模式";
 "Mode: %@" = "模式：%@";
 "Model" = "模型";
 "Modes" = "模式";
+"More" = "更多";
 "Name" = "名称";
 "Names and words that come out wrong." = "识别有误的名称和词语。";
 "New Mode" = "新建模式";
@@ -247,7 +245,6 @@
 "Ready" = "已就绪";
 "Ready: hold %@ and speak" = "已就绪：按住%@键说话";
 "Ready: tap %@ and speak" = "已就绪：按一下%@键说话";
-"Recent Dictations" = "最近听写";
 "Recent" = "最近";
 "Recognizes speech more accurately, especially outside English." = "更准确地识别语音，尤其是英语以外的语言。";
 "Recording failed" = "录音失败";

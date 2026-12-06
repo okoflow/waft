@@ -50,7 +50,6 @@
 "Apps that use this mode go back to the default mode." = "Apps die deze modus gebruiken, gaan terug naar de standaardmodus.";
 "Apps" = "Apps";
 "Audio and video files, transcribed on this Mac." = "Audio- en videobestanden, getranscribeerd op deze Mac.";
-"Automatic (%@)" = "Automatisch (%@)";
 "Automatic" = "Automatisch";
 "Back" = "Vorige";
 "Both lists are saved as a JSON file you can edit." = "Beide lijsten worden bewaard in een JSON-bestand dat je kunt wijzigen.";
@@ -95,7 +94,6 @@
 "Couldn't translate the text" = "De tekst kon niet worden vertaald";
 "Counted on this Mac: words and time, never the text." = "Geteld op deze Mac: woorden en tijd, nooit de tekst.";
 "Day" = "Dag";
-"Default (%@)" = "Standaard (%@)";
 "Default" = "Standaard";
 "Delete Mode" = "Verwijder modus";
 "Delete Mode…" = "Verwijder modus…";
@@ -152,6 +150,8 @@
 "Hold" = "Ingedrukt houden";
 "How often you use each feature, never your words or audio." = "Hoe vaak je elke functie gebruikt, nooit je woorden of audio.";
 "How to start" = "Zo start je";
+"I speak" = "Ik spreek";
+"In %@" = "In %@";
 "Included" = "Inbegrepen";
 "Install Update…" = "Installeer update…";
 "Instructions" = "Instructies";
@@ -163,7 +163,6 @@
 "Key %lld" = "Toets %lld";
 "Key saved" = "Sleutel bewaard";
 "Language" = "Taal";
-"Language: %@" = "Taal: %@";
 "Languages" = "Talen";
 "Last %lld days" = "Afgelopen %lld dagen";
 "Left Command" = "Linker Command";
@@ -184,13 +183,12 @@
 "Makes fewer mistakes and is still quick." = "Maakt minder fouten en is toch snel.";
 "Makes the fewest mistakes, but is slower and pricier." = "Maakt de minste fouten, maar is trager en duurder.";
 "Microphone" = "Microfoon";
-"Mode in %@" = "Modus in %@";
-"Mode in %@: %@" = "Modus in %@: %@";
 "Mode name" = "Naam van de modus";
 "Mode" = "Modus";
 "Mode: %@" = "Modus: %@";
 "Model" = "Model";
 "Modes" = "Modi";
+"More" = "Meer";
 "Name" = "Naam";
 "Names and words that come out wrong." = "Namen en woorden die verkeerd worden herkend.";
 "New Mode" = "Nieuwe modus";
@@ -247,7 +245,6 @@
 "Ready" = "Gereed";
 "Ready: hold %@ and speak" = "Gereed: houd %@ ingedrukt en spreek";
 "Ready: tap %@ and speak" = "Gereed: druk op %@ en spreek";
-"Recent Dictations" = "Recente dictaten";
 "Recent" = "Recent";
 "Recognizes speech more accurately, especially outside English." = "Herkent spraak nauwkeuriger, vooral in andere talen dan Engels.";
 "Recording failed" = "Opname mislukt";

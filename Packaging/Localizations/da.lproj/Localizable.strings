@@ -50,7 +50,6 @@
 "Apps that use this mode go back to the default mode." = "Apps, der bruger denne tilstand, går tilbage til standardtilstanden.";
 "Apps" = "Apps";
 "Audio and video files, transcribed on this Mac." = "Lyd- og videoarkiver, transskriberet på denne Mac.";
-"Automatic (%@)" = "Automatisk (%@)";
 "Automatic" = "Automatisk";
 "Back" = "Tilbage";
 "Both lists are saved as a JSON file you can edit." = "Begge lister gemmes i et JSON-arkiv, som du kan redigere.";
@@ -95,7 +94,6 @@
 "Couldn't translate the text" = "Teksten kunne ikke oversættes";
 "Counted on this Mac: words and time, never the text." = "Tælles på denne Mac: ord og tid, aldrig teksten.";
 "Day" = "Dag";
-"Default (%@)" = "Standard (%@)";
 "Default" = "Standard";
 "Delete Mode" = "Slet tilstand";
 "Delete Mode…" = "Slet tilstand…";
@@ -152,6 +150,8 @@
 "Hold" = "Hold nede";
 "How often you use each feature, never your words or audio." = "Hvor ofte du bruger hver funktion, aldrig dine ord eller lyd.";
 "How to start" = "Sådan starter du";
+"I speak" = "Jeg taler";
+"In %@" = "I %@";
 "Included" = "Inkluderet";
 "Install Update…" = "Installer opdatering…";
 "Instructions" = "Instruktioner";
@@ -163,7 +163,6 @@
 "Key %lld" = "Tast %lld";
 "Key saved" = "Nøgle gemt";
 "Language" = "Sprog";
-"Language: %@" = "Sprog: %@";
 "Languages" = "Sprog";
 "Last %lld days" = "Seneste %lld dage";
 "Left Command" = "Venstre Kommando";
@@ -184,13 +183,12 @@
 "Makes fewer mistakes and is still quick." = "Laver færre fejl og er stadig hurtig.";
 "Makes the fewest mistakes, but is slower and pricier." = "Laver færrest fejl, men er langsommere og dyrere.";
 "Microphone" = "Mikrofon";
-"Mode in %@" = "Tilstand i %@";
-"Mode in %@: %@" = "Tilstand i %@: %@";
 "Mode name" = "Navn på tilstand";
 "Mode" = "Tilstand";
 "Mode: %@" = "Tilstand: %@";
 "Model" = "Model";
 "Modes" = "Tilstande";
+"More" = "Mere";
 "Name" = "Navn";
 "Names and words that come out wrong." = "Navne og ord, der bliver genkendt forkert.";
 "New Mode" = "Ny tilstand";
@@ -247,7 +245,6 @@
 "Ready" = "Klar";
 "Ready: hold %@ and speak" = "Klar: hold %@ nede, og tal";
 "Ready: tap %@ and speak" = "Klar: tryk på %@, og tal";
-"Recent Dictations" = "Seneste dikteringer";
 "Recent" = "Seneste";
 "Recognizes speech more accurately, especially outside English." = "Genkender tale mere præcist, især på andre sprog end engelsk.";
 "Recording failed" = "Optagelsen mislykkedes";

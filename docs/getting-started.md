@@ -30,7 +30,7 @@ On first launch, a short guide opens, and Waft downloads the speech model in the
 
 The last screen points at the Waft icon in the menu bar, offers to set up the AI modes and says that dictation stays free while they belong to [Waft+](usage.md#waft), which a trial unlocks first.
 
-If you close the guide early, **Finish Setup…** in the menu brings it back. If you set Waft up before it asked about usage data, the guide opens with that question alone each time Waft starts, until you answer.
+If you close the guide early, **Finish Setup…** in the menu bar panel brings it back. If you set Waft up before it asked about usage data, the guide opens with that question alone each time Waft starts, until you answer.
 
 ## 3. First dictation
 

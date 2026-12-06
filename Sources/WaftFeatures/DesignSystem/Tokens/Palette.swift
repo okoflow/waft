@@ -12,6 +12,7 @@ enum Palette {
     static let cardBorder = Color(nsColor: dynamic(light: (0, 0.04), dark: (1, 0.05)))
     static let control = Color(nsColor: dynamic(light: (0, 0.08), dark: (1, 0.12)))
     static let controlPressed = Color(nsColor: dynamic(light: (0, 0.14), dark: (1, 0.2)))
+    static let choice = Color(nsColor: hex(light: 0xFFFFFF, dark: 0x5A5A5E))
     static let field = Color(nsColor: hex(light: 0xFFFFFF, dark: 0x3A3A3D))
     static let fieldBorder = Color(nsColor: dynamic(light: (0, 0.12), dark: (1, 0.14)))
     static let dropZoneBorder = Color(nsColor: dynamic(light: (0, 0.18), dark: (1, 0.2)))

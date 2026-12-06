@@ -50,7 +50,6 @@
 "Apps that use this mode go back to the default mode." = "このモードを使っているアプリはデフォルトのモードに戻ります。";
 "Apps" = "アプリ";
 "Audio and video files, transcribed on this Mac." = "オーディオファイルやビデオファイルを、このMac上で文字起こしします。";
-"Automatic (%@)" = "自動（%@）";
 "Automatic" = "自動";
 "Back" = "戻る";
 "Both lists are saved as a JSON file you can edit." = "どちらのリストも、編集できるJSONファイルとして保存されます。";
@@ -95,7 +94,6 @@
 "Couldn't translate the text" = "テキストを翻訳できませんでした";
 "Counted on this Mac: words and time, never the text." = "このMac上で集計します。数えるのは単語数と時間だけで、テキストは記録しません。";
 "Day" = "日付";
-"Default (%@)" = "デフォルト（%@）";
 "Default" = "デフォルト";
 "Delete Mode" = "モードを削除";
 "Delete Mode…" = "モードを削除…";
@@ -152,6 +150,8 @@
 "Hold" = "長押し";
 "How often you use each feature, never your words or audio." = "各機能の使用回数のみ。話した内容や音声は含まれません。";
 "How to start" = "開始方法";
+"I speak" = "話す言語";
+"In %@" = "%@では";
 "Included" = "利用可能";
 "Install Update…" = "アップデートをインストール…";
 "Instructions" = "指示";
@@ -163,7 +163,6 @@
 "Key %lld" = "キー%lld";
 "Key saved" = "キーを保存済み";
 "Language" = "言語";
-"Language: %@" = "言語：%@";
 "Languages" = "言語";
 "Last %lld days" = "過去%lld日間";
 "Left Command" = "左Command";
@@ -184,13 +183,12 @@
 "Makes fewer mistakes and is still quick." = "誤りが少なく、十分に高速です。";
 "Makes the fewest mistakes, but is slower and pricier." = "誤りが最も少ないですが、遅く、高価です。";
 "Microphone" = "マイク";
-"Mode in %@" = "%@でのモード";
-"Mode in %@: %@" = "%1$@でのモード：%2$@";
 "Mode name" = "モード名";
 "Mode" = "モード";
 "Mode: %@" = "モード：%@";
 "Model" = "モデル";
 "Modes" = "モード";
+"More" = "その他";
 "Name" = "名前";
 "Names and words that come out wrong." = "正しく認識されない名前や単語を登録します。";
 "New Mode" = "新規モード";
@@ -247,7 +245,6 @@
 "Ready" = "準備完了";
 "Ready: hold %@ and speak" = "準備完了：%@キーを押したまま話してください";
 "Ready: tap %@ and speak" = "準備完了：%@キーを押して話してください";
-"Recent Dictations" = "最近の音声入力";
 "Recent" = "最近使った言語";
 "Recognizes speech more accurately, especially outside English." = "特に英語以外で、音声をより正確に認識します。";
 "Recording failed" = "録音できませんでした";

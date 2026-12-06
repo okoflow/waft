@@ -50,7 +50,6 @@
 "Apps that use this mode go back to the default mode." = "Appar som använder det här läget återgår till standardläget.";
 "Apps" = "Appar";
 "Audio and video files, transcribed on this Mac." = "Ljud- och videofiler, transkriberade på den här datorn.";
-"Automatic (%@)" = "Automatiskt (%@)";
 "Automatic" = "Automatiskt";
 "Back" = "Tillbaka";
 "Both lists are saved as a JSON file you can edit." = "Båda listorna sparas i en JSON-fil som du kan redigera.";
@@ -95,7 +94,6 @@
 "Couldn't translate the text" = "Det gick inte att översätta texten";
 "Counted on this Mac: words and time, never the text." = "Räknas på den här datorn: ord och tid, aldrig texten.";
 "Day" = "Dag";
-"Default (%@)" = "Standard (%@)";
 "Default" = "Standard";
 "Delete Mode" = "Radera läge";
 "Delete Mode…" = "Radera läge…";
@@ -152,6 +150,8 @@
 "Hold" = "Håll ned";
 "How often you use each feature, never your words or audio." = "Hur ofta du använder varje funktion, aldrig dina ord eller ljud.";
 "How to start" = "Så startar du";
+"I speak" = "Jag talar";
+"In %@" = "I %@";
 "Included" = "Ingår";
 "Install Update…" = "Installera uppdatering…";
 "Instructions" = "Instruktioner";
@@ -163,7 +163,6 @@
 "Key %lld" = "Tangent %lld";
 "Key saved" = "Nyckeln har sparats";
 "Language" = "Språk";
-"Language: %@" = "Språk: %@";
 "Languages" = "Språk";
 "Last %lld days" = "Senaste %lld dagarna";
 "Left Command" = "Vänster kommandotangent";
@@ -184,13 +183,12 @@
 "Makes fewer mistakes and is still quick." = "Gör färre fel och är ändå snabb.";
 "Makes the fewest mistakes, but is slower and pricier." = "Gör färst fel, men är långsammare och dyrare.";
 "Microphone" = "Mikrofon";
-"Mode in %@" = "Läge i %@";
-"Mode in %@: %@" = "Läge i %@: %@";
 "Mode name" = "Lägets namn";
 "Mode" = "Läge";
 "Mode: %@" = "Läge: %@";
 "Model" = "Modell";
 "Modes" = "Lägen";
+"More" = "Mer";
 "Name" = "Namn";
 "Names and words that come out wrong." = "Namn och ord som blir fel.";
 "New Mode" = "Nytt läge";
@@ -247,7 +245,6 @@
 "Ready" = "Redo";
 "Ready: hold %@ and speak" = "Redo: håll ned %@ och tala";
 "Ready: tap %@ and speak" = "Redo: tryck på %@ och tala";
-"Recent Dictations" = "Senaste dikteringar";
 "Recent" = "Senaste";
 "Recognizes speech more accurately, especially outside English." = "Känner igen tal mer exakt, särskilt på andra språk än engelska.";
 "Recording failed" = "Inspelningen misslyckades";
