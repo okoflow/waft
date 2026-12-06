@@ -20,7 +20,6 @@
 "A soft chime when recording starts and stops." = "เสียงกริ่งเบาๆ เมื่อเริ่มและหยุดบันทึกเสียง";
 "AI Model" = "โมเดล AI";
 "AI model" = "โมเดล AI";
-"AI modes keep the model chosen in AI Model." = "โมเดล AI AI ยังคงใช้โมเดลที่เลือกไว้ใน “โมเดล AI”";
 "AI modes need Waft+" = "โหมด AI ต้องใช้ Waft+";
 "AI modes need a %@ API key." = "โหมด AI ต้องใช้คีย์ API ของ %@";
 "AI modes need a local server and model." = "โหมด AI ต้องใช้เซิร์ฟเวอร์ในเครื่องและโมเดล";
@@ -56,6 +55,7 @@
 "Back" = "ย้อนกลับ";
 "Both lists are saved as a JSON file you can edit." = "ทั้งสองรายการบันทึกไว้ในไฟล์ JSON ที่คุณแก้ไขได้";
 "Bought Waft+? Paste the key from your license email." = "หากซื้อ Waft+ แล้ว ให้วางคีย์จากอีเมลใบอนุญาตของคุณ";
+"Built-in modes, your modes, and a mode for each app" = "โหมดในตัว โหมดของคุณ และโหมดสำหรับแต่ละแอป";
 "Buy for %@" = "ซื้อในราคา %@";
 "Cancel" = "ยกเลิก";
 "Change it anytime in Settings › General." = "เปลี่ยนได้ทุกเมื่อในการตั้งค่า › ทั่วไป";
@@ -69,6 +69,7 @@
 "Choose Retry Last Dictation in the Waft menu." = "เลือก “ลองการป้อนตามคำบอกล่าสุดอีกครั้ง” ในเมนู Waft";
 "Choose" = "เลือก";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude หรือ OpenAI ด้วยคีย์ของคุณเอง หรือโมเดลที่ทำงานบน Mac ของคุณ";
+"Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI หรือเซิร์ฟเวอร์ในเครื่อง คีย์ และคำสั่ง";
 "Clean and Formal" = "โหมด “เรียบเรียง” และ “ทางการ”";
 "Clean" = "เรียบเรียง";
 "Clean, Formal, and Translate need an AI model." = "“เรียบเรียง” “ทางการ” และ “แปลภาษา” ต้องใช้โมเดล AI";
@@ -144,6 +145,7 @@
 "General" = "ทั่วไป";
 "Get Started" = "เริ่มต้นใช้งาน";
 "Get an API key" = "รับคีย์ API";
+"Guide" = "คู่มือ";
 "Hands-free" = "แฮนด์ฟรี";
 "Heard as" = "ได้ยินเป็น";
 "Help improve Waft" = "ช่วยปรับปรุง Waft";
@@ -182,6 +184,7 @@
 "Listening…" = "กำลังฟัง…";
 "Local server" = "เซิร์ฟเวอร์ในเครื่อง";
 "Locked" = "ล็อกอยู่";
+"Login, the menu bar, permissions, and updates" = "การเข้าสู่ระบบ แถบเมนู สิทธิ์ และการอัปเดต";
 "Lower other sounds while recording" = "ลดเสียงอื่นขณะบันทึก";
 "MP3, M4A, WAV, MP4, MOV, and more" = "MP3, M4A, WAV, MP4, MOV และอื่นๆ";
 "Make modes with your own instructions, or tune the built-in ones." = "สร้างโหมดด้วยคำสั่งของคุณเอง หรือปรับแต่งโหมดในตัว";
@@ -196,6 +199,7 @@
 "More" = "เพิ่มเติม";
 "Name" = "ชื่อ";
 "Names and words that come out wrong." = "ชื่อและคำที่มักออกมาผิด";
+"Names, words, and snippets" = "ชื่อ คำ และข้อความสำเร็จรูป";
 "New Mode" = "โหมดใหม่";
 "Next mode: %@" = "โหมดถัดไป: %@";
 "Next page" = "หน้าถัดไป";
@@ -326,11 +330,11 @@
 "Speak %@ to get %@, and %@ to get %@." = "พูดภาษา%@ จะได้ภาษา%@ และพูดภาษา%@ จะได้ภาษา%@";
 "Speak any of %lld languages and get another, one way or both." = "พูดภาษาใดก็ได้จาก %lld ภาษาแล้วได้อีกภาษาหนึ่ง แปลทางเดียวหรือสองทาง";
 "Speak" = "พูด";
-"Speech Model" = "โมเดลจำเสียงพูด";
 "Speech model failed" = "โมเดลจำเสียงพูดล้มเหลว";
 "Speech model failed: %@" = "โมเดลจำเสียงพูดล้มเหลว: %@";
 "Speech model ready" = "โมเดลจำเสียงพูดพร้อมแล้ว";
 "Speech model" = "โมเดลจำเสียงพูด";
+"Speech" = "เสียงพูด";
 "Spoken language" = "ภาษาที่พูด";
 "Step %lld of %lld" = "ขั้นตอนที่ %lld จาก %lld";
 "Suggested" = "แนะนำ";
@@ -356,8 +360,10 @@
 "That shortcut is already used for “%@”. Choose another one." = "ปุ่มลัดนี้ถูกใช้กับ “%@” อยู่แล้ว เลือกปุ่มลัดอื่น";
 "The chosen microphone can't be used." = "ไม่สามารถใช้ไมโครโฟนที่เลือกได้";
 "The file has no sound to transcribe." = "ไฟล์นี้ไม่มีเสียงให้ถอด";
+"The key, how to start, the microphone, and sounds" = "ปุ่ม วิธีเริ่ม ไมโครโฟน และเสียง";
 "The languages you chose in Settings › Dictation." = "ภาษาที่คุณเลือกไว้ในการตั้งค่า › การป้อนตามคำบอก";
-"The local server's model, chosen in AI Model." = "โมเดลของเซิร์ฟเวอร์ในเครื่อง ซึ่งเลือกไว้ใน “โมเดล AI”";
+"The languages you speak and the speech model" = "ภาษาที่คุณพูดและโมเดลจำเสียงพูด";
+"The local server's model, chosen above." = "โมเดลของเซิร์ฟเวอร์ในเครื่องที่เลือกไว้ด้านบน";
 "The microphone didn't start." = "ไมโครโฟนไม่เริ่มทำงาน";
 "The microphone has no input channels." = "ไมโครโฟนไม่มีช่องสัญญาณเข้า";
 "The microphone stopped after an audio device changed." = "ไมโครโฟนหยุดทำงานหลังจากอุปกรณ์เสียงมีการเปลี่ยนแปลง";
@@ -374,9 +380,11 @@
 "The speech model isn't ready yet." = "โมเดลจำเสียงพูดยังไม่พร้อม";
 "The text appears at the cursor." = "ข้อความจะปรากฏที่เคอร์เซอร์";
 "The translator and the shortcut that translates selected text." = "ตัวแปลภาษาและปุ่มลัดที่แปลข้อความที่เลือก";
+"The translator can use its own model." = "ตัวแปลภาษาใช้โมเดลของตัวเองได้";
 "The translator is part of Waft+" = "ตัวแปลภาษาเป็นส่วนหนึ่งของ Waft+";
 "The translator needs a %@ API key." = "ตัวแปลภาษาต้องใช้คีย์ API ของ %@";
 "The translator needs a local server and model." = "ตัวแปลภาษาต้องใช้เซิร์ฟเวอร์ในเครื่องและโมเดล";
+"The trial, the license, and what Waft+ adds" = "ช่วงทดลองใช้ ใบอนุญาต และสิ่งที่ Waft+ เพิ่มให้";
 "There's no speech in this file." = "ไม่มีเสียงพูดในไฟล์นี้";
 "These apps get their own mode." = "แอปเหล่านี้จะใช้โหมดของตัวเอง";
 "They work in any app." = "ใช้ได้ในทุกแอป";
@@ -457,6 +465,8 @@
 "When off, Waft copies the text and you paste it yourself." = "ถ้าปิดตัวเลือกนี้ Waft จะคัดลอกข้อความไว้ให้คุณวางเอง";
 "When the speech model is ready, click the box, hold %@, and say “Hello, Waft”." = "เมื่อโมเดลจำเสียงพูดพร้อมแล้ว ให้คลิกในช่อง กด %@ ค้างไว้ แล้วพูดว่า “สวัสดี Waft”";
 "When the speech model is ready, click the box, tap %@, say “Hello, Waft”, and tap it again." = "เมื่อโมเดลจำเสียงพูดพร้อมแล้ว ให้คลิกในช่อง กด %@ พูดว่า “สวัสดี Waft” แล้วกดอีกครั้ง";
+"Where everything is" = "ทุกอย่างอยู่ตรงไหน";
+"Which languages to translate into, and the translator's shortcuts" = "ภาษาที่จะแปลเป็น และปุ่มลัดของตัวแปลภาษา";
 "Whisper runs on this Mac, so audio never leaves it." = "Whisper ทำงานบน Mac เครื่องนี้ เสียงจึงไม่ออกไปนอกเครื่อง";
 "Without AI" = "ไม่ใช้ AI";
 "Words dictated each day for the last %lld days" = "จำนวนคำที่ป้อนตามคำบอกในแต่ละวันตลอด %lld วันที่ผ่านมา";
@@ -468,6 +478,7 @@
 "You're all set" = "พร้อมใช้งานแล้ว";
 "Your changes to these instructions are deleted." = "การเปลี่ยนแปลงที่คุณทำกับคำสั่งเหล่านี้จะถูกลบ";
 "Your choice" = "คุณเป็นผู้เลือก";
+"Your dictations and statistics" = "การป้อนตามคำบอกและสถิติของคุณ";
 "Your free trial has ended." = "ช่วงทดลองใช้ฟรีของคุณสิ้นสุดแล้ว";
 "Your mode" = "โหมดของคุณ";
 "Your modes" = "โหมดของคุณ";

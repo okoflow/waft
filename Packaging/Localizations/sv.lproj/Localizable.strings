@@ -20,7 +20,6 @@
 "A soft chime when recording starts and stops." = "Ett mjukt klingande när inspelningen startar och stoppar.";
 "AI Model" = "AI-modell";
 "AI model" = "AI-modell";
-"AI modes keep the model chosen in AI Model." = "AI-lägen använder modellen som valts i ”AI-modell”.";
 "AI modes need Waft+" = "AI-lägen kräver Waft+";
 "AI modes need a %@ API key." = "AI-lägen kräver en API-nyckel för %@.";
 "AI modes need a local server and model." = "AI-lägen kräver en lokal server och en modell.";
@@ -56,6 +55,7 @@
 "Back" = "Tillbaka";
 "Both lists are saved as a JSON file you can edit." = "Båda listorna sparas i en JSON-fil som du kan redigera.";
 "Bought Waft+? Paste the key from your license email." = "Har du köpt Waft+? Klistra in nyckeln från e-postmeddelandet med din licens.";
+"Built-in modes, your modes, and a mode for each app" = "Inbyggda lägen, dina lägen och ett läge för varje app";
 "Buy for %@" = "Köp för %@";
 "Cancel" = "Avbryt";
 "Change it anytime in Settings › General." = "Du kan ändra det när som helst i Inställningar › Allmänt.";
@@ -69,6 +69,7 @@
 "Choose Retry Last Dictation in the Waft menu." = "Välj Försök med senaste dikteringen igen i Waft-menyn.";
 "Choose" = "Välj";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude eller OpenAI med din egen nyckel, eller en lokal modell på din Mac.";
+"Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI eller en lokal server, nyckeln och instruktionerna";
 "Clean and Formal" = "”Renskrivet” och ”Formellt”";
 "Clean" = "Renskrivet";
 "Clean, Formal, and Translate need an AI model." = "”Renskrivet”, ”Formellt” och ”Översättning” kräver en AI-modell.";
@@ -144,6 +145,7 @@
 "General" = "Allmänt";
 "Get Started" = "Kom igång";
 "Get an API key" = "Skaffa en API-nyckel";
+"Guide" = "Guide";
 "Hands-free" = "Handsfree";
 "Heard as" = "Uppfattas som";
 "Help improve Waft" = "Hjälp till att förbättra Waft";
@@ -182,6 +184,7 @@
 "Listening…" = "Lyssnar…";
 "Local server" = "Lokal server";
 "Locked" = "Låst";
+"Login, the menu bar, permissions, and updates" = "Inloggning, menyraden, behörigheter och uppdateringar";
 "Lower other sounds while recording" = "Sänk andra ljud under inspelning";
 "MP3, M4A, WAV, MP4, MOV, and more" = "MP3, M4A, WAV, MP4, MOV med flera";
 "Make modes with your own instructions, or tune the built-in ones." = "Skapa lägen med egna instruktioner eller finjustera de inbyggda.";
@@ -196,6 +199,7 @@
 "More" = "Mer";
 "Name" = "Namn";
 "Names and words that come out wrong." = "Namn och ord som blir fel.";
+"Names, words, and snippets" = "Namn, ord och textstycken";
 "New Mode" = "Nytt läge";
 "Next mode: %@" = "Nästa läge: %@";
 "Next page" = "Nästa sida";
@@ -326,11 +330,11 @@
 "Speak %@ to get %@, and %@ to get %@." = "Tala %@ för att få %@ och %@ för att få %@.";
 "Speak any of %lld languages and get another, one way or both." = "Tala något av %lld språk och få ett annat, åt ena hållet eller båda.";
 "Speak" = "Tala";
-"Speech Model" = "Talmodell";
 "Speech model failed" = "Fel i talmodellen";
 "Speech model failed: %@" = "Fel i talmodellen: %@";
 "Speech model ready" = "Talmodellen är redo";
 "Speech model" = "Talmodell";
+"Speech" = "Tal";
 "Spoken language" = "Talat språk";
 "Step %lld of %lld" = "Steg %lld av %lld";
 "Suggested" = "Föreslagna";
@@ -356,8 +360,10 @@
 "That shortcut is already used for “%@”. Choose another one." = "Det kortkommandot används redan för ”%@”. Välj ett annat.";
 "The chosen microphone can't be used." = "Den valda mikrofonen kan inte användas.";
 "The file has no sound to transcribe." = "Filen har inget ljud att transkribera.";
+"The key, how to start, the microphone, and sounds" = "Tangenten, hur du startar, mikrofonen och ljud";
 "The languages you chose in Settings › Dictation." = "Språken du valde i Inställningar › Diktering.";
-"The local server's model, chosen in AI Model." = "Den lokala serverns modell, vald i ”AI-modell”.";
+"The languages you speak and the speech model" = "Språken du talar och talmodellen";
+"The local server's model, chosen above." = "Den lokala serverns modell, vald ovan.";
 "The microphone didn't start." = "Mikrofonen startade inte.";
 "The microphone has no input channels." = "Mikrofonen har inga ingångskanaler.";
 "The microphone stopped after an audio device changed." = "Mikrofonen stoppades när en ljudenhet ändrades.";
@@ -374,9 +380,11 @@
 "The speech model isn't ready yet." = "Talmodellen är inte redo än.";
 "The text appears at the cursor." = "Texten visas vid markören.";
 "The translator and the shortcut that translates selected text." = "Översättaren och kortkommandot som översätter markerad text.";
+"The translator can use its own model." = "Översättaren kan använda en egen modell.";
 "The translator is part of Waft+" = "Översättaren ingår i Waft+";
 "The translator needs a %@ API key." = "Översättaren kräver en API-nyckel för %@.";
 "The translator needs a local server and model." = "Översättaren kräver en lokal server och en modell.";
+"The trial, the license, and what Waft+ adds" = "Provperioden, licensen och vad Waft+ tillför";
 "There's no speech in this file." = "Det finns inget tal i filen.";
 "These apps get their own mode." = "De här apparna får ett eget läge.";
 "They work in any app." = "De fungerar i alla appar.";
@@ -457,6 +465,8 @@
 "When off, Waft copies the text and you paste it yourself." = "När det är avstängt kopierar Waft texten och du klistrar in den själv.";
 "When the speech model is ready, click the box, hold %@, and say “Hello, Waft”." = "När talmodellen är redo klickar du i fältet, håller ned %@ och säger ”Hej, Waft”.";
 "When the speech model is ready, click the box, tap %@, say “Hello, Waft”, and tap it again." = "När talmodellen är redo klickar du i fältet, trycker på %@, säger ”Hej, Waft” och trycker på den igen.";
+"Where everything is" = "Var allt finns";
+"Which languages to translate into, and the translator's shortcuts" = "Vilka språk som översätts till, och översättarens kortkommandon";
 "Whisper runs on this Mac, so audio never leaves it." = "Whisper körs på den här datorn, så ljudet lämnar den aldrig.";
 "Without AI" = "Utan AI";
 "Words dictated each day for the last %lld days" = "Dikterade ord per dag de senaste %lld dagarna";
@@ -468,6 +478,7 @@
 "You're all set" = "Allt är klart";
 "Your changes to these instructions are deleted." = "Dina ändringar i de här instruktionerna raderas.";
 "Your choice" = "Ditt val";
+"Your dictations and statistics" = "Dina dikteringar och statistik";
 "Your free trial has ended." = "Din gratis provperiod har tagit slut.";
 "Your mode" = "Ditt läge";
 "Your modes" = "Dina lägen";

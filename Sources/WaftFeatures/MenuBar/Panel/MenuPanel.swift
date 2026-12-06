@@ -24,7 +24,7 @@ struct MenuPanel: View {
                 pro: model.pro,
                 app: model.frontmostApp.app,
                 showPro: { model.showSettings(.pro) },
-                chooseLanguages: { model.showSettings(.languages) },
+                chooseLanguages: { model.showSettings(.speech) },
             )
 
             RecentDictations(

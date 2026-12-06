@@ -20,7 +20,6 @@
 "A soft chime when recording starts and stops." = "Un leggero rintocco all’inizio e alla fine della registrazione.";
 "AI Model" = "Modello di IA";
 "AI model" = "Modello di IA";
-"AI modes keep the model chosen in AI Model." = "Le modalità IA mantengono il modello scelto in Modello di IA.";
 "AI modes need Waft+" = "le modalità IA richiedono Waft+";
 "AI modes need a %@ API key." = "Le modalità IA richiedono una chiave API di %@.";
 "AI modes need a local server and model." = "Le modalità IA richiedono un server locale e un modello.";
@@ -56,6 +55,7 @@
 "Back" = "Indietro";
 "Both lists are saved as a JSON file you can edit." = "Entrambi gli elenchi sono salvati in un file JSON modificabile.";
 "Bought Waft+? Paste the key from your license email." = "Hai acquistato Waft+? Incolla la chiave dall’email della licenza.";
+"Built-in modes, your modes, and a mode for each app" = "Modalità integrate, le tue modalità e una modalità per ogni app";
 "Buy for %@" = "Acquista a %@";
 "Cancel" = "Annulla";
 "Change it anytime in Settings › General." = "Puoi cambiare idea in qualsiasi momento in Impostazioni › Generali.";
@@ -69,6 +69,7 @@
 "Choose Retry Last Dictation in the Waft menu." = "Scegli “Riprova l’ultima dettatura” nel menu di Waft.";
 "Choose" = "Scegli";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude o OpenAI con la tua chiave, oppure un modello locale sul tuo Mac.";
+"Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI o un server locale, la chiave e le istruzioni";
 "Clean and Formal" = "“Pulita” e “Formale”";
 "Clean" = "Pulita";
 "Clean, Formal, and Translate need an AI model." = "“Pulita”, “Formale” e “Traduzione” richiedono un modello di IA.";
@@ -144,6 +145,7 @@
 "General" = "Generali";
 "Get Started" = "Inizia";
 "Get an API key" = "Ottieni una chiave API";
+"Guide" = "Guida";
 "Hands-free" = "Mani libere";
 "Heard as" = "Sentito come";
 "Help improve Waft" = "Aiuta a migliorare Waft";
@@ -182,6 +184,7 @@
 "Listening…" = "In ascolto…";
 "Local server" = "Server locale";
 "Locked" = "Bloccato";
+"Login, the menu bar, permissions, and updates" = "Login, barra dei menu, permessi e aggiornamenti";
 "Lower other sounds while recording" = "Abbassa gli altri suoni durante la registrazione";
 "MP3, M4A, WAV, MP4, MOV, and more" = "MP3, M4A, WAV, MP4, MOV e altri";
 "Make modes with your own instructions, or tune the built-in ones." = "Crea modalità con le tue istruzioni o adatta quelle incluse.";
@@ -196,6 +199,7 @@
 "More" = "Altro";
 "Name" = "Nome";
 "Names and words that come out wrong." = "Nomi e parole che vengono trascritti male.";
+"Names, words, and snippets" = "Nomi, parole e frammenti";
 "New Mode" = "Nuova modalità";
 "Next mode: %@" = "Modalità successiva: %@";
 "Next page" = "Pagina successiva";
@@ -326,11 +330,11 @@
 "Speak %@ to get %@, and %@ to get %@." = "Parla in %@ per scrivere in %@ e in %@ per scrivere in %@.";
 "Speak any of %lld languages and get another, one way or both." = "Parla una qualsiasi delle %lld lingue e ottieni il testo in un’altra, in una direzione o in entrambe.";
 "Speak" = "Parla";
-"Speech Model" = "Modello vocale";
 "Speech model failed" = "Errore del modello vocale";
 "Speech model failed: %@" = "Errore del modello vocale: %@";
 "Speech model ready" = "Modello vocale pronto";
 "Speech model" = "Modello vocale";
+"Speech" = "Voce";
 "Spoken language" = "Lingua parlata";
 "Step %lld of %lld" = "Passaggio %lld di %lld";
 "Suggested" = "Suggerite";
@@ -356,8 +360,10 @@
 "That shortcut is already used for “%@”. Choose another one." = "Questa scorciatoia è già usata per “%@”. Scegline un’altra.";
 "The chosen microphone can't be used." = "Non è possibile usare il microfono scelto.";
 "The file has no sound to transcribe." = "Il file non contiene audio da trascrivere.";
+"The key, how to start, the microphone, and sounds" = "Il tasto, come iniziare, il microfono e i suoni";
 "The languages you chose in Settings › Dictation." = "Le lingue scelte in Impostazioni › Dettatura.";
-"The local server's model, chosen in AI Model." = "Il modello del server locale, scelto in Modello di IA.";
+"The languages you speak and the speech model" = "Le lingue che parli e il modello vocale";
+"The local server's model, chosen above." = "Il modello del server locale, scelto sopra.";
 "The microphone didn't start." = "Il microfono non si è avviato.";
 "The microphone has no input channels." = "Il microfono non ha canali di ingresso.";
 "The microphone stopped after an audio device changed." = "Il microfono si è fermato dopo un cambio di dispositivo audio.";
@@ -374,9 +380,11 @@
 "The speech model isn't ready yet." = "Il modello vocale non è ancora pronto.";
 "The text appears at the cursor." = "Il testo appare nel punto di inserimento.";
 "The translator and the shortcut that translates selected text." = "Il traduttore e la scorciatoia che traduce il testo selezionato.";
+"The translator can use its own model." = "Il traduttore può usare un modello tutto suo.";
 "The translator is part of Waft+" = "Il traduttore fa parte di Waft+";
 "The translator needs a %@ API key." = "Il traduttore richiede una chiave API di %@.";
 "The translator needs a local server and model." = "Il traduttore richiede un server locale e un modello.";
+"The trial, the license, and what Waft+ adds" = "La prova, la licenza e cosa aggiunge Waft+";
 "There's no speech in this file." = "Questo file non contiene parlato.";
 "These apps get their own mode." = "Queste app hanno una modalità propria.";
 "They work in any app." = "Funzionano in qualsiasi app.";
@@ -457,6 +465,8 @@
 "When off, Waft copies the text and you paste it yourself." = "Se disattivata, Waft copia il testo e lo incolli tu.";
 "When the speech model is ready, click the box, hold %@, and say “Hello, Waft”." = "Quando il modello vocale sarà pronto, fai clic nel campo, tieni premuto %@ e di’ “Ciao, Waft”.";
 "When the speech model is ready, click the box, tap %@, say “Hello, Waft”, and tap it again." = "Quando il modello vocale sarà pronto, fai clic nel campo, premi %@, di’ “Ciao, Waft” e premilo di nuovo.";
+"Where everything is" = "Dove trovare tutto";
+"Which languages to translate into, and the translator's shortcuts" = "In quali lingue tradurre e le scorciatoie del traduttore";
 "Whisper runs on this Mac, so audio never leaves it." = "Whisper funziona su questo Mac, quindi l’audio non ne esce mai.";
 "Without AI" = "Senza IA";
 "Words dictated each day for the last %lld days" = "Parole dettate ogni giorno negli ultimi %lld giorni";
@@ -468,6 +478,7 @@
 "You're all set" = "Tutto pronto";
 "Your changes to these instructions are deleted." = "Le modifiche a queste istruzioni verranno eliminate.";
 "Your choice" = "La scelta è tua";
+"Your dictations and statistics" = "Le tue dettature e le statistiche";
 "Your free trial has ended." = "La prova gratuita è terminata.";
 "Your mode" = "La tua modalità";
 "Your modes" = "Le tue modalità";

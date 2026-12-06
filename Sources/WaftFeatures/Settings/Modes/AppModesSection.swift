@@ -4,7 +4,7 @@ import SwiftUI
 import UniformTypeIdentifiers
 import WaftCore
 
-struct AppsSettingsPane: View {
+struct AppModesSection: View {
     let settings: SettingsModel
     let pro: ProModel
     let state: SettingsWindowState

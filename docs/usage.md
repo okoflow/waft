@@ -26,10 +26,10 @@ The dictation key is <kbd>right ⌥</kbd>. To change it, click **Dictation key**
 
 ![Settings with the languages](../.github/screenshots/languages.jpg)
 
-Waft understands 45 languages. Add the ones you speak with **Add Language** in Settings › Languages, and Waft detects which one you speak each time; fewer languages detect faster and more accurately. To skip detection, choose a **Spoken language** there or under **I speak** in the menu bar panel.
+Waft understands 45 languages. Add the ones you speak with **Add Language** in Settings › Speech, and Waft detects which one you speak each time; fewer languages detect faster and more accurately. To skip detection, choose a **Spoken language** there or under **I speak** in the menu bar panel.
 
 - Languages that sound alike get mixed up when enabled together, such as Russian and Ukrainian, Danish and Norwegian, Indonesian and Malay, or Serbian, Croatian, and Bosnian. Choose the one you speak as the **Spoken language**.
-- Chinese and Serbian have a **Writing system** in Settings › Languages: Simplified or Traditional characters, and Latin or Cyrillic letters. Waft converts what you dictate, transcribe, or translate into that language into it, but not what your own modes, an edit by voice, or a fix of selected text return.
+- Chinese and Serbian have a **Writing system** in Settings › Speech: Simplified or Traditional characters, and Latin or Cyrillic letters. Waft converts what you dictate, transcribe, or translate into that language into it, but not what your own modes, an edit by voice, or a fix of selected text return.
 
 ## Modes
 
@@ -69,7 +69,7 @@ Choose **Claude**, **OpenAI**, or **Local server** in Settings › AI Model, Cla
 - **New Mode** under **Your modes** adds a mode from a name and instructions, such as "reply as a short, friendly email and sign with my name". Where they say nothing, Waft removes hesitations, fixes grammar and punctuation, and keeps your language.
 - **Delete Mode…** removes one. Apps that used it switch to the default mode, or to Light if it was the default.
 - **Run** in **Try it** on a mode's page runs the sentence under **You say** through your AI model, without the dictionary.
-- Give an app its own mode, such as Formal in Mail, under **In *app*** in the menu bar panel while the app is in front, or **Add App…** in Settings › Apps.
+- Give an app its own mode, such as Formal in Mail, under **In *app*** in the menu bar panel while the app is in front, or **Add App…** under **Apps** in Settings › Modes.
 
 ## Editing by voice
 
@@ -85,8 +85,8 @@ Waft reads the selection through Accessibility, so an edit doesn't work in an ap
 - When the text is in one of the two languages on the right, Waft goes by that instead of the language you chose on the left and shows "detected" next to it.
 - A click on the translation copies all of it; select a part to copy only that. The arrows between the halves, or <kbd>⌘</kbd><kbd>⇧</kbd><kbd>S</kbd>, swap the texts and the languages.
 - <kbd>Esc</kbd>, a click outside the panel, or switching apps or desktops closes it, and the text is there the next time you open it.
-- The arrow next to **Translation** or **Fixing** in Settings › Translation opens its **Instructions**, which you can rewrite and try as for a mode.
-- **Model** in Settings › Translation sets the translator's own [tier](#choosing-the-ai-model). A local server translates with its own model.
+- The arrow next to **Translation** or **Fixing** in Settings › AI Model opens its **Instructions**, which you can rewrite and try as for a mode.
+- **Model** under **Translator** in Settings › AI Model sets the translator's own [tier](#choosing-the-ai-model). A local server translates with its own model.
 
 ### Selected text
 
@@ -145,7 +145,7 @@ Four shortcuts work in any app. To change one, click it and press a key with Com
 Waft lives in the menu bar and shows in the Dock only while Settings, the setup guide, the file transcription window, or an update prompt is open. Clicking its icon opens a panel:
 
 - The line on top says whether Waft is ready and which key starts a dictation. Above it, a button such as **Finish Setup…** or **Install Update…** shows when something needs you.
-- **Mode**, **I speak**, and **In *app*** are rows of buttons: the highlighted one applies, and a click on another switches to it. **Translate into** joins them while Translate applies, and **+** opens the list of languages in Settings › Dictation. A row that doesn't fit wraps to a second line.
+- **Mode**, **I speak**, and **In *app*** are rows of buttons: the highlighted one applies, and a click on another switches to it. **Translate into** joins them while Translate applies, and **+** opens the list of languages in Settings › Speech. A row that doesn't fit wraps to a second line.
 - **Recent** lists your last three dictations; click one to copy it, or **Show History** for the rest. With nothing in the history, **Copy Last Dictation** copies the latest text, pasted or not, within 10 minutes of the dictation.
 - At the bottom are **Transcribe File…**, **Translator…**, Settings, and Quit. **⋯** holds **Unlock Waft+…** and **Check for Updates…** when they apply.
 
@@ -155,6 +155,7 @@ To hide the icon, turn off **Show in menu bar** in Settings › General. Dictati
 
 ## General settings
 
+- Settings opens on **Guide**, which lists every page with a line on what it holds; a click on one opens it.
 - **Open at login** in Settings › General starts Waft when you log in.
 - **Share anonymous usage data** sends daily counts of the features you use and nothing you say or type; [Usage data](privacy.md#usage-data) lists every field.
 - **App language** switches Waft's interface between 23 languages, or **Same as macOS**, once you click **Relaunch** next to it.
@@ -165,7 +166,7 @@ Waft checks for updates once a day and asks before installing one. To check only
 
 ## Waft+
 
-Dictation, the Raw and Light modes, the dictionary, and history are free. Waft+ adds Clean, Formal, Translate, rewritten instructions, your modes, editing by voice, the translator, file transcription, and the Accurate speech model for a single payment of $13.99. **Speech model** in Settings › Dictation switches between Fast and Accurate; [The speech model](how-it-works.md#the-speech-model) compares them.
+Dictation, the Raw and Light modes, the dictionary, and history are free. Waft+ adds Clean, Formal, Translate, rewritten instructions, your modes, editing by voice, the translator, file transcription, and the Accurate speech model for a single payment of $13.99. **Speech model** in Settings › Speech switches between Fast and Accurate; [The speech model](how-it-works.md#the-speech-model) compares them.
 
 Without a license, a trial unlocks Waft+ for 3 calendar days, starting on the day you first open Waft, and Settings › Waft+ shows its last day. After the trial, until you add a license in Settings › Waft+, an AI mode falls back to Light, the editing key, the translator, and file transcription say they need Waft+, and Waft recognizes speech with Fast once it is installed, as [The speech model](how-it-works.md#the-speech-model) describes. Settings › Modes, AI Model, and Translation then show **Unlock Waft+…** in place of the hint to set up an AI model, since a key alone unlocks nothing. **Buy for $13.99** in Settings › Waft+ opens the page that sells the license.
 

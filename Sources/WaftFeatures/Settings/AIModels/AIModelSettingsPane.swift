@@ -10,5 +10,9 @@ struct AIModelSettingsPane: View {
         }
 
         AIModelSections(settings: model.settings, apiKeys: model.apiKeys, localModels: model.localModels)
+
+        TranslatorModelSection(settings: model.settings)
+
+        TranslatorInstructionsSection(settings: model.settings, pro: model.pro, state: state)
     }
 }

@@ -64,7 +64,7 @@ Waft puts a space before the text, except when:
 
 ## The speech model
 
-Settings › Speech Model offers two models from [argmaxinc/whisperkit-coreml](https://huggingface.co/argmaxinc/whisperkit-coreml):
+Settings › Speech offers two models from [argmaxinc/whisperkit-coreml](https://huggingface.co/argmaxinc/whisperkit-coreml):
 
 | Model | Whisper | Download | Free space | Trade-off |
 | --- | --- | --- | --- | --- |
@@ -75,5 +75,5 @@ Core ML compiles the model for your chip the first time it loads, which takes ab
 
 - Choosing the other model downloads and loads it while the current one keeps recognizing speech. Waft then deletes the files of the replaced model.
 - Without Waft+, Waft moves from Accurate to Fast the same way, so dictation never stops: Accurate keeps recognizing speech until Fast is downloaded and loaded, and only then does Waft delete it. The move starts when you remove your license and, after the trial ends, at your next dictation or the next launch, whichever comes first.
-- While Fast downloads, the line under the models in Settings › Speech Model shows the download and says that Waft keeps using Accurate until Fast is ready. If the download fails, such as offline, Waft goes on with Accurate, and **Retry** there, **Retry Speech Model** in the menu bar panel, or the next launch tries again.
+- While Fast downloads, the line under the models in Settings › Speech shows the download and says that Waft keeps using Accurate until Fast is ready. If the download fails, such as offline, Waft goes on with Accurate, and **Retry** there, **Retry Speech Model** in the menu bar panel, or the next launch tries again.
 - Changing the enabled languages reloads the model. A press while no model is loaded records nothing; the HUD says what the model is doing.

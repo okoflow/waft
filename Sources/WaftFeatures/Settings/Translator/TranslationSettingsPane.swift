@@ -11,6 +11,10 @@ struct TranslationSettingsPane: View {
     let state: SettingsWindowState
     let openTranslator: () -> Void
 
+    private var setupNote: LocalizedStringKey? {
+        AIModelSetup.translator.missingSetup(in: settings, apiKeys: apiKeys, pro: pro)
+    }
+
     private var translation: WaftCore.Translation {
         settings.settings.translator.translation
     }
@@ -59,13 +63,16 @@ struct TranslationSettingsPane: View {
             RowDivider()
             shortcutRow(.fixSelection, description: "Corrects spelling, grammar, and punctuation in the selection.")
         } footer: {
+            if let setupNote {
+                Text(setupNote)
+                    .detailText()
+
+                Button("Set Up…") { state.selection = .aiModel }
+            }
+
             Button("Open Translator", action: openTranslator)
         }
         .onDisappear(perform: shortcutRecorder.stop)
-
-        TranslatorModelSection(settings: settings, apiKeys: apiKeys, pro: pro, state: state)
-
-        TranslatorInstructionsSection(settings: settings, pro: pro, state: state)
     }
 
     private func shortcutRow(_ action: ShortcutAction, description: LocalizedStringKey? = nil) -> some View {
