@@ -18,8 +18,9 @@
 "1 week" = "שבוע אחד";
 "1 year" = "שנה אחת";
 "A soft chime when recording starts and stops." = "צליל עדין בתחילת ההקלטה ובסופה.";
+"AI Model" = "מודל בינה מלאכותית";
 "AI model" = "מודל בינה מלאכותית";
-"AI modes keep the model chosen in Modes." = "מצבי בינה מלאכותית ממשיכים להשתמש במודל שנבחר ב״מצבים״.";
+"AI modes keep the model chosen in AI Model." = "מצבי בינה מלאכותית ממשיכים להשתמש במודל שנבחר ב״מודל בינה מלאכותית״.";
 "AI modes need Waft+" = "מצבי בינה מלאכותית דורשים Waft+‎";
 "AI modes need a %@ API key." = "מצבי בינה מלאכותית דורשים מפתח API של %@.";
 "AI modes need a local server and model." = "מצבי בינה מלאכותית דורשים שרת מקומי ומודל.";
@@ -325,6 +326,7 @@
 "Speak %@ to get %@, and %@ to get %@." = "דיבור ב%@ מתורגם ל%@, ודיבור ב%@ מתורגם ל%@.";
 "Speak any of %lld languages and get another, one way or both." = "ניתן לדבר בכל אחת מ-%lld שפות ולקבל מלל בשפה אחרת, בכיוון אחד או בשניהם.";
 "Speak" = "דיבור";
+"Speech Model" = "מודל זיהוי דיבור";
 "Speech model failed" = "שגיאה במודל זיהוי הדיבור";
 "Speech model failed: %@" = "שגיאה במודל זיהוי הדיבור: %@";
 "Speech model ready" = "מודל זיהוי הדיבור מוכן";
@@ -355,7 +357,7 @@
 "The chosen microphone can't be used." = "לא ניתן להשתמש במיקרופון שנבחר.";
 "The file has no sound to transcribe." = "אין בקובץ שמע לתמלול.";
 "The languages you chose in Settings › Dictation." = "השפות שנבחרו ב״הגדרות״ › ״הכתבה״.";
-"The local server's model, chosen in Modes." = "המודל של השרת המקומי, שנבחר ב״מצבים״.";
+"The local server's model, chosen in AI Model." = "המודל של השרת המקומי, שנבחר ב״מודל בינה מלאכותית״.";
 "The microphone didn't start." = "המיקרופון לא הופעל.";
 "The microphone has no input channels." = "למיקרופון אין ערוצי קלט.";
 "The microphone stopped after an audio device changed." = "המיקרופון הפסיק לפעול לאחר החלפה של התקן שמע.";
@@ -473,8 +475,8 @@
 "Your speech is recognized on this Mac." = "הדיבור שלך מזוהה ב-Mac זה.";
 "Your words appear here" = "המילים שלך יופיעו כאן";
 "Your words, audio, dictionary, and the names of apps and files." = "המילים, השמע, המילון ושמות היישומים והקבצים שלך.";
-"add your %@ API key in Settings › Modes" = "יש להוסיף את מפתח ה-API של %@ ב״הגדרות״ › ״מצבים״";
-"choose a local server and model in Settings › Modes" = "יש לבחור שרת מקומי ומודל ב״הגדרות״ › ״מצבים״";
+"add your %@ API key in Settings › AI Model" = "יש להוסיף את מפתח ה-API של %@ ב״הגדרות״ › ״מודל בינה מלאכותית״";
+"choose a local server and model in Settings › AI Model" = "יש לבחור שרת מקומי ומודל ב״הגדרות״ › ״מודל בינה מלאכותית״";
 "days in a row" = "ימים ברצף";
 "detected" = "זוהתה";
 "dictations" = "הכתבות";

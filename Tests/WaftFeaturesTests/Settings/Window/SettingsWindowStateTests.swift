@@ -4,10 +4,10 @@ import WaftCore
 
 struct SettingsWindowStateTests {
     @Test(arguments: [
-        (SettingsPane.dictation, 1, SettingsPane.dictionary),
+        (SettingsPane.dictation, 1, SettingsPane.languages),
         (.dictation, -1, .dictation),
         (.pro, 1, .pro),
-        (.dictation, 3, .translation),
+        (.dictation, 4, .modes),
     ])
     func `moves the selection by an offset within the panes`(selected: SettingsPane, offset: Int, moved: SettingsPane) {
         let state = SettingsWindowState()

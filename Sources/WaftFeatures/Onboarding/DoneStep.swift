@@ -29,7 +29,7 @@ struct DoneStep: View {
                             "AI modes",
                             description: "Clean, Formal, and Translate need an AI model.",
                         ) {
-                            Button("Set Up…") { finish(showing: .modes) }
+                            Button("Set Up…") { finish(showing: .aiModel) }
                         }
                     }
                 }

@@ -18,8 +18,9 @@
 "1 week" = "1 week";
 "1 year" = "1 year";
 "A soft chime when recording starts and stops." = "A soft chime when recording starts and stops.";
+"AI Model" = "AI Model";
 "AI model" = "AI model";
-"AI modes keep the model chosen in Modes." = "AI modes keep the model chosen in Modes.";
+"AI modes keep the model chosen in AI Model." = "AI modes keep the model chosen in AI Model.";
 "AI modes need Waft+" = "AI modes need Waft+";
 "AI modes need a %@ API key." = "AI modes need a %@ API key.";
 "AI modes need a local server and model." = "AI modes need a local server and model.";
@@ -325,6 +326,7 @@
 "Speak %@ to get %@, and %@ to get %@." = "Speak %@ to get %@, and %@ to get %@.";
 "Speak any of %lld languages and get another, one way or both." = "Speak any of %lld languages and get another, one way or both.";
 "Speak" = "Speak";
+"Speech Model" = "Speech Model";
 "Speech model failed" = "Speech model failed";
 "Speech model failed: %@" = "Speech model failed: %@";
 "Speech model ready" = "Speech model ready";
@@ -355,7 +357,7 @@
 "The chosen microphone can't be used." = "The chosen microphone can't be used.";
 "The file has no sound to transcribe." = "The file has no sound to transcribe.";
 "The languages you chose in Settings › Dictation." = "The languages you chose in Settings › Dictation.";
-"The local server's model, chosen in Modes." = "The local server's model, chosen in Modes.";
+"The local server's model, chosen in AI Model." = "The local server's model, chosen in AI Model.";
 "The microphone didn't start." = "The microphone didn't start.";
 "The microphone has no input channels." = "The microphone has no input channels.";
 "The microphone stopped after an audio device changed." = "The microphone stopped after an audio device changed.";
@@ -473,8 +475,8 @@
 "Your speech is recognized on this Mac." = "Your speech is recognized on this Mac.";
 "Your words appear here" = "Your words appear here";
 "Your words, audio, dictionary, and the names of apps and files." = "Your words, audio, dictionary, and the names of apps and files.";
-"add your %@ API key in Settings › Modes" = "add your %@ API key in Settings › Modes";
-"choose a local server and model in Settings › Modes" = "choose a local server and model in Settings › Modes";
+"add your %@ API key in Settings › AI Model" = "add your %@ API key in Settings › AI Model";
+"choose a local server and model in Settings › AI Model" = "choose a local server and model in Settings › AI Model";
 "days in a row" = "days in a row";
 "detected" = "detected";
 "dictations" = "dictations";

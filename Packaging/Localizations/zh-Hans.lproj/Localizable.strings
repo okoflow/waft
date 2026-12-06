@@ -18,8 +18,9 @@
 "1 week" = "1周";
 "1 year" = "1年";
 "A soft chime when recording starts and stops." = "开始和停止录音时发出柔和的提示音。";
+"AI Model" = "AI模型";
 "AI model" = "AI模型";
-"AI modes keep the model chosen in Modes." = "AI模式会继续使用在“模式”中选择的模型。";
+"AI modes keep the model chosen in AI Model." = "AIAI模型会继续使用在“AI模型”中选择的模型。";
 "AI modes need Waft+" = "AI模式需要Waft+";
 "AI modes need a %@ API key." = "AI模式需要%@ API密钥。";
 "AI modes need a local server and model." = "AI模式需要本地服务器和模型。";
@@ -325,6 +326,7 @@
 "Speak %@ to get %@, and %@ to get %@." = "说%1$@会译成%2$@，说%3$@会译成%4$@。";
 "Speak any of %lld languages and get another, one way or both." = "说%lld种语言中的任意一种，即可译成另一种语言，单向或双向均可。";
 "Speak" = "说话";
+"Speech Model" = "语音识别模型";
 "Speech model failed" = "语音识别模型出错";
 "Speech model failed: %@" = "语音识别模型出错：%@";
 "Speech model ready" = "语音识别模型已就绪";
@@ -355,7 +357,7 @@
 "The chosen microphone can't be used." = "无法使用所选的麦克风。";
 "The file has no sound to transcribe." = "此文件没有可转写的音频。";
 "The languages you chose in Settings › Dictation." = "你在“设置”›“听写”中选择的语言。";
-"The local server's model, chosen in Modes." = "本地服务器的模型，在“模式”中选择。";
+"The local server's model, chosen in AI Model." = "本地服务器的模型，在“AI模型”中选择。";
 "The microphone didn't start." = "麦克风未能启动。";
 "The microphone has no input channels." = "麦克风没有输入声道。";
 "The microphone stopped after an audio device changed." = "音频设备更改后，麦克风已停止。";
@@ -473,8 +475,8 @@
 "Your speech is recognized on this Mac." = "语音在此Mac上识别。";
 "Your words appear here" = "你说的话会显示在这里";
 "Your words, audio, dictionary, and the names of apps and files." = "你说的内容、音频、词典，以及App和文件的名称。";
-"add your %@ API key in Settings › Modes" = "请在“设置”›“模式”中添加%@ API密钥";
-"choose a local server and model in Settings › Modes" = "请在“设置”›“模式”中选择本地服务器和模型";
+"add your %@ API key in Settings › AI Model" = "请在“设置”›“AI模型”中添加%@ API密钥";
+"choose a local server and model in Settings › AI Model" = "请在“设置”›“AI模型”中选择本地服务器和模型";
 "days in a row" = "连续天数";
 "detected" = "已检测";
 "dictations" = "听写次数";

@@ -42,7 +42,7 @@ When macOS asks for your password because Waft wants to use confidential informa
 | Symptom | Fix |
 | --- | --- |
 | The first word is cut off | The microphone takes a moment to start: speak a beat after you press the key |
-| The wrong language | Enable only the languages you speak in Settings › Dictation, or choose one as the **Spoken language**; [Languages](usage.md#languages) names those that get mixed up |
+| The wrong language | Enable only the languages you speak in Settings › Languages, or choose one as the **Spoken language**; [Languages](usage.md#languages) names those that get mixed up |
 | Names and terms come out wrong | Add them to the dictionary, with the spellings Whisper writes under **Heard as** |
 | It hears the wrong microphone | Set **Microphone** in Settings › Dictation to the one you speak into |
 
@@ -53,8 +53,8 @@ The HUD shows "Without AI"; point at it to see "Used Light mode:", or "Not trans
 | The reason | Fix |
 | --- | --- |
 | AI modes need Waft+ | The trial has ended: click **Unlock Waft+…** in Settings › Modes, then buy a license or enter yours, as [Waft+](usage.md#waft) describes |
-| choose a local server and model in Settings › Modes | If both are set, choose a model the server lists under **Model** |
-| the local server isn't running | Start it, then click **Check** in Settings › Modes |
+| choose a local server and model in Settings › AI Model | If both are set, choose a model the server lists under **Model** |
+| the local server isn't running | Start it, then click **Check** in Settings › AI Model |
 | *provider* didn't answer in time | Choose a quicker model if it keeps happening; [Choosing the AI model](usage.md#choosing-the-ai-model) lists each time limit |
 | *provider* is rate-limiting requests | Wait a moment; with OpenAI, the account may be out of credit |
 | *provider* rejected the API key | Create a new key as [Choosing the AI model](usage.md#choosing-the-ai-model) describes |

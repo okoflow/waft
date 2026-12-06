@@ -2,8 +2,8 @@ import SwiftUI
 
 struct SidebarGroup {
     static let top = [
-        SidebarGroup(title: "Voice", panes: [.dictation, .dictionary]),
-        SidebarGroup(title: "Text", panes: [.modes, .translation]),
+        SidebarGroup(title: "Voice", panes: [.dictation, .languages, .speechModel, .dictionary]),
+        SidebarGroup(title: "Text", panes: [.modes, .apps, .aiModel, .translation]),
     ]
 
     static let bottom = SidebarGroup(title: "App", panes: [.history, .general, .pro])

@@ -18,8 +18,9 @@
 "1 week" = "1 hafta";
 "1 year" = "1 yıl";
 "A soft chime when recording starts and stops." = "Kayıt başlarken ve biterken yumuşak bir çan sesi.";
+"AI Model" = "YZ modeli";
 "AI model" = "YZ modeli";
-"AI modes keep the model chosen in Modes." = "YZ modları, “Modlar” bölümünde seçilen modeli kullanmaya devam eder.";
+"AI modes keep the model chosen in AI Model." = "YZ modları, “YZ modeli” bölümünde seçilen modeli kullanmaya devam eder.";
 "AI modes need Waft+" = "YZ modları için Waft+ gerekir";
 "AI modes need a %@ API key." = "YZ modları için %@ API anahtarı gerekir.";
 "AI modes need a local server and model." = "YZ modları için yerel sunucu ve model gerekir.";
@@ -325,6 +326,7 @@
 "Speak %@ to get %@, and %@ to get %@." = "%@ konuşursanız %@, %@ konuşursanız %@ yazılır.";
 "Speak any of %lld languages and get another, one way or both." = "%lld dilden birini konuşun, metni başka bir dilde alın; tek yönlü ya da iki yönlü.";
 "Speak" = "Konuşun";
+"Speech Model" = "Konuşma modeli";
 "Speech model failed" = "Konuşma modeli hatası";
 "Speech model failed: %@" = "Konuşma modeli hatası: %@";
 "Speech model ready" = "Konuşma modeli hazır";
@@ -355,7 +357,7 @@
 "The chosen microphone can't be used." = "Seçilen mikrofon kullanılamıyor.";
 "The file has no sound to transcribe." = "Dosyada yazıya çevrilecek ses yok.";
 "The languages you chose in Settings › Dictation." = "Ayarlar › Dikte bölümünde seçtiğiniz diller.";
-"The local server's model, chosen in Modes." = "“Modlar” bölümünde seçilen yerel sunucu modeli.";
+"The local server's model, chosen in AI Model." = "“YZ modeli” bölümünde seçilen yerel sunucu modeli.";
 "The microphone didn't start." = "Mikrofon başlatılamadı.";
 "The microphone has no input channels." = "Mikrofonda giriş kanalı yok.";
 "The microphone stopped after an audio device changed." = "Bir ses aygıtı değiştiği için mikrofon durdu.";
@@ -473,8 +475,8 @@
 "Your speech is recognized on this Mac." = "Konuşmanız bu Mac’te tanınır.";
 "Your words appear here" = "Sözcükleriniz burada görünür";
 "Your words, audio, dictionary, and the names of apps and files." = "Sözleriniz, sesiniz, sözlüğünüz ve uygulama ile dosya adları.";
-"add your %@ API key in Settings › Modes" = "Ayarlar › Modlar bölümünde %@ API anahtarınızı ekleyin";
-"choose a local server and model in Settings › Modes" = "Ayarlar › Modlar bölümünde yerel sunucu ve model seçin";
+"add your %@ API key in Settings › AI Model" = "Ayarlar › YZ modeli bölümünde %@ API anahtarınızı ekleyin";
+"choose a local server and model in Settings › AI Model" = "Ayarlar › YZ modeli bölümünde yerel sunucu ve model seçin";
 "days in a row" = "gün üst üste";
 "detected" = "algılandı";
 "dictations" = "dikte";

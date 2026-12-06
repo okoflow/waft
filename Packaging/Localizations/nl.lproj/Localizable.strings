@@ -18,8 +18,9 @@
 "1 week" = "1 week";
 "1 year" = "1 jaar";
 "A soft chime when recording starts and stops." = "Een zacht belletje bij het begin en einde van de opname.";
+"AI Model" = "AI-model";
 "AI model" = "AI-model";
-"AI modes keep the model chosen in Modes." = "AI-modi gebruiken het model dat je hebt gekozen bij ‘Modi’.";
+"AI modes keep the model chosen in AI Model." = "AI-modi gebruiken het model dat je hebt gekozen bij ‘AI-model’.";
 "AI modes need Waft+" = "AI-modi vereisen Waft+";
 "AI modes need a %@ API key." = "AI-modi hebben een API-sleutel van %@ nodig.";
 "AI modes need a local server and model." = "AI-modi hebben een lokale server en een model nodig.";
@@ -325,6 +326,7 @@
 "Speak %@ to get %@, and %@ to get %@." = "Spreek %@ voor tekst in het %@ en %@ voor tekst in het %@.";
 "Speak any of %lld languages and get another, one way or both." = "Spreek een van de %lld talen en krijg een andere, in één of beide richtingen.";
 "Speak" = "Spreek";
+"Speech Model" = "Spraakmodel";
 "Speech model failed" = "Fout in spraakmodel";
 "Speech model failed: %@" = "Fout in spraakmodel: %@";
 "Speech model ready" = "Spraakmodel gereed";
@@ -355,7 +357,7 @@
 "The chosen microphone can't be used." = "De gekozen microfoon kan niet worden gebruikt.";
 "The file has no sound to transcribe." = "Het bestand bevat geen geluid om te transcriberen.";
 "The languages you chose in Settings › Dictation." = "De talen die je hebt gekozen in Instellingen › Dicteren.";
-"The local server's model, chosen in Modes." = "Het model van de lokale server, gekozen bij ‘Modi’.";
+"The local server's model, chosen in AI Model." = "Het model van de lokale server, gekozen bij ‘AI-model’.";
 "The microphone didn't start." = "De microfoon is niet gestart.";
 "The microphone has no input channels." = "De microfoon heeft geen invoerkanalen.";
 "The microphone stopped after an audio device changed." = "De microfoon is gestopt nadat een audioapparaat is gewijzigd.";
@@ -473,8 +475,8 @@
 "Your speech is recognized on this Mac." = "Je spraak wordt op deze Mac herkend.";
 "Your words appear here" = "Je woorden verschijnen hier";
 "Your words, audio, dictionary, and the names of apps and files." = "Je woorden, audio, woordenboek en de namen van apps en bestanden.";
-"add your %@ API key in Settings › Modes" = "voeg je API-sleutel van %@ toe in Instellingen › Modi";
-"choose a local server and model in Settings › Modes" = "kies een lokale server en een model in Instellingen › Modi";
+"add your %@ API key in Settings › AI Model" = "voeg je API-sleutel van %@ toe in Instellingen › AI-model";
+"choose a local server and model in Settings › AI Model" = "kies een lokale server en een model in Instellingen › AI-model";
 "days in a row" = "dagen op rij";
 "detected" = "gedetecteerd";
 "dictations" = "dictaten";

@@ -18,8 +18,9 @@
 "1 week" = "1 semaine";
 "1 year" = "1 an";
 "A soft chime when recording starts and stops." = "Un léger carillon au début et à la fin de l’enregistrement.";
+"AI Model" = "Modèle d’IA";
 "AI model" = "Modèle d’IA";
-"AI modes keep the model chosen in Modes." = "Les modes IA conservent le modèle choisi dans Modes.";
+"AI modes keep the model chosen in AI Model." = "Les modes IA conservent le modèle choisi dans Modèle d’IA.";
 "AI modes need Waft+" = "les modes IA nécessitent Waft+";
 "AI modes need a %@ API key." = "Les modes IA nécessitent une clé API %@.";
 "AI modes need a local server and model." = "Les modes IA nécessitent un serveur local et un modèle.";
@@ -325,6 +326,7 @@
 "Speak %@ to get %@, and %@ to get %@." = "Parlez en %@ pour écrire en %@, et en %@ pour écrire en %@.";
 "Speak any of %lld languages and get another, one way or both." = "Parlez l’une des %lld langues et obtenez le texte dans une autre, dans un sens ou dans les deux.";
 "Speak" = "Parlez";
+"Speech Model" = "Modèle vocal";
 "Speech model failed" = "Échec du modèle vocal";
 "Speech model failed: %@" = "Échec du modèle vocal : %@";
 "Speech model ready" = "Modèle vocal prêt";
@@ -355,7 +357,7 @@
 "The chosen microphone can't be used." = "Le micro choisi ne peut pas être utilisé.";
 "The file has no sound to transcribe." = "Le fichier ne contient aucun son à transcrire.";
 "The languages you chose in Settings › Dictation." = "Les langues choisies dans Réglages › Dictée.";
-"The local server's model, chosen in Modes." = "Le modèle du serveur local, choisi dans Modes.";
+"The local server's model, chosen in AI Model." = "Le modèle du serveur local, choisi dans Modèle d’IA.";
 "The microphone didn't start." = "Le micro n’a pas démarré.";
 "The microphone has no input channels." = "Le micro n’a aucun canal d’entrée.";
 "The microphone stopped after an audio device changed." = "Le micro s’est arrêté après le changement d’un appareil audio.";
@@ -473,8 +475,8 @@
 "Your speech is recognized on this Mac." = "Vos paroles sont reconnues sur ce Mac.";
 "Your words appear here" = "Vos mots apparaîtront ici";
 "Your words, audio, dictionary, and the names of apps and files." = "Vos paroles, l’audio, le dictionnaire et les noms des apps et des fichiers.";
-"add your %@ API key in Settings › Modes" = "ajoutez votre clé API %@ dans Réglages › Modes";
-"choose a local server and model in Settings › Modes" = "choisissez un serveur local et un modèle dans Réglages › Modes";
+"add your %@ API key in Settings › AI Model" = "ajoutez votre clé API %@ dans Réglages › Modèle d’IA";
+"choose a local server and model in Settings › AI Model" = "choisissez un serveur local et un modèle dans Réglages › Modèle d’IA";
 "days in a row" = "jours d’affilée";
 "detected" = "détectée";
 "dictations" = "dictées";

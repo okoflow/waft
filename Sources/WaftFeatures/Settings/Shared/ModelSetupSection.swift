@@ -33,9 +33,7 @@ struct ModelSetupSection<Content: View>: View {
                 Text(setupNote)
                     .detailText()
 
-                if state.selection != .modes {
-                    Button("Set Up…") { state.selection = .modes }
-                }
+                Button("Set Up…") { state.selection = .aiModel }
             }
         } else {
             SettingsSection(title, subtitle: subtitle) {

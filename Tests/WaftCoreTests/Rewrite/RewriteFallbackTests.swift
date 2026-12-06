@@ -21,9 +21,9 @@ struct RewriteFallbackTests {
     @Test(arguments: [
         (RewriteFallback.offline, ModelProvider.localServer, "the local server isn't running"),
         (.offline, .cloud(.openAI), "you're offline"),
-        (.unavailable, .localServer, "choose a local server and model in Settings › Modes"),
+        (.unavailable, .localServer, "choose a local server and model in Settings › AI Model"),
         (.unavailable, .cloud(.claude), "Claude isn't available"),
-        (.missingKey, .cloud(.openAI), "add your OpenAI API key in Settings › Modes"),
+        (.missingKey, .cloud(.openAI), "add your OpenAI API key in Settings › AI Model"),
         (.rejectedKey, .cloud(.openAI), "OpenAI rejected the API key"),
         (.serviceError, .cloud(.openAI), "OpenAI returned an error"),
         (.unusableAnswer, .cloud(.openAI), "OpenAI's answer couldn't be used"),

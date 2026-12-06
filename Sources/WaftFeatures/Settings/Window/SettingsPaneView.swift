@@ -24,13 +24,13 @@ struct SettingsPaneView: View {
     private var content: some View {
         switch state.selection {
         case .dictation:
-            DictationSettingsPane(
-                settings: model.settings,
-                speechModelController: model.speechModelController,
-                keyRecorder: model.keyRecorder,
-                pro: model.pro,
-                state: state,
-            )
+            DictationSettingsPane(settings: model.settings, keyRecorder: model.keyRecorder)
+
+        case .languages:
+            LanguagesSettingsPane(settings: model.settings)
+
+        case .speechModel:
+            SpeechModelSection(settings: model.settings, controller: model.speechModelController, pro: model.pro, state: state)
 
         case .dictionary:
             DictionarySettingsPane(vocabulary: model.vocabulary)
@@ -39,12 +39,17 @@ struct SettingsPaneView: View {
             ModesSettingsPane(
                 settings: model.settings,
                 apiKeys: model.apiKeys,
-                localModels: model.localModels,
                 shortcuts: model.shortcuts,
                 shortcutRecorder: model.shortcutRecorder,
                 pro: model.pro,
                 state: state,
             )
+
+        case .apps:
+            AppsSettingsPane(settings: model.settings, pro: model.pro, state: state)
+
+        case .aiModel:
+            AIModelSettingsPane(model: model, state: state)
 
         case .translation:
             TranslationSettingsPane(

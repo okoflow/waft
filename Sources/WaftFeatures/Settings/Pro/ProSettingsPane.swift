@@ -101,8 +101,8 @@ private struct ProBenefit {
             detail: "Translates in its own window, and translates or fixes selected text in any app.",
         ),
         ProBenefit(
-            symbolName: "cpu.fill",
-            tint: .purple,
+            symbolName: SettingsPane.aiModel.symbolName,
+            tint: SettingsPane.aiModel.tint,
             title: "Any AI model",
             detail: "Claude or OpenAI with your own key, or a local model on your Mac.",
         ),

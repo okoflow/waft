@@ -18,8 +18,9 @@
 "1 week" = "1 vecka";
 "1 year" = "1 år";
 "A soft chime when recording starts and stops." = "Ett mjukt klingande när inspelningen startar och stoppar.";
+"AI Model" = "AI-modell";
 "AI model" = "AI-modell";
-"AI modes keep the model chosen in Modes." = "AI-lägen använder modellen som valts i ”Lägen”.";
+"AI modes keep the model chosen in AI Model." = "AI-lägen använder modellen som valts i ”AI-modell”.";
 "AI modes need Waft+" = "AI-lägen kräver Waft+";
 "AI modes need a %@ API key." = "AI-lägen kräver en API-nyckel för %@.";
 "AI modes need a local server and model." = "AI-lägen kräver en lokal server och en modell.";
@@ -325,6 +326,7 @@
 "Speak %@ to get %@, and %@ to get %@." = "Tala %@ för att få %@ och %@ för att få %@.";
 "Speak any of %lld languages and get another, one way or both." = "Tala något av %lld språk och få ett annat, åt ena hållet eller båda.";
 "Speak" = "Tala";
+"Speech Model" = "Talmodell";
 "Speech model failed" = "Fel i talmodellen";
 "Speech model failed: %@" = "Fel i talmodellen: %@";
 "Speech model ready" = "Talmodellen är redo";
@@ -355,7 +357,7 @@
 "The chosen microphone can't be used." = "Den valda mikrofonen kan inte användas.";
 "The file has no sound to transcribe." = "Filen har inget ljud att transkribera.";
 "The languages you chose in Settings › Dictation." = "Språken du valde i Inställningar › Diktering.";
-"The local server's model, chosen in Modes." = "Den lokala serverns modell, vald i ”Lägen”.";
+"The local server's model, chosen in AI Model." = "Den lokala serverns modell, vald i ”AI-modell”.";
 "The microphone didn't start." = "Mikrofonen startade inte.";
 "The microphone has no input channels." = "Mikrofonen har inga ingångskanaler.";
 "The microphone stopped after an audio device changed." = "Mikrofonen stoppades när en ljudenhet ändrades.";
@@ -473,8 +475,8 @@
 "Your speech is recognized on this Mac." = "Ditt tal känns igen på den här datorn.";
 "Your words appear here" = "Dina ord visas här";
 "Your words, audio, dictionary, and the names of apps and files." = "Dina ord, ljud, ordlistan och namnen på appar och filer.";
-"add your %@ API key in Settings › Modes" = "lägg till din API-nyckel för %@ i Inställningar › Lägen";
-"choose a local server and model in Settings › Modes" = "välj en lokal server och modell i Inställningar › Lägen";
+"add your %@ API key in Settings › AI Model" = "lägg till din API-nyckel för %@ i Inställningar › AI-modell";
+"choose a local server and model in Settings › AI Model" = "välj en lokal server och modell i Inställningar › AI-modell";
 "days in a row" = "dagar i rad";
 "detected" = "identifierat";
 "dictations" = "dikteringar";

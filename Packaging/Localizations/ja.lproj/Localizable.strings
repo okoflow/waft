@@ -18,8 +18,9 @@
 "1 week" = "1週間";
 "1 year" = "1年";
 "A soft chime when recording starts and stops." = "録音の開始時と終了時にやわらかなチャイムが鳴ります。";
+"AI Model" = "AIモデル";
 "AI model" = "AIモデル";
-"AI modes keep the model chosen in Modes." = "AIモードは、「モード」で選択したモデルをそのまま使用します。";
+"AI modes keep the model chosen in AI Model." = "AIAIモデルは、「AIモデル」で選択したモデルをそのまま使用します。";
 "AI modes need Waft+" = "AIモードにはWaft+が必要です";
 "AI modes need a %@ API key." = "AIモードには%@のAPIキーが必要です。";
 "AI modes need a local server and model." = "AIモードにはローカルサーバとモデルが必要です。";
@@ -325,6 +326,7 @@
 "Speak %@ to get %@, and %@ to get %@." = "%1$@で話すと%2$@に、%3$@で話すと%4$@に翻訳されます。";
 "Speak any of %lld languages and get another, one way or both." = "%lld言語のいずれかで話すと別の言語に翻訳されます。一方向にも双方向にも対応します。";
 "Speak" = "話す";
+"Speech Model" = "音声認識モデル";
 "Speech model failed" = "音声認識モデルのエラー";
 "Speech model failed: %@" = "音声認識モデルのエラー：%@";
 "Speech model ready" = "音声認識モデルの準備完了";
@@ -355,7 +357,7 @@
 "The chosen microphone can't be used." = "選択したマイクを使用できません。";
 "The file has no sound to transcribe." = "このファイルには文字起こしできるオーディオがありません。";
 "The languages you chose in Settings › Dictation." = "「設定」›「音声入力」で選択した言語です。";
-"The local server's model, chosen in Modes." = "「モード」で選択した、ローカルサーバのモデルです。";
+"The local server's model, chosen in AI Model." = "「AIモデル」で選択した、ローカルサーバのモデルです。";
 "The microphone didn't start." = "マイクを起動できませんでした。";
 "The microphone has no input channels." = "マイクに入力チャンネルがありません。";
 "The microphone stopped after an audio device changed." = "オーディオデバイスが変わったため、マイクが停止しました。";
@@ -473,8 +475,8 @@
 "Your speech is recognized on this Mac." = "音声はこのMac上で認識されます。";
 "Your words appear here" = "話した言葉がここに表示されます";
 "Your words, audio, dictionary, and the names of apps and files." = "話した内容、音声、辞書、アプリやファイルの名前。";
-"add your %@ API key in Settings › Modes" = "「設定」›「モード」で%@のAPIキーを追加してください";
-"choose a local server and model in Settings › Modes" = "「設定」›「モード」でローカルサーバとモデルを選択してください";
+"add your %@ API key in Settings › AI Model" = "「設定」›「AIモデル」で%@のAPIキーを追加してください";
+"choose a local server and model in Settings › AI Model" = "「設定」›「AIモデル」でローカルサーバとモデルを選択してください";
 "days in a row" = "連続日数";
 "detected" = "検出済み";
 "dictations" = "音声入力の回数";
