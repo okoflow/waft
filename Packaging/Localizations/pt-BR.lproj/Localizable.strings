@@ -124,6 +124,7 @@
 "Editing by voice" = "Edição por voz";
 "Editing key" = "Tecla de edição";
 "Editing…" = "Editando…";
+"Edit…" = "Editar…";
 "Exactly what was heard." = "Exatamente o que foi ouvido.";
 "Fast" = "Rápido";
 "Feature counts, the Waft and macOS versions, and a random ID." = "Uso de cada recurso, versões do Waft e do macOS e um ID aleatório.";
@@ -151,7 +152,6 @@
 "Hold or double-tap" = "Manter ou pressionar duas vezes";
 "Hold" = "Manter pressionado";
 "How often you use each feature, never your words or audio." = "Com que frequência você usa cada recurso, nunca suas palavras nem o áudio.";
-"How to start" = "Como começar";
 "I speak" = "Eu falo";
 "In %@" = "No %@";
 "Included" = "Incluído";
@@ -241,7 +241,6 @@
 "Press the shortcut to use, or Esc to cancel" = "Pressione o atalho desejado ou Esc para cancelar";
 "Previous page" = "Página anterior";
 "Privacy" = "Privacidade";
-"Provider" = "Provedor";
 "Quit Waft" = "Encerrar Waft";
 "Raw" = "Literal";
 "Reading the audio…" = "Lendo o áudio…";

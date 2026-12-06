@@ -14,7 +14,7 @@ Hold the dictation key, speak, and let go. After pasting, the HUD at the top of 
 
 ### The dictation key
 
-The dictation key is <kbd>right ⌥</kbd>. To change it, click **Dictation key** in Settings › Dictation and press Option, Command, Shift, or Control on either side, Fn (🌐), or a function key. Keys that type text and the editing key don't work. **How to start** in the same pane sets what the key does:
+The dictation key is <kbd>right ⌥</kbd>. To change it, click **Dictation key** in Settings › Dictation and press Option, Command, Shift, or Control on either side, Fn (🌐), or a function key. Keys that type text and the editing key don't work. The buttons above **Dictation key** in the same pane set what the key does:
 
 | How to start                 | What the key does                                                           |
 | ---------------------------- | --------------------------------------------------------------------------- |
@@ -50,7 +50,7 @@ When the AI model can't be used, Waft pastes the Light text and the HUD shows "W
 
 ### Choosing the AI model
 
-Choose the **Provider** in Settings › Modes, Claude by default.
+Choose **Claude**, **OpenAI**, or **Local server** under **AI model** in Settings › Modes, Claude by default.
 
 - **Claude** and **OpenAI** need an API key: paste it under **API key** and click **Save**. Create the Claude key inside a workspace in the [Claude Console](https://platform.claude.com/settings/keys) and the OpenAI key in the [OpenAI dashboard](https://platform.openai.com/settings/organization/api-keys).
 - **Local server** calls Ollama, LM Studio, llama.cpp, MLX, Jan, or any server with an OpenAI-compatible `/v1/chat/completions` endpoint. **Detect** finds a running one.
@@ -65,7 +65,7 @@ Choose the **Provider** in Settings › Modes, Claude by default.
 
 ### Custom and per-app modes
 
-- The arrow next to Clean, Formal, or Translate in Settings › Modes opens its **Instructions**, which you can rewrite. **Reset to Default…** restores them.
+- With Clean, Formal, or Translate chosen in Settings › Modes, **Edit…** opens its **Instructions**, which you can rewrite. **Reset to Default…** restores them.
 - **New Mode** under **Your modes** adds a mode from a name and instructions, such as "reply as a short, friendly email and sign with my name". Where they say nothing, Waft removes hesitations, fixes grammar and punctuation, and keeps your language.
 - **Delete Mode…** removes one. Apps that used it switch to the default mode, or to Light if it was the default.
 - **Run** in **Try it** on a mode's page runs the sentence under **You say** through your AI model, without the dictionary.

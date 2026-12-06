@@ -124,6 +124,7 @@
 "Editing by voice" = "语音编辑";
 "Editing key" = "编辑键";
 "Editing…" = "正在编辑…";
+"Edit…" = "编辑…";
 "Exactly what was heard." = "按听到的原样输入。";
 "Fast" = "快速";
 "Feature counts, the Waft and macOS versions, and a random ID." = "各项功能的使用次数、Waft和macOS的版本，以及一个随机ID。";
@@ -151,7 +152,6 @@
 "Hold or double-tap" = "按住或连按两下";
 "Hold" = "按住";
 "How often you use each feature, never your words or audio." = "仅包含各项功能的使用次数，绝不包含你说的内容或音频。";
-"How to start" = "开始方式";
 "I speak" = "我说";
 "In %@" = "在%@中";
 "Included" = "已包含";
@@ -241,7 +241,6 @@
 "Press the shortcut to use, or Esc to cancel" = "按下要使用的快捷键，或按Esc键取消";
 "Previous page" = "上一页";
 "Privacy" = "隐私";
-"Provider" = "提供商";
 "Quit Waft" = "退出Waft";
 "Raw" = "原文";
 "Reading the audio…" = "正在读取音频…";

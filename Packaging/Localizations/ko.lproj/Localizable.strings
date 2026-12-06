@@ -124,6 +124,7 @@
 "Editing by voice" = "음성으로 편집";
 "Editing key" = "편집 키";
 "Editing…" = "편집 중…";
+"Edit…" = "편집…";
 "Exactly what was heard." = "들린 그대로 입력합니다.";
 "Fast" = "빠름";
 "Feature counts, the Waft and macOS versions, and a random ID." = "각 기능의 사용 횟수, Waft 및 macOS 버전, 임의의 ID.";
@@ -151,7 +152,6 @@
 "Hold or double-tap" = "길게 또는 두 번 누르기";
 "Hold" = "길게 누르기";
 "How often you use each feature, never your words or audio." = "각 기능의 사용 횟수만 보내며, 말한 내용이나 오디오는 보내지 않습니다.";
-"How to start" = "시작 방법";
 "I speak" = "말하는 언어";
 "In %@" = "%@에서";
 "Included" = "사용 가능";
@@ -241,7 +241,6 @@
 "Press the shortcut to use, or Esc to cancel" = "사용할 단축키를 누르거나 Esc를 눌러 취소하세요";
 "Previous page" = "이전 페이지";
 "Privacy" = "개인정보 보호";
-"Provider" = "제공업체";
 "Quit Waft" = "Waft 종료";
 "Raw" = "원문";
 "Reading the audio…" = "오디오를 읽는 중…";

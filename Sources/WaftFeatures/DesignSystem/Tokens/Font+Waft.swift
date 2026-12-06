@@ -18,7 +18,6 @@ extension Font {
     static let cardTitle = Font.system(size: 13, weight: .semibold)
     static let metric = Font.system(size: 22, weight: .semibold, design: .rounded)
     static let glyph = Font.system(size: 11, weight: .semibold)
-    static let previewLabel = Font.system(size: 11, weight: .medium)
     static let menuChevron = Font.system(size: 8, weight: .bold)
     static let removeGlyph = Font.system(size: 14)
     static let dropZoneGlyph = Font.system(size: 30)

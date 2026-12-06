@@ -124,6 +124,7 @@
 "Editing by voice" = "Правка голосом";
 "Editing key" = "Клавиша правки";
 "Editing…" = "Правлю…";
+"Edit…" = "Изменить…";
 "Exactly what was heard." = "Ровно то, что прозвучало.";
 "Fast" = "Быстрая";
 "Feature counts, the Waft and macOS versions, and a random ID." = "Как часто используются функции, версии Waft и macOS, случайный ID.";
@@ -151,7 +152,6 @@
 "Hold or double-tap" = "Удерживать или дважды нажать";
 "Hold" = "Удерживать";
 "How often you use each feature, never your words or audio." = "Только то, как часто вы используете каждую функцию. Ваши слова и аудио не передаются.";
-"How to start" = "Как начинать";
 "I speak" = "Я говорю";
 "In %@" = "В %@";
 "Included" = "Доступно";
@@ -241,7 +241,6 @@
 "Press the shortcut to use, or Esc to cancel" = "Нажмите нужное сочетание клавиш или Esc для отмены";
 "Previous page" = "Предыдущая страница";
 "Privacy" = "Конфиденциальность";
-"Provider" = "Провайдер";
 "Quit Waft" = "Завершить Waft";
 "Raw" = "Как есть";
 "Reading the audio…" = "Чтение аудио…";

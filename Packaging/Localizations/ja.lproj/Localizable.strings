@@ -124,6 +124,7 @@
 "Editing by voice" = "音声で編集";
 "Editing key" = "編集キー";
 "Editing…" = "編集中…";
+"Edit…" = "編集…";
 "Exactly what was heard." = "聞き取ったとおりに入力します。";
 "Fast" = "高速";
 "Feature counts, the Waft and macOS versions, and a random ID." = "各機能の使用回数、WaftとmacOSのバージョン、ランダムなID。";
@@ -151,7 +152,6 @@
 "Hold or double-tap" = "長押しまたは2回押し";
 "Hold" = "長押し";
 "How often you use each feature, never your words or audio." = "各機能の使用回数のみ。話した内容や音声は含まれません。";
-"How to start" = "開始方法";
 "I speak" = "話す言語";
 "In %@" = "%@では";
 "Included" = "利用可能";
@@ -241,7 +241,6 @@
 "Press the shortcut to use, or Esc to cancel" = "使用するショートカットを押すか、Escでキャンセルします";
 "Previous page" = "前のページ";
 "Privacy" = "プライバシー";
-"Provider" = "プロバイダ";
 "Quit Waft" = "Waftを終了";
 "Raw" = "そのまま";
 "Reading the audio…" = "オーディオを読み込み中…";

@@ -124,6 +124,7 @@
 "Editing by voice" = "Bewerken met spraak";
 "Editing key" = "Bewerkingstoets";
 "Editing…" = "Bewerken…";
+"Edit…" = "Wijzig…";
 "Exactly what was heard." = "Precies wat er werd gehoord.";
 "Fast" = "Snel";
 "Feature counts, the Waft and macOS versions, and a random ID." = "Gebruik per functie, de versies van Waft en macOS en een willekeurige ID.";
@@ -151,7 +152,6 @@
 "Hold or double-tap" = "Ingedrukt houden of tweemaal drukken";
 "Hold" = "Ingedrukt houden";
 "How often you use each feature, never your words or audio." = "Hoe vaak je elke functie gebruikt, nooit je woorden of audio.";
-"How to start" = "Zo start je";
 "I speak" = "Ik spreek";
 "In %@" = "In %@";
 "Included" = "Inbegrepen";
@@ -241,7 +241,6 @@
 "Press the shortcut to use, or Esc to cancel" = "Druk op de gewenste toetscombinatie of op Esc om te annuleren";
 "Previous page" = "Vorige pagina";
 "Privacy" = "Privacy";
-"Provider" = "Aanbieder";
 "Quit Waft" = "Stop Waft";
 "Raw" = "Letterlijk";
 "Reading the audio…" = "Audio inlezen…";

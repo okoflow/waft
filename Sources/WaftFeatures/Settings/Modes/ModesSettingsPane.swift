@@ -14,6 +14,12 @@ struct ModesSettingsPane: View {
     let pro: ProModel
     let state: SettingsWindowState
 
+    private var modeOptions: [Choice<Mode>] {
+        settings.settings.modes.map { mode in
+            Choice(value: mode, title: Text(settings.settings.title(of: mode)), needsWaftPlus: pro.locks(mode))
+        }
+    }
+
     private var appIdentifiers: [String] {
         settings.settings.appModes.bundleIdentifiers
     }
@@ -24,9 +30,17 @@ struct ModesSettingsPane: View {
         }
 
         ModelSetupSection("Modes", setup: .modes, settings: settings, apiKeys: apiKeys, pro: pro, state: state) {
-            DividedForEach(Mode.builtIn, id: \.self) { mode in
-                ModeRow(mode: mode, settings: settings, isLocked: pro.locks(mode), state: state)
-            }
+            ChoiceBar(options: modeOptions, selection: settings.settings.mode, select: select)
+                .settingsRowPadding()
+
+            RowDivider()
+
+            ChosenModeRow(
+                mode: settings.settings.mode,
+                settings: settings,
+                isLocked: pro.locks(settings.settings.mode),
+                state: state,
+            )
         }
 
         SettingsSection("Your modes", subtitle: "Write instructions once and dictate in your own style.", needsWaftPlus: true) {
@@ -71,6 +85,12 @@ struct ModesSettingsPane: View {
         }
 
         AIModelSections(settings: settings, apiKeys: apiKeys, localModels: localModels)
+    }
+
+    private func select(_ mode: Mode) {
+        guard state.passesWaftPlusGate(isUnlocked: !pro.locks(mode)) else { return }
+
+        settings.settings.mode = mode
     }
 
     private func addMode() {

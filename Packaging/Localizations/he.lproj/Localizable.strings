@@ -124,6 +124,7 @@
 "Editing by voice" = "עריכה קולית";
 "Editing key" = "מקש עריכה";
 "Editing…" = "עורך…";
+"Edit…" = "עריכה…";
 "Exactly what was heard." = "בדיוק מה שנשמע.";
 "Fast" = "מהיר";
 "Feature counts, the Waft and macOS versions, and a random ID." = "כמה נעשה שימוש בכל מאפיין, גרסאות Waft ו-macOS ומזהה אקראי.";
@@ -151,7 +152,6 @@
 "Hold or double-tap" = "לחיצה ארוכה או כפולה";
 "Hold" = "לחיצה ארוכה";
 "How often you use each feature, never your words or audio." = "באיזו תדירות נעשה שימוש בכל מאפיין, לעולם לא המילים או השמע שלך.";
-"How to start" = "אופן ההפעלה";
 "I speak" = "אני מדבר/ת";
 "In %@" = "ב-%@";
 "Included" = "כלול";
@@ -241,7 +241,6 @@
 "Press the shortcut to use, or Esc to cancel" = "יש ללחוץ על הקיצור הרצוי, או על Esc לביטול";
 "Previous page" = "העמוד הקודם";
 "Privacy" = "פרטיות";
-"Provider" = "ספק";
 "Quit Waft" = "סיום Waft";
 "Raw" = "גולמי";
 "Reading the audio…" = "קורא את השמע…";

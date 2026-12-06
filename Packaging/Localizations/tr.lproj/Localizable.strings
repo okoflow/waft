@@ -124,6 +124,7 @@
 "Editing by voice" = "Sesle düzenleme";
 "Editing key" = "Düzenleme tuşu";
 "Editing…" = "Düzenleniyor…";
+"Edit…" = "Düzenle…";
 "Exactly what was heard." = "Duyulanın aynısı.";
 "Fast" = "Hızlı";
 "Feature counts, the Waft and macOS versions, and a random ID." = "Özelliklerin kullanım sayıları, Waft ve macOS sürümleri ve rastgele bir kimlik.";
@@ -151,7 +152,6 @@
 "Hold or double-tap" = "Basılı tut ya da iki kez bas";
 "Hold" = "Basılı tut";
 "How often you use each feature, never your words or audio." = "Her özelliği ne sıklıkta kullandığınız; sözleriniz veya sesiniz asla.";
-"How to start" = "Başlatma yöntemi";
 "I speak" = "Konuştuğum dil";
 "In %@" = "%@ uygulamasında";
 "Included" = "Dahil";
@@ -241,7 +241,6 @@
 "Press the shortcut to use, or Esc to cancel" = "Kullanılacak kestirmeye ya da vazgeçmek için Esc tuşuna basın";
 "Previous page" = "Önceki sayfa";
 "Privacy" = "Gizlilik";
-"Provider" = "Sağlayıcı";
 "Quit Waft" = "Waft’tan Çık";
 "Raw" = "Ham";
 "Reading the audio…" = "Ses okunuyor…";

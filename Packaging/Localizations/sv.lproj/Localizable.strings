@@ -124,6 +124,7 @@
 "Editing by voice" = "Röstredigering";
 "Editing key" = "Redigeringstangent";
 "Editing…" = "Redigerar…";
+"Edit…" = "Redigera…";
 "Exactly what was heard." = "Exakt det som hördes.";
 "Fast" = "Snabb";
 "Feature counts, the Waft and macOS versions, and a random ID." = "Användning per funktion, Waft- och macOS-version, ett slumpmässigt ID.";
@@ -151,7 +152,6 @@
 "Hold or double-tap" = "Håll ned eller tryck två gånger";
 "Hold" = "Håll ned";
 "How often you use each feature, never your words or audio." = "Hur ofta du använder varje funktion, aldrig dina ord eller ljud.";
-"How to start" = "Så startar du";
 "I speak" = "Jag talar";
 "In %@" = "I %@";
 "Included" = "Ingår";
@@ -241,7 +241,6 @@
 "Press the shortcut to use, or Esc to cancel" = "Tryck på önskat kortkommando eller på Esc för att avbryta";
 "Previous page" = "Föregående sida";
 "Privacy" = "Integritet";
-"Provider" = "Leverantör";
 "Quit Waft" = "Avsluta Waft";
 "Raw" = "Ordagrant";
 "Reading the audio…" = "Läser in ljudet…";

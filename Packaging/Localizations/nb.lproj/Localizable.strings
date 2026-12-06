@@ -124,6 +124,7 @@
 "Editing by voice" = "Redigering med stemmen";
 "Editing key" = "Redigeringstast";
 "Editing…" = "Redigerer…";
+"Edit…" = "Rediger…";
 "Exactly what was heard." = "Nøyaktig det som ble oppfattet.";
 "Fast" = "Rask";
 "Feature counts, the Waft and macOS versions, and a random ID." = "Hvor ofte funksjonene brukes, Waft- og macOS-versjonen og en tilfeldig ID.";
@@ -151,7 +152,6 @@
 "Hold or double-tap" = "Hold nede eller dobbelttrykk";
 "Hold" = "Hold nede";
 "How often you use each feature, never your words or audio." = "Hvor ofte du bruker hver funksjon, aldri ordene dine eller lyd.";
-"How to start" = "Slik starter du";
 "I speak" = "Jeg snakker";
 "In %@" = "I %@";
 "Included" = "Inkludert";
@@ -241,7 +241,6 @@
 "Press the shortcut to use, or Esc to cancel" = "Trykk på snarveien du vil bruke, eller Esc for å avbryte";
 "Previous page" = "Forrige side";
 "Privacy" = "Personvern";
-"Provider" = "Leverandør";
 "Quit Waft" = "Avslutt Waft";
 "Raw" = "Ordrett";
 "Reading the audio…" = "Leser lyden…";

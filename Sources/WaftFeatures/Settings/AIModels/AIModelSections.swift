@@ -7,24 +7,21 @@ struct AIModelSections: View {
     let apiKeys: PerProvider<APIKeyModel>
     let localModels: LocalModelsModel
 
+    private var providerOptions: [Choice<ModelProvider>] {
+        let clouds = CloudProvider.allCases.map { Choice(value: ModelProvider.cloud($0), title: Text(verbatim: $0.title)) }
+
+        return clouds + [Choice(value: .localServer, title: Text(verbatim: ModelProvider.localServer.title))]
+    }
+
     var body: some View {
         SettingsSection(
             "AI model",
             subtitle: "AI modes, editing by voice, and the translator use this model.",
         ) {
-            PickerRow(
-                "Provider",
-                selection: $settings.settings.modelProvider,
-                current: settings.settings.modelProvider.title,
-                description: nil,
-            ) {
-                Text(ModelProvider.localServer.title).tag(ModelProvider.localServer)
-                Divider()
-
-                ForEach(CloudProvider.allCases, id: \.self) { provider in
-                    Text(provider.title).tag(ModelProvider.cloud(provider))
-                }
+            ChoiceBar(options: providerOptions, selection: settings.settings.modelProvider) { provider in
+                settings.settings.modelProvider = provider
             }
+            .settingsRowPadding()
         }
         .motion(Motion.layout, value: settings.settings.modelProvider)
 

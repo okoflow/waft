@@ -124,6 +124,7 @@
 "Editing by voice" = "Editing by voice";
 "Editing key" = "Editing key";
 "Editing…" = "Editing…";
+"Edit…" = "Edit…";
 "Exactly what was heard." = "Exactly what was heard.";
 "Fast" = "Fast";
 "Feature counts, the Waft and macOS versions, and a random ID." = "Feature counts, the Waft and macOS versions, and a random ID.";
@@ -151,7 +152,6 @@
 "Hold or double-tap" = "Hold or double-tap";
 "Hold" = "Hold";
 "How often you use each feature, never your words or audio." = "How often you use each feature, never your words or audio.";
-"How to start" = "How to start";
 "I speak" = "I speak";
 "In %@" = "In %@";
 "Included" = "Included";
@@ -241,7 +241,6 @@
 "Press the shortcut to use, or Esc to cancel" = "Press the shortcut to use, or Esc to cancel";
 "Previous page" = "Previous page";
 "Privacy" = "Privacy";
-"Provider" = "Provider";
 "Quit Waft" = "Quit Waft";
 "Raw" = "Raw";
 "Reading the audio…" = "Reading the audio…";

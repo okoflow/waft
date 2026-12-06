@@ -29,27 +29,9 @@ struct ChoiceRow<Value: Hashable, Accessory: View>: View {
                 .textCase(.uppercase)
                 .accessibilityAddTraits(.isHeader)
 
-            ChoiceFlow(spacing: Metrics.choiceSpacing) {
-                ForEach(options, id: \.value) { option in
-                    Button {
-                        select(option.value)
-                    } label: {
-                        HStack(spacing: Metrics.labelSpacing) {
-                            option.title
-
-                            if option.needsWaftPlus {
-                                ProBadge()
-                            }
-                        }
-                    }
-                    .buttonStyle(ChoiceButtonStyle(isSelected: option.value == selection))
-                }
-
+            ChoiceBar(options: options, selection: selection, select: select) {
                 accessory
-                    .buttonStyle(ChoiceButtonStyle(isSelected: false))
             }
-            .padding(Metrics.choiceSpacing)
-            .background(Palette.control, in: RoundedRectangle(cornerRadius: Metrics.largeControlRadius, style: .continuous))
         }
     }
 }

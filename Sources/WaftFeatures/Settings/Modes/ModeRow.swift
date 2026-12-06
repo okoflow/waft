@@ -67,7 +67,7 @@ struct ModeRow: View {
     }
 }
 
-private struct ModeLabel: View {
+struct ModeLabel: View {
     let mode: Mode
     let settings: WaftCore.Settings
 
