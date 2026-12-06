@@ -15,7 +15,7 @@ struct KeychainStore: LegacySecretStore {
         }
     }
 
-    private static let service = AppIdentity.bundleIdentifier
+    private static let service = AppIdentity.storageIdentifier
 
     let name: String
 

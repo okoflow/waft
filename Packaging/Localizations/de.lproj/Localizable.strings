@@ -40,9 +40,6 @@
 "All Languages" = "Alle Sprachen";
 "All languages" = "Alle Sprachen";
 "All time" = "Insgesamt";
-"Allow Accessibility access" = "Zugriff auf Bedienungshilfen erlauben";
-"Allow Access…" = "Zugriff erlauben …";
-"Allow microphone access" = "Mikrofonzugriff erlauben";
 "Allowed" = "Erlaubt";
 "Allow…" = "Erlauben …";
 "Anonymous usage data shows which features to work on next." = "Anonyme Nutzungsdaten zeigen, woran als Nächstes zu arbeiten ist.";
@@ -103,7 +100,6 @@
 "Detect language" = "Sprache erkennen";
 "Detect" = "Suchen";
 "Development build" = "Entwicklungsversion";
-"Dictate in any app instead of typing." = "Diktiere in jeder App, statt zu tippen.";
 "Dictation is free forever. The AI features are part of Waft+: free for %lld days, then %@ once." = "Diktieren bleibt dauerhaft kostenlos. Die KI-Funktionen sind Teil von Waft+: %lld Tage kostenlos, danach einmalig %@.";
 "Dictation key" = "Diktiertaste";
 "Dictation" = "Diktieren";
@@ -149,7 +145,7 @@
 "Help improve Waft" = "Hilf mit, Waft zu verbessern";
 "History" = "Verlauf";
 "Hold %@ to dictate" = "Zum Diktieren %@ gedrückt halten";
-"Hold %@" = "Halte %@ gedrückt";
+"Hold %@, speak, and let go. The text appears at the cursor." = "Halte %@ gedrückt, sprich und lass los. Der Text erscheint an der Einfügemarke.";
 "Hold or double-tap" = "Halten oder doppeltippen";
 "Hold" = "Halten";
 "How often you use each feature, never your words or audio." = "Wie oft du welche Funktion nutzt, niemals deine Worte oder Audio.";
@@ -173,7 +169,6 @@
 "Left Control" = "Control-Taste links";
 "Left Option" = "Wahltaste links";
 "Left Shift" = "Umschalttaste links";
-"Let go" = "Lass los";
 "License key" = "Lizenzschlüssel";
 "License" = "Lizenz";
 "Licensed to %@. Thank you!" = "Lizenziert für %@. Vielen Dank!";
@@ -218,9 +213,8 @@
 "Off" = "Aus";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "Ollama, LM Studio, llama.cpp, MLX oder Jan auf dem Server unter dieser Adresse; der Text geht nur dorthin.";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on this Mac; the text never leaves it." = "Ollama, LM Studio, llama.cpp, MLX oder Jan auf diesem Mac; der Text verlässt ihn nie.";
-"On macOS 27, it's under Device Control and Data Access." = "Unter macOS 27 findest du die Einstellung im Abschnitt für Gerätesteuerung und Datenzugriff.";
+"On macOS 27, Accessibility is under Device Control and Data Access." = "Unter macOS 27 findest du Bedienungshilfen im Abschnitt für Gerätesteuerung und Datenzugriff.";
 "On-device dictation for macOS with AI cleanup." = "Lokales Diktieren für macOS mit KI-Nachbearbeitung.";
-"Open System Settings" = "Systemeinstellungen öffnen";
 "Open Translator" = "Übersetzer öffnen";
 "Open Waft again to get to Settings." = "Öffne Waft erneut, um zu den Einstellungen zu gelangen.";
 "Open at login" = "Bei der Anmeldung öffnen";
@@ -325,7 +319,6 @@
 "Space" = "Leertaste";
 "Speak %@ to get %@, and %@ to get %@." = "Gesprochenes %@ wird zu %@, gesprochenes %@ zu %@.";
 "Speak any of %lld languages and get another, one way or both." = "Sprich eine von %lld Sprachen und erhalte eine andere – in eine oder beide Richtungen.";
-"Speak" = "Sprich";
 "Speech Model" = "Spracherkennungsmodell";
 "Speech model failed" = "Fehler beim Spracherkennungsmodell";
 "Speech model failed: %@" = "Fehler beim Spracherkennungsmodell: %@";
@@ -339,8 +332,7 @@
 "System default" = "Systemstandard";
 "Talk while holding the key" = "Sprechen, solange die Taste gedrückt ist";
 "Tap %@ to dictate" = "Zum Diktieren %@ antippen";
-"Tap %@" = "Tippe %@ an";
-"Tap again" = "Tippe die Taste erneut an";
+"Tap %@, speak, and tap it again. The text appears at the cursor." = "Tippe %@ an, sprich und tippe die Taste erneut an. Der Text erscheint an der Einfügemarke.";
 "Tap to start and stop" = "Antippen zum Starten und Beenden";
 "Tap" = "Antippen";
 "Term" = "Begriff";
@@ -372,7 +364,6 @@
 "The speech model isn't available. Retry from the menu." = "Das Spracherkennungsmodell ist nicht verfügbar. Versuche es über das Menü erneut.";
 "The speech model isn't loaded." = "Das Spracherkennungsmodell ist nicht geladen.";
 "The speech model isn't ready yet." = "Das Spracherkennungsmodell ist noch nicht bereit.";
-"The text appears at the cursor." = "Der Text erscheint an der Einfügemarke.";
 "The translator and the shortcut that translates selected text." = "Der Übersetzer und der Tastaturkurzbefehl, der ausgewählten Text übersetzt.";
 "The translator is part of Waft+" = "Der Übersetzer ist Teil von Waft+";
 "The translator needs a %@ API key." = "Der Übersetzer benötigt einen %@-API-Schlüssel.";
@@ -436,13 +427,11 @@
 "Waft is listening" = "Waft hört zu";
 "Waft keeps no dictations while Keep history is off." = "Waft speichert keine Diktate, solange „Verlauf speichern“ deaktiviert ist.";
 "Waft listens for these languages." = "Waft erkennt diese Sprachen.";
-"Waft listens only while you dictate, and the audio stays on your Mac." = "Waft hört nur zu, während du diktierst, und das Audio bleibt auf deinem Mac.";
+"Waft lives here" = "Hier findest du Waft";
 "Waft lives in the menu bar. %@ switches to the next mode." = "Waft findest du in der Menüleiste. %@ wechselt zum nächsten Modus.";
 "Waft lives in the menu bar." = "Waft findest du in der Menüleiste.";
 "Waft needs both to type for you." = "Waft braucht beide, um für dich zu tippen.";
-"Waft needs it to notice the key and paste your text. Turn on Waft in the list that opens." = "Waft braucht diesen Zugriff, um die Taste zu erkennen und deinen Text einzusetzen. Aktiviere Waft in der Liste, die sich öffnet.";
 "Waft records up to %lld minutes at a time." = "Waft nimmt bis zu %lld Minuten am Stück auf.";
-"Waft starts listening." = "Waft beginnt zuzuhören.";
 "Waft writes" = "Waft schreibt";
 "Waft" = "Waft";
 "Waft+ feature" = "Waft+-Funktion";
@@ -472,7 +461,6 @@
 "Your mode" = "Dein Modus";
 "Your modes" = "Deine Modi";
 "Your own modes" = "Eigene Modi";
-"Your speech is recognized on this Mac." = "Die Spracherkennung läuft auf diesem Mac.";
 "Your words appear here" = "Deine Worte erscheinen hier";
 "Your words, audio, dictionary, and the names of apps and files." = "Deine Worte, Audio, dein Wörterbuch und die Namen von Apps und Dateien.";
 "add your %@ API key in Settings › AI Model" = "füge deinen API-Schlüssel für %@ unter Einstellungen › KI-Modell hinzu";

@@ -21,6 +21,7 @@ make run
 
 - `make signing` creates the Waft Dev code-signing identity in your login keychain once and asks for your password to trust it. Without it, every build is signed ad hoc and macOS forgets the permissions you granted: rebuild, remove the old Waft entries under Microphone and Accessibility in System Settings › Privacy & Security, and allow them again.
 - `make run` builds the debug configuration, signs it, and opens `build/Waft.app`; add `CONFIG=release` for an optimized build. A debug build doesn't update itself.
+- A build whose bundle identifier isn't `com.okoflow.waft`, such as a copy for screenshots, keeps its files in `~/Library/Application Support/Waft (<bundle identifier>)` and its keys under that identifier in the keychain, so it never touches the data of the Waft you use.
 - `make help` lists every target.
 
 To change the code, install the tools in the [Brewfile](Brewfile) with [Homebrew](https://brew.sh), and the pre-commit hook:

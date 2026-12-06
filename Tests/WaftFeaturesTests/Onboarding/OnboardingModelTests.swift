@@ -4,7 +4,6 @@ import WaftCore
 
 struct OnboardingModelTests {
     enum Navigation: CaseIterable {
-        case back
         case reset
         case resume
         case advance
@@ -12,10 +11,21 @@ struct OnboardingModelTests {
     }
 
     @Test
-    func `skips the permission steps that are already granted`() async {
+    func `waits on the welcome step until both permissions are granted`() {
+        let onboarding = model(FakePermissionProvider([.accessibility: .granted]))
+
+        #expect(!onboarding.canProceed)
+
+        onboarding.proceed()
+
+        #expect(onboarding.step == .welcome)
+    }
+
+    @Test
+    func `goes from the welcome step to the practice and back`() {
         let onboarding = model(FakePermissionProvider([.microphone: .granted, .accessibility: .granted]))
 
-        await onboarding.proceed()
+        onboarding.proceed()
 
         #expect(onboarding.step == .practice)
 
@@ -26,66 +36,35 @@ struct OnboardingModelTests {
     }
 
     @Test
-    func `asks for a missing permission`() async {
-        let permissions = FakePermissionProvider([.accessibility: .granted])
-        let onboarding = model(permissions)
+    func `moves on once both permissions are granted`() async {
+        let setup = OnboardingSetup(.microphone, grantedPause: .zero)
 
-        await onboarding.proceed()
+        setup.setStatus(.granted, for: .microphone)
+        setup.model.permissionsDidChange()
 
-        #expect(onboarding.step == .microphone)
-        #expect(onboarding.pendingStatus == .notDetermined)
-
-        await onboarding.proceed()
-
-        #expect(permissions.requests == [.microphone])
+        #expect(await Poll.until(timeout: .seconds(5)) { setup.model.step == .practice })
     }
 
     @Test
-    func `stays on a denied microphone and asks again`() async {
-        let permissions = FakePermissionProvider([.accessibility: .granted], answers: [.microphone: .denied])
-        let onboarding = model(permissions)
+    func `stays on the welcome step while a permission is missing`() {
+        let setup = OnboardingSetup(.microphone)
 
-        await onboarding.proceed()
-        await onboarding.proceed()
-        onboarding.permissionsDidChange()
+        setup.setStatus(.denied, for: .accessibility)
+        setup.setStatus(.granted, for: .microphone)
+        setup.model.permissionsDidChange()
 
-        #expect(onboarding.step == .microphone)
-        #expect(onboarding.pendingStatus == .denied)
-
-        await onboarding.proceed()
-
-        #expect(permissions.requests == [.microphone, .microphone])
-    }
-
-    @Test(arguments: [
-        ([Permission.microphone: PermissionStatus.notDetermined], Permission.microphone, OnboardingModel.Step.accessibility),
-        ([.microphone: .granted, .accessibility: .denied], .accessibility, .practice),
-    ])
-    func `moves on once the permission is granted`(
-        statuses: [Permission: PermissionStatus],
-        permission: Permission,
-        next: OnboardingModel.Step,
-    ) async {
-        let onboarding = model(FakePermissionProvider(statuses, answers: [permission: .granted]))
-
-        await onboarding.proceed()
-        await onboarding.proceed()
-
-        #expect(onboarding.step.permission == permission)
-
-        onboarding.permissionsDidChange()
-
-        #expect(await Poll.until(timeout: .seconds(5)) { onboarding.step == next })
+        #expect(setup.model.advanceTask == nil)
+        #expect(setup.model.step == .welcome)
     }
 
     @Test
-    func `finishes on the done step`() async {
+    func `finishes on the done step`() {
         var finishCount = 0
         let onboarding = model(FakePermissionProvider([.microphone: .granted, .accessibility: .granted]))
         onboarding.onFinish = { finishCount += 1 }
 
         for _ in 1 ... 3 {
-            await onboarding.proceed()
+            onboarding.proceed()
         }
 
         #expect(onboarding.step == .done)
@@ -93,27 +72,28 @@ struct OnboardingModelTests {
     }
 
     @Test
-    func `resumes on the missing permission and finishes once it is granted`() async {
+    func `resumes on the welcome step and finishes once the permissions are granted`() async {
         var finishCount = 0
-        let onboarding = model(FakePermissionProvider([.accessibility: .granted], answers: [.microphone: .granted]))
-        onboarding.onFinish = { finishCount += 1 }
+        let setup = OnboardingSetup(.microphone, grantedPause: .zero)
+        setup.model.onFinish = { finishCount += 1 }
 
-        onboarding.resume()
+        setup.model.resume()
 
-        #expect(onboarding.step == .microphone)
-        #expect(!onboarding.canGoBack)
+        #expect(setup.model.step == .welcome)
+        #expect(setup.model.steps == [.welcome])
+        #expect(!setup.model.canGoBack)
 
-        await onboarding.proceed()
-        onboarding.permissionsDidChange()
+        setup.setStatus(.granted, for: .microphone)
+        setup.model.permissionsDidChange()
 
         #expect(await Poll.until(timeout: .seconds(5)) { finishCount == 1 })
     }
 
     @Test
-    func `starts over from the welcome step`() async {
+    func `starts over from the welcome step`() {
         let onboarding = model(FakePermissionProvider([.microphone: .granted, .accessibility: .granted]))
 
-        await onboarding.proceed()
+        onboarding.proceed()
         onboarding.practiceText = "Hello."
         onboarding.reset()
 
@@ -125,15 +105,14 @@ struct OnboardingModelTests {
     func `stays on a permission revoked during the success pause`(permission: Permission, refreshesMonitor: Bool) async throws {
         let setup = OnboardingSetup(permission)
 
-        await setup.model.proceed()
         let advance = try await setup.grant(permission)
 
         setup.setStatus(.denied, for: permission, refreshesMonitor: refreshesMonitor)
         setup.pause.release()
         await advance.value
 
-        #expect(setup.model.step.permission == permission)
-        #expect(setup.model.pendingStatus == .denied)
+        #expect(setup.model.step == .welcome)
+        #expect(!setup.model.canProceed)
     }
 
     @Test(arguments: Navigation.allCases)
@@ -142,50 +121,41 @@ struct OnboardingModelTests {
         var finishCount = 0
         setup.model.onFinish = { finishCount += 1 }
 
-        await setup.model.proceed()
         let advance = try await setup.grant(.microphone)
 
-        await navigate(navigation, in: setup.model)
+        navigate(navigation, in: setup.model)
 
         #expect(advance.isCancelled)
 
         setup.setStatus(.denied, for: .microphone)
         setup.model.reset()
-        await setup.model.proceed()
         setup.setStatus(.granted, for: .microphone)
         setup.pause.release()
         await advance.value
 
-        #expect(setup.model.step == .microphone)
+        #expect(setup.model.step == .welcome)
         #expect(finishCount == (navigation == .finish ? 1 : 0))
     }
 
-    @Test(arguments: [false, true])
-    func `advances only for the latest permission notification`(refreshesPermissions: Bool) async throws {
+    @Test
+    func `advances only for the latest permission notification`() async throws {
         let setup = OnboardingSetup(.microphone)
 
-        await setup.model.proceed()
         let previous = try await setup.grant(.microphone)
 
-        if refreshesPermissions {
-            setup.permissions.onChange = { [weak model = setup.model] in model?.permissionsDidChange() }
-            setup.setStatus(.denied, for: .accessibility, refreshesMonitor: false)
-        } else {
-            setup.model.permissionsDidChange()
-        }
-
+        setup.model.permissionsDidChange()
         setup.pause.release()
         await previous.value
         let current = try #require(setup.model.advanceTask)
         await setup.pause.waitUntilPaused()
 
         #expect(previous.isCancelled)
-        #expect(setup.model.step == .microphone)
+        #expect(setup.model.step == .welcome)
 
         setup.pause.release()
         await current.value
 
-        #expect(setup.model.step == (refreshesPermissions ? .accessibility : .practice))
+        #expect(setup.model.step == .practice)
         #expect(!current.isCancelled)
     }
 
@@ -213,12 +183,11 @@ struct OnboardingModelTests {
         )
     }
 
-    private func navigate(_ navigation: Navigation, in model: OnboardingModel) async {
+    private func navigate(_ navigation: Navigation, in model: OnboardingModel) {
         switch navigation {
-        case .back: model.goBack()
         case .reset: model.reset()
         case .resume: model.resume()
-        case .advance: await model.proceed()
+        case .advance: model.proceed()
         case .finish: model.finish()
         }
     }
@@ -231,7 +200,7 @@ private struct OnboardingSetup {
 
     private let provider: FakePermissionProvider
 
-    init(_ permission: Permission) {
+    init(_ permission: Permission, grantedPause: Duration? = nil) {
         let provider = FakePermissionProvider([.microphone: .granted, .accessibility: .granted])
         provider.setStatus(.denied, for: permission)
 
@@ -241,11 +210,21 @@ private struct OnboardingSetup {
         self.provider = provider
         self.permissions = permissions
         self.pause = pause
+        guard let grantedPause else {
+            model = OnboardingModel(
+                permissions: permissions,
+                settings: .inMemory(usageSharing: .declined),
+                grantedPause: .zero,
+                waitForPause: pause.wait,
+            )
+
+            return
+        }
+
         model = OnboardingModel(
             permissions: permissions,
             settings: .inMemory(usageSharing: .declined),
-            grantedPause: .zero,
-            waitForPause: pause.wait,
+            grantedPause: grantedPause,
         )
     }
 

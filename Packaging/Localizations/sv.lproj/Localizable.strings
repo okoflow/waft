@@ -40,9 +40,6 @@
 "All Languages" = "Alla språk";
 "All languages" = "Alla språk";
 "All time" = "Totalt";
-"Allow Accessibility access" = "Tillåt hjälpmedelsåtkomst";
-"Allow Access…" = "Tillåt åtkomst…";
-"Allow microphone access" = "Tillåt mikrofonåtkomst";
 "Allowed" = "Tillåtet";
 "Allow…" = "Tillåt…";
 "Anonymous usage data shows which features to work on next." = "Anonyma användningsdata visar vilka funktioner som bör förbättras härnäst.";
@@ -103,7 +100,6 @@
 "Detect language" = "Identifiera språk";
 "Detect" = "Sök";
 "Development build" = "Utvecklingsversion";
-"Dictate in any app instead of typing." = "Diktera i valfri app i stället för att skriva.";
 "Dictation is free forever. The AI features are part of Waft+: free for %lld days, then %@ once." = "Diktering är alltid gratis. AI-funktionerna ingår i Waft+: gratis i %lld dagar, därefter %@ som engångsbelopp.";
 "Dictation key" = "Dikteringstangent";
 "Dictation" = "Diktering";
@@ -149,7 +145,7 @@
 "Help improve Waft" = "Hjälp till att förbättra Waft";
 "History" = "Historik";
 "Hold %@ to dictate" = "Håll ned %@ för att diktera";
-"Hold %@" = "Håll ned %@";
+"Hold %@, speak, and let go. The text appears at the cursor." = "Håll ned %@, tala och släpp. Texten visas vid markören.";
 "Hold or double-tap" = "Håll ned eller tryck två gånger";
 "Hold" = "Håll ned";
 "How often you use each feature, never your words or audio." = "Hur ofta du använder varje funktion, aldrig dina ord eller ljud.";
@@ -173,7 +169,6 @@
 "Left Control" = "Vänster kontrolltangent";
 "Left Option" = "Vänster alternativtangent";
 "Left Shift" = "Vänster skifttangent";
-"Let go" = "Släpp";
 "License key" = "Licensnyckel";
 "License" = "Licens";
 "Licensed to %@. Thank you!" = "Licensierad till %@. Tack!";
@@ -218,9 +213,8 @@
 "Off" = "Av";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "Ollama, LM Studio, llama.cpp, MLX eller Jan på servern på den här adressen; texten skickas bara dit.";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on this Mac; the text never leaves it." = "Ollama, LM Studio, llama.cpp, MLX eller Jan på den här datorn; texten lämnar den aldrig.";
-"On macOS 27, it's under Device Control and Data Access." = "I macOS 27 finns det under Enhetskontroll och dataåtkomst.";
+"On macOS 27, Accessibility is under Device Control and Data Access." = "I macOS 27 finns Hjälpmedel under Enhetskontroll och dataåtkomst.";
 "On-device dictation for macOS with AI cleanup." = "Diktering på enheten för macOS med AI-renskrivning.";
-"Open System Settings" = "Öppna Systeminställningar";
 "Open Translator" = "Öppna översättaren";
 "Open Waft again to get to Settings." = "Öppna Waft igen för att komma till inställningarna.";
 "Open at login" = "Öppna vid inloggning";
@@ -325,7 +319,6 @@
 "Space" = "Mellanslag";
 "Speak %@ to get %@, and %@ to get %@." = "Tala %@ för att få %@ och %@ för att få %@.";
 "Speak any of %lld languages and get another, one way or both." = "Tala något av %lld språk och få ett annat, åt ena hållet eller båda.";
-"Speak" = "Tala";
 "Speech Model" = "Talmodell";
 "Speech model failed" = "Fel i talmodellen";
 "Speech model failed: %@" = "Fel i talmodellen: %@";
@@ -339,8 +332,7 @@
 "System default" = "Systemförval";
 "Talk while holding the key" = "Tala medan du håller ned tangenten";
 "Tap %@ to dictate" = "Tryck på %@ för att diktera";
-"Tap %@" = "Tryck på %@";
-"Tap again" = "Tryck igen";
+"Tap %@, speak, and tap it again. The text appears at the cursor." = "Tryck på %@, tala och tryck igen. Texten visas vid markören.";
 "Tap to start and stop" = "Tryck för att starta och stoppa";
 "Tap" = "Tryck";
 "Term" = "Term";
@@ -372,7 +364,6 @@
 "The speech model isn't available. Retry from the menu." = "Talmodellen är inte tillgänglig. Försök igen från menyn.";
 "The speech model isn't loaded." = "Talmodellen är inte inläst.";
 "The speech model isn't ready yet." = "Talmodellen är inte redo än.";
-"The text appears at the cursor." = "Texten visas vid markören.";
 "The translator and the shortcut that translates selected text." = "Översättaren och kortkommandot som översätter markerad text.";
 "The translator is part of Waft+" = "Översättaren ingår i Waft+";
 "The translator needs a %@ API key." = "Översättaren kräver en API-nyckel för %@.";
@@ -436,13 +427,11 @@
 "Waft is listening" = "Waft lyssnar";
 "Waft keeps no dictations while Keep history is off." = "Waft sparar inga dikteringar medan ”Spara historik” är avstängt.";
 "Waft listens for these languages." = "Waft lyssnar efter de här språken.";
-"Waft listens only while you dictate, and the audio stays on your Mac." = "Waft lyssnar bara medan du dikterar, och ljudet stannar på din Mac.";
+"Waft lives here" = "Här finns Waft";
 "Waft lives in the menu bar. %@ switches to the next mode." = "Waft finns i menyraden. %@ växlar till nästa läge.";
 "Waft lives in the menu bar." = "Waft finns i menyraden.";
 "Waft needs both to type for you." = "Waft behöver båda för att kunna skriva åt dig.";
-"Waft needs it to notice the key and paste your text. Turn on Waft in the list that opens." = "Waft behöver den för att känna av tangenten och klistra in din text. Slå på Waft i listan som öppnas.";
 "Waft records up to %lld minutes at a time." = "Waft spelar in upp till %lld minuter åt gången.";
-"Waft starts listening." = "Waft börjar lyssna.";
 "Waft writes" = "Waft skriver";
 "Waft" = "Waft";
 "Waft+ feature" = "Waft+-funktion";
@@ -472,7 +461,6 @@
 "Your mode" = "Ditt läge";
 "Your modes" = "Dina lägen";
 "Your own modes" = "Egna lägen";
-"Your speech is recognized on this Mac." = "Ditt tal känns igen på den här datorn.";
 "Your words appear here" = "Dina ord visas här";
 "Your words, audio, dictionary, and the names of apps and files." = "Dina ord, ljud, ordlistan och namnen på appar och filer.";
 "add your %@ API key in Settings › AI Model" = "lägg till din API-nyckel för %@ i Inställningar › AI-modell";

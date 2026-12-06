@@ -5,19 +5,9 @@ import WaftCore
 final class OnboardingModel {
     enum Step: Int, CaseIterable {
         case welcome
-        case microphone
-        case accessibility
         case practice
         case usage
         case done
-
-        var permission: Permission? {
-            switch self {
-            case .welcome, .practice, .usage, .done: nil
-            case .microphone: .microphone
-            case .accessibility: .accessibility
-            }
-        }
     }
 
     private(set) var step = Step.welcome {
@@ -46,16 +36,14 @@ final class OnboardingModel {
         previousStep != nil
     }
 
-    var pendingStatus: PermissionStatus? {
-        guard let pendingPermission else { return nil }
+    var canProceed: Bool {
+        guard step == .welcome else { return true }
 
-        return permissions.status(of: pendingPermission)
+        return missingPermissions.isEmpty
     }
 
-    private var pendingPermission: Permission? {
-        guard let permission = step.permission, isMissing(permission) else { return nil }
-
-        return permission
+    private var missingPermissions: [Permission] {
+        Permission.allCases.filter(isMissing)
     }
 
     private var previousStep: Step? {
@@ -86,14 +74,10 @@ final class OnboardingModel {
         step = previousStep
     }
 
-    func proceed() async {
-        guard let pendingPermission else {
-            advance()
+    func proceed() {
+        guard canProceed else { return }
 
-            return
-        }
-
-        await permissions.request(pendingPermission)
+        advance()
     }
 
     func answerUsage(shares: Bool) {
@@ -121,17 +105,16 @@ final class OnboardingModel {
     func permissionsDidChange() {
         cancelAdvance()
 
-        guard let permission = step.permission, !isMissing(permission) else { return }
+        guard step == .welcome, missingPermissions.isEmpty else { return }
 
-        let grantedStep = step
         let pause = grantedPause
 
         advanceTask = Task { [weak self, waitForPause] in
-            guard await waitForPause(pause), !Task.isCancelled, let self, step == grantedStep else { return }
+            guard await waitForPause(pause), !Task.isCancelled, let self, step == .welcome else { return }
 
             permissions.refresh()
 
-            guard !Task.isCancelled, !isMissing(permission) else { return }
+            guard !Task.isCancelled, missingPermissions.isEmpty else { return }
 
             advanceTask = nil
             advance()
@@ -159,9 +142,8 @@ final class OnboardingModel {
 
     private func shows(_ step: Step) -> Bool {
         switch step {
-        case .welcome, .practice, .done: !isResuming
-        case .microphone: isMissing(.microphone)
-        case .accessibility: isMissing(.accessibility)
+        case .welcome: !isResuming || !missingPermissions.isEmpty
+        case .practice, .done: !isResuming
         case .usage: asksAboutUsage
         }
     }

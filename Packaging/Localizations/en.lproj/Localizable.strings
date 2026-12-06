@@ -40,9 +40,6 @@
 "All Languages" = "All Languages";
 "All languages" = "All languages";
 "All time" = "All time";
-"Allow Accessibility access" = "Allow Accessibility access";
-"Allow Access…" = "Allow Access…";
-"Allow microphone access" = "Allow microphone access";
 "Allowed" = "Allowed";
 "Allow…" = "Allow…";
 "Anonymous usage data shows which features to work on next." = "Anonymous usage data shows which features to work on next.";
@@ -103,7 +100,6 @@
 "Detect language" = "Detect language";
 "Detect" = "Detect";
 "Development build" = "Development build";
-"Dictate in any app instead of typing." = "Dictate in any app instead of typing.";
 "Dictation is free forever. The AI features are part of Waft+: free for %lld days, then %@ once." = "Dictation is free forever. The AI features are part of Waft+: free for %lld days, then %@ once.";
 "Dictation key" = "Dictation key";
 "Dictation" = "Dictation";
@@ -149,7 +145,7 @@
 "Help improve Waft" = "Help improve Waft";
 "History" = "History";
 "Hold %@ to dictate" = "Hold %@ to dictate";
-"Hold %@" = "Hold %@";
+"Hold %@, speak, and let go. The text appears at the cursor." = "Hold %@, speak, and let go. The text appears at the cursor.";
 "Hold or double-tap" = "Hold or double-tap";
 "Hold" = "Hold";
 "How often you use each feature, never your words or audio." = "How often you use each feature, never your words or audio.";
@@ -173,7 +169,6 @@
 "Left Control" = "Left Control";
 "Left Option" = "Left Option";
 "Left Shift" = "Left Shift";
-"Let go" = "Let go";
 "License key" = "License key";
 "License" = "License";
 "Licensed to %@. Thank you!" = "Licensed to %@. Thank you!";
@@ -218,9 +213,8 @@
 "Off" = "Off";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there.";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on this Mac; the text never leaves it." = "Ollama, LM Studio, llama.cpp, MLX, or Jan on this Mac; the text never leaves it.";
-"On macOS 27, it's under Device Control and Data Access." = "On macOS 27, it's under Device Control and Data Access.";
+"On macOS 27, Accessibility is under Device Control and Data Access." = "On macOS 27, Accessibility is under Device Control and Data Access.";
 "On-device dictation for macOS with AI cleanup." = "On-device dictation for macOS with AI cleanup.";
-"Open System Settings" = "Open System Settings";
 "Open Translator" = "Open Translator";
 "Open Waft again to get to Settings." = "Open Waft again to get to Settings.";
 "Open at login" = "Open at login";
@@ -325,7 +319,6 @@
 "Space" = "Space";
 "Speak %@ to get %@, and %@ to get %@." = "Speak %@ to get %@, and %@ to get %@.";
 "Speak any of %lld languages and get another, one way or both." = "Speak any of %lld languages and get another, one way or both.";
-"Speak" = "Speak";
 "Speech Model" = "Speech Model";
 "Speech model failed" = "Speech model failed";
 "Speech model failed: %@" = "Speech model failed: %@";
@@ -339,8 +332,7 @@
 "System default" = "System default";
 "Talk while holding the key" = "Talk while holding the key";
 "Tap %@ to dictate" = "Tap %@ to dictate";
-"Tap %@" = "Tap %@";
-"Tap again" = "Tap again";
+"Tap %@, speak, and tap it again. The text appears at the cursor." = "Tap %@, speak, and tap it again. The text appears at the cursor.";
 "Tap to start and stop" = "Tap to start and stop";
 "Tap" = "Tap";
 "Term" = "Term";
@@ -372,7 +364,6 @@
 "The speech model isn't available. Retry from the menu." = "The speech model isn't available. Retry from the menu.";
 "The speech model isn't loaded." = "The speech model isn't loaded.";
 "The speech model isn't ready yet." = "The speech model isn't ready yet.";
-"The text appears at the cursor." = "The text appears at the cursor.";
 "The translator and the shortcut that translates selected text." = "The translator and the shortcut that translates selected text.";
 "The translator is part of Waft+" = "The translator is part of Waft+";
 "The translator needs a %@ API key." = "The translator needs a %@ API key.";
@@ -436,13 +427,11 @@
 "Waft is listening" = "Waft is listening";
 "Waft keeps no dictations while Keep history is off." = "Waft keeps no dictations while Keep history is off.";
 "Waft listens for these languages." = "Waft listens for these languages.";
-"Waft listens only while you dictate, and the audio stays on your Mac." = "Waft listens only while you dictate, and the audio stays on your Mac.";
+"Waft lives here" = "Waft lives here";
 "Waft lives in the menu bar. %@ switches to the next mode." = "Waft lives in the menu bar. %@ switches to the next mode.";
 "Waft lives in the menu bar." = "Waft lives in the menu bar.";
 "Waft needs both to type for you." = "Waft needs both to type for you.";
-"Waft needs it to notice the key and paste your text. Turn on Waft in the list that opens." = "Waft needs it to notice the key and paste your text. Turn on Waft in the list that opens.";
 "Waft records up to %lld minutes at a time." = "Waft records up to %lld minutes at a time.";
-"Waft starts listening." = "Waft starts listening.";
 "Waft writes" = "Waft writes";
 "Waft" = "Waft";
 "Waft+ feature" = "Waft+ feature";
@@ -472,7 +461,6 @@
 "Your mode" = "Your mode";
 "Your modes" = "Your modes";
 "Your own modes" = "Your own modes";
-"Your speech is recognized on this Mac." = "Your speech is recognized on this Mac.";
 "Your words appear here" = "Your words appear here";
 "Your words, audio, dictionary, and the names of apps and files." = "Your words, audio, dictionary, and the names of apps and files.";
 "add your %@ API key in Settings › AI Model" = "add your %@ API key in Settings › AI Model";
