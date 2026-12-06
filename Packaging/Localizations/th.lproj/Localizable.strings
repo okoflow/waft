@@ -18,16 +18,14 @@
 "1 week" = "1 สัปดาห์";
 "1 year" = "1 ปี";
 "A soft chime when recording starts and stops." = "เสียงกริ่งเบาๆ เมื่อเริ่มและหยุดบันทึกเสียง";
-"AI Models" = "โมเดล AI";
 "AI model" = "โมเดล AI";
-"AI modes keep the model chosen in AI Models." = "โหมด AI ยังคงใช้โมเดลที่เลือกไว้ใน “โมเดล AI”";
+"AI modes keep the model chosen in Modes." = "โหมด AI ยังคงใช้โมเดลที่เลือกไว้ใน “โหมด”";
 "AI modes need Waft+" = "โหมด AI ต้องใช้ Waft+";
 "AI modes need a %@ API key." = "โหมด AI ต้องใช้คีย์ API ของ %@";
 "AI modes need a local server and model." = "โหมด AI ต้องใช้เซิร์ฟเวอร์ในเครื่องและโมเดล";
 "AI modes" = "โหมด AI";
 "AI modes, editing by voice, and the translator use this model." = "โหมด AI การแก้ไขด้วยเสียง และตัวแปลภาษาจะใช้โมเดลนี้";
 "API key" = "คีย์ API";
-"About" = "เกี่ยวกับ";
 "Accessibility" = "การช่วยการเข้าถึง";
 "Accurate speech model" = "โมเดลจำเสียงพูดแบบแม่นยำ";
 "Accurate" = "แม่นยำ";
@@ -229,7 +227,6 @@
 "Open in Editor" = "เปิดในตัวแก้ไข";
 "Open the translator" = "เปิดตัวแปลภาษา";
 "Output" = "การวางข้อความ";
-"Overview" = "ภาพรวม";
 "Part of the dictation is missing" = "การป้อนตามคำบอกบางส่วนหายไป";
 "Paste into the focused field" = "วางลงในช่องที่ใช้งานอยู่";
 "Pasted" = "วางแล้ว";
@@ -361,7 +358,7 @@
 "The chosen microphone can't be used." = "ไม่สามารถใช้ไมโครโฟนที่เลือกได้";
 "The file has no sound to transcribe." = "ไฟล์นี้ไม่มีเสียงให้ถอด";
 "The languages you chose in Settings › Dictation." = "ภาษาที่คุณเลือกไว้ในการตั้งค่า › การป้อนตามคำบอก";
-"The local server's model, chosen in AI Models." = "โมเดลของเซิร์ฟเวอร์ในเครื่อง ซึ่งเลือกไว้ใน “โมเดล AI”";
+"The local server's model, chosen in Modes." = "โมเดลของเซิร์ฟเวอร์ในเครื่อง ซึ่งเลือกไว้ใน “โหมด”";
 "The microphone didn't start." = "ไมโครโฟนไม่เริ่มทำงาน";
 "The microphone has no input channels." = "ไมโครโฟนไม่มีช่องสัญญาณเข้า";
 "The microphone stopped after an audio device changed." = "ไมโครโฟนหยุดทำงานหลังจากอุปกรณ์เสียงมีการเปลี่ยนแปลง";
@@ -398,6 +395,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "แปลและเกลาข้อความได้ %lld ภาษาด้วยโมเดล AI ของคุณ";
 "Translate from" = "แปลจาก";
 "Translate into" = "แปลเป็น";
+"Translate mode" = "โหมดแปลภาษา";
 "Translate selected text" = "แปลข้อความที่เลือก";
 "Translate turns anything you say into %@." = "“แปลภาษา” จะแปลทุกสิ่งที่คุณพูดเป็นภาษา%@";
 "Translate" = "แปลภาษา";
@@ -466,7 +464,6 @@
 "Words" = "จำนวนคำ";
 "Write instructions once and dictate in your own style." = "เขียนคำสั่งครั้งเดียว แล้วป้อนตามคำบอกในสไตล์ของคุณเอง";
 "Writing system" = "ระบบการเขียน";
-"Writing" = "การเขียน";
 "You say" = "คุณพูดว่า";
 "You write" = "คุณเขียนว่า";
 "You're all set" = "พร้อมใช้งานแล้ว";
@@ -479,8 +476,8 @@
 "Your speech is recognized on this Mac." = "Mac เครื่องนี้แปลงเสียงพูดของคุณเป็นข้อความ";
 "Your words appear here" = "คำพูดของคุณจะปรากฏที่นี่";
 "Your words, audio, dictionary, and the names of apps and files." = "คำพูด เสียง พจนานุกรม และชื่อแอปและไฟล์ของคุณ";
-"add your %@ API key in Settings › AI Models" = "เพิ่มคีย์ API ของ %@ ในการตั้งค่า › โมเดล AI";
-"choose a local server and model in Settings › AI Models" = "เลือกเซิร์ฟเวอร์ในเครื่องและโมเดลในการตั้งค่า › โมเดล AI";
+"add your %@ API key in Settings › Modes" = "เพิ่มคีย์ API ของ %@ ในการตั้งค่า › โหมด";
+"choose a local server and model in Settings › Modes" = "เลือกเซิร์ฟเวอร์ในเครื่องและโมเดลในการตั้งค่า › โหมด";
 "days in a row" = "วันติดต่อกัน";
 "detected" = "ตรวจพบ";
 "dictations" = "ครั้งที่ป้อนตามคำบอก";

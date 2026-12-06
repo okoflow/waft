@@ -4,24 +4,15 @@ import SwiftUI
 import UniformTypeIdentifiers
 import WaftCore
 
-struct WritingSettingsPane: View {
+struct ModesSettingsPane: View {
     @Bindable var settings: SettingsModel
 
     let apiKeys: PerProvider<APIKeyModel>
+    let localModels: LocalModelsModel
     let shortcuts: GlobalShortcutController
     let shortcutRecorder: ShortcutRecorder
     let pro: ProModel
     let state: SettingsWindowState
-
-    private var translationNote: LocalizedStringKey {
-        let target = settings.settings.translation.target.inlineName
-
-        guard let other = settings.settings.translation.twoWayLanguage?.inlineName else {
-            return .verbatim(String(localized: "Translate turns anything you say into \(target)."))
-        }
-
-        return .verbatim(String(localized: "Speak \(other) to get \(target), and \(target) to get \(other).").sentenceCased())
-    }
 
     private var appIdentifiers: [String] {
         settings.settings.appModes.bundleIdentifiers
@@ -52,11 +43,6 @@ struct WritingSettingsPane: View {
         }
         .motion(Motion.layout, value: settings.settings.customModes)
 
-        SettingsSection("Shortcut", subtitle: "It works in any app.") {
-            ShortcutRow(action: .modeCycle, settings: settings, shortcuts: shortcuts, recorder: shortcutRecorder)
-        }
-        .onDisappear(perform: shortcutRecorder.stop)
-
         SettingsSection("Apps", subtitle: "These apps get their own mode.") {
             if appIdentifiers.isEmpty {
                 EmptyRow("No apps yet")
@@ -71,12 +57,10 @@ struct WritingSettingsPane: View {
         }
         .motion(Motion.layout, value: appIdentifiers)
 
-        TranslationSection(
-            title: "Translation",
-            subtitle: translationNote,
-            needsWaftPlus: true,
-            translation: $settings.settings.translation,
-        )
+        SettingsSection("Shortcut", subtitle: "It works in any app.") {
+            ShortcutRow(action: .modeCycle, settings: settings, shortcuts: shortcuts, recorder: shortcutRecorder)
+        }
+        .onDisappear(perform: shortcutRecorder.stop)
 
         SettingsSection("Output") {
             ToggleRow(
@@ -85,6 +69,8 @@ struct WritingSettingsPane: View {
                 description: "When off, Waft copies the text and you paste it yourself.",
             )
         }
+
+        AIModelSections(settings: settings, apiKeys: apiKeys, localModels: localModels)
     }
 
     private func addMode() {

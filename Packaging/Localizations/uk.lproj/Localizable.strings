@@ -18,16 +18,14 @@
 "1 week" = "1 тиждень";
 "1 year" = "1 рік";
 "A soft chime when recording starts and stops." = "Мʼякий дзвін на початку й наприкінці запису.";
-"AI Models" = "Моделі ШІ";
 "AI model" = "Модель ШІ";
-"AI modes keep the model chosen in AI Models." = "Режими ШІ використовують модель, вибрану в розділі «Моделі ШІ».";
+"AI modes keep the model chosen in Modes." = "Режими ШІ використовують модель, вибрану в розділі «Режими».";
 "AI modes need Waft+" = "для режимів ШІ потрібен Waft+";
 "AI modes need a %@ API key." = "Для режимів ШІ потрібен ключ API %@.";
 "AI modes need a local server and model." = "Для режимів ШІ потрібні локальний сервер і модель.";
 "AI modes" = "Режими ШІ";
 "AI modes, editing by voice, and the translator use this model." = "Режими ШІ, редагування голосом і перекладач використовують цю модель.";
 "API key" = "Ключ API";
-"About" = "Про програму";
 "Accessibility" = "Доступність";
 "Accurate speech model" = "Точна модель мовлення";
 "Accurate" = "Точна";
@@ -229,7 +227,6 @@
 "Open in Editor" = "Відкрити в редакторі";
 "Open the translator" = "Відкрити перекладач";
 "Output" = "Вставлення";
-"Overview" = "Огляд";
 "Part of the dictation is missing" = "Частину диктування пропущено";
 "Paste into the focused field" = "Вставляти в активне поле";
 "Pasted" = "Вставлено";
@@ -361,7 +358,7 @@
 "The chosen microphone can't be used." = "Не вдається використати вибраний мікрофон.";
 "The file has no sound to transcribe." = "У файлі немає звуку для розпізнавання.";
 "The languages you chose in Settings › Dictation." = "Мови, вибрані в Параметрах › Диктування.";
-"The local server's model, chosen in AI Models." = "Модель локального сервера, вибрана в розділі «Моделі ШІ».";
+"The local server's model, chosen in Modes." = "Модель локального сервера, вибрана в розділі «Режими».";
 "The microphone didn't start." = "Мікрофон не запустився.";
 "The microphone has no input channels." = "Мікрофон не має вхідних каналів.";
 "The microphone stopped after an audio device changed." = "Мікрофон зупинився після зміни аудіопристрою.";
@@ -398,6 +395,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "Перекладайте й редагуйте текст будь-якою з %lld мов за допомогою вашої моделі ШІ.";
 "Translate from" = "Мова оригіналу";
 "Translate into" = "Мова перекладу";
+"Translate mode" = "Режим перекладу";
 "Translate selected text" = "Перекласти виділений текст";
 "Translate turns anything you say into %@." = "«Переклад» перекладає все сказане. Мова перекладу: %@.";
 "Translate" = "Переклад";
@@ -466,7 +464,6 @@
 "Words" = "Слова";
 "Write instructions once and dictate in your own style." = "Напишіть інструкції один раз і диктуйте у своєму стилі.";
 "Writing system" = "Писемність";
-"Writing" = "Написання";
 "You say" = "Ви кажете";
 "You write" = "Ви пишете";
 "You're all set" = "Усе готово";
@@ -479,8 +476,8 @@
 "Your speech is recognized on this Mac." = "Мовлення розпізнається на цьому Mac.";
 "Your words appear here" = "Тут зʼявляться ваші слова";
 "Your words, audio, dictionary, and the names of apps and files." = "Ваші слова, аудіо, словник, назви програм і файлів.";
-"add your %@ API key in Settings › AI Models" = "додайте ключ API %@ у Параметрах › Моделі ШІ";
-"choose a local server and model in Settings › AI Models" = "виберіть локальний сервер і модель у Параметрах › Моделі ШІ";
+"add your %@ API key in Settings › Modes" = "додайте ключ API %@ у Параметрах › Режими";
+"choose a local server and model in Settings › Modes" = "виберіть локальний сервер і модель у Параметрах › Режими";
 "days in a row" = "дн. поспіль";
 "detected" = "визначено";
 "dictations" = "усього диктувань";

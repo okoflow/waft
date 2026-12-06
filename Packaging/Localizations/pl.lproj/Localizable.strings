@@ -18,16 +18,14 @@
 "1 week" = "1 tydzień";
 "1 year" = "1 rok";
 "A soft chime when recording starts and stops." = "Delikatny dźwięk na początku i na końcu nagrywania.";
-"AI Models" = "Modele AI";
 "AI model" = "Model AI";
-"AI modes keep the model chosen in AI Models." = "Tryby AI nadal używają modelu wybranego w sekcji „Modele AI”.";
+"AI modes keep the model chosen in Modes." = "Tryby AI nadal używają modelu wybranego w sekcji „Tryby”.";
 "AI modes need Waft+" = "tryby AI wymagają Waft+";
 "AI modes need a %@ API key." = "Tryby AI wymagają klucza API %@.";
 "AI modes need a local server and model." = "Tryby AI wymagają serwera lokalnego i modelu.";
 "AI modes" = "Tryby AI";
 "AI modes, editing by voice, and the translator use this model." = "Tryby AI, edycja głosem i tłumacz używają tego modelu.";
 "API key" = "Klucz API";
-"About" = "Informacje";
 "Accessibility" = "Dostępność";
 "Accurate speech model" = "Dokładny model mowy";
 "Accurate" = "Dokładny";
@@ -229,7 +227,6 @@
 "Open in Editor" = "Otwórz w edytorze";
 "Open the translator" = "Otwórz tłumacza";
 "Output" = "Wklejanie";
-"Overview" = "Przegląd";
 "Part of the dictation is missing" = "Brakuje części dyktowania";
 "Paste into the focused field" = "Wklejaj do aktywnego pola";
 "Pasted" = "Wklejono";
@@ -361,7 +358,7 @@
 "The chosen microphone can't be used." = "Nie można użyć wybranego mikrofonu.";
 "The file has no sound to transcribe." = "Plik nie zawiera dźwięku do transkrypcji.";
 "The languages you chose in Settings › Dictation." = "Języki wybrane w Ustawieniach › Dyktowanie.";
-"The local server's model, chosen in AI Models." = "Model serwera lokalnego, wybrany w sekcji „Modele AI”.";
+"The local server's model, chosen in Modes." = "Model serwera lokalnego, wybrany w sekcji „Tryby”.";
 "The microphone didn't start." = "Nie udało się uruchomić mikrofonu.";
 "The microphone has no input channels." = "Mikrofon nie ma kanałów wejściowych.";
 "The microphone stopped after an audio device changed." = "Mikrofon przestał działać po zmianie urządzenia audio.";
@@ -398,6 +395,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "Tłumacz i dopracowuj tekst w %lld językach za pomocą swojego modelu AI.";
 "Translate from" = "Tłumacz z";
 "Translate into" = "Tłumacz na";
+"Translate mode" = "Tryb tłumaczenia";
 "Translate selected text" = "Przetłumacz zaznaczony tekst";
 "Translate turns anything you say into %@." = "„Tłumaczenie” przekłada wszystko, co powiesz, na %@.";
 "Translate" = "Tłumaczenie";
@@ -466,7 +464,6 @@
 "Words" = "Słowa";
 "Write instructions once and dictate in your own style." = "Napisz instrukcje raz i dyktuj we własnym stylu.";
 "Writing system" = "Pismo";
-"Writing" = "Pisanie";
 "You say" = "Mówisz";
 "You write" = "Piszesz";
 "You're all set" = "Wszystko gotowe";
@@ -479,8 +476,8 @@
 "Your speech is recognized on this Mac." = "Mowa jest rozpoznawana na tym Macu.";
 "Your words appear here" = "Tutaj pojawią się Twoje słowa";
 "Your words, audio, dictionary, and the names of apps and files." = "Twoje słowa, dźwięk, słownik oraz nazwy aplikacji i plików.";
-"add your %@ API key in Settings › AI Models" = "dodaj klucz API %@ w Ustawieniach › Modele AI";
-"choose a local server and model in Settings › AI Models" = "wybierz serwer lokalny i model w Ustawieniach › Modele AI";
+"add your %@ API key in Settings › Modes" = "dodaj klucz API %@ w Ustawieniach › Tryby";
+"choose a local server and model in Settings › Modes" = "wybierz serwer lokalny i model w Ustawieniach › Tryby";
 "days in a row" = "liczba dni z rzędu";
 "detected" = "wykryto";
 "dictations" = "liczba dyktowań";

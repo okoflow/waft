@@ -18,16 +18,14 @@
 "1 week" = "שבוע אחד";
 "1 year" = "שנה אחת";
 "A soft chime when recording starts and stops." = "צליל עדין בתחילת ההקלטה ובסופה.";
-"AI Models" = "מודלי בינה מלאכותית";
 "AI model" = "מודל בינה מלאכותית";
-"AI modes keep the model chosen in AI Models." = "מצבי בינה מלאכותית ממשיכים להשתמש במודל שנבחר ב״מודלי בינה מלאכותית״.";
+"AI modes keep the model chosen in Modes." = "מצבי בינה מלאכותית ממשיכים להשתמש במודל שנבחר ב״מצבים״.";
 "AI modes need Waft+" = "מצבי בינה מלאכותית דורשים Waft+‎";
 "AI modes need a %@ API key." = "מצבי בינה מלאכותית דורשים מפתח API של %@.";
 "AI modes need a local server and model." = "מצבי בינה מלאכותית דורשים שרת מקומי ומודל.";
 "AI modes" = "מצבי בינה מלאכותית";
 "AI modes, editing by voice, and the translator use this model." = "מצבי בינה מלאכותית, עריכה קולית והמתרגם משתמשים במודל זה.";
 "API key" = "מפתח API";
-"About" = "מידע";
 "Accessibility" = "נגישות";
 "Accurate speech model" = "מודל זיהוי דיבור מדויק";
 "Accurate" = "מדויק";
@@ -229,7 +227,6 @@
 "Open in Editor" = "פתיחה בעורך";
 "Open the translator" = "פתיחת המתרגם";
 "Output" = "פלט";
-"Overview" = "סקירה";
 "Part of the dictation is missing" = "חלק מההכתבה חסר";
 "Paste into the focused field" = "הדבקה בשדה הפעיל";
 "Pasted" = "הודבק";
@@ -361,7 +358,7 @@
 "The chosen microphone can't be used." = "לא ניתן להשתמש במיקרופון שנבחר.";
 "The file has no sound to transcribe." = "אין בקובץ שמע לתמלול.";
 "The languages you chose in Settings › Dictation." = "השפות שנבחרו ב״הגדרות״ › ״הכתבה״.";
-"The local server's model, chosen in AI Models." = "המודל של השרת המקומי, שנבחר ב״מודלי בינה מלאכותית״.";
+"The local server's model, chosen in Modes." = "המודל של השרת המקומי, שנבחר ב״מצבים״.";
 "The microphone didn't start." = "המיקרופון לא הופעל.";
 "The microphone has no input channels." = "למיקרופון אין ערוצי קלט.";
 "The microphone stopped after an audio device changed." = "המיקרופון הפסיק לפעול לאחר החלפה של התקן שמע.";
@@ -398,6 +395,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "ניתן לתרגם ולשפר מלל ב-%lld שפות באמצעות מודל הבינה המלאכותית שלך.";
 "Translate from" = "תרגום משפה";
 "Translate into" = "תרגום לשפה";
+"Translate mode" = "מצב תרגום";
 "Translate selected text" = "תרגום המלל שנבחר";
 "Translate turns anything you say into %@." = "במצב ״תרגום״, כל מה שנאמר מתורגם ל%@.";
 "Translate" = "תרגום";
@@ -466,7 +464,6 @@
 "Words" = "מילים";
 "Write instructions once and dictate in your own style." = "די לכתוב הוראות פעם אחת כדי להכתיב בסגנון שלך.";
 "Writing system" = "סוג כתב";
-"Writing" = "כתיבה";
 "You say" = "מה שנאמר";
 "You write" = "המלל שלך";
 "You're all set" = "הכול מוכן";
@@ -479,8 +476,8 @@
 "Your speech is recognized on this Mac." = "הדיבור שלך מזוהה ב-Mac זה.";
 "Your words appear here" = "המילים שלך יופיעו כאן";
 "Your words, audio, dictionary, and the names of apps and files." = "המילים, השמע, המילון ושמות היישומים והקבצים שלך.";
-"add your %@ API key in Settings › AI Models" = "יש להוסיף את מפתח ה-API של %@ ב״הגדרות״ › ״מודלי בינה מלאכותית״";
-"choose a local server and model in Settings › AI Models" = "יש לבחור שרת מקומי ומודל ב״הגדרות״ › ״מודלי בינה מלאכותית״";
+"add your %@ API key in Settings › Modes" = "יש להוסיף את מפתח ה-API של %@ ב״הגדרות״ › ״מצבים״";
+"choose a local server and model in Settings › Modes" = "יש לבחור שרת מקומי ומודל ב״הגדרות״ › ״מצבים״";
 "days in a row" = "ימים ברצף";
 "detected" = "זוהתה";
 "dictations" = "הכתבות";

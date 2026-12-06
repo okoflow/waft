@@ -2,12 +2,11 @@ import SwiftUI
 
 struct SidebarGroup {
     static let top = [
-        SidebarGroup(title: nil, panes: [.overview, .history]),
         SidebarGroup(title: "Voice", panes: [.dictation, .dictionary]),
-        SidebarGroup(title: "Text", panes: [.writing, .translator, .aiModels]),
+        SidebarGroup(title: "Text", panes: [.modes, .translation]),
     ]
 
-    static let bottom = SidebarGroup(title: "App", panes: [.general, .pro, .about])
+    static let bottom = SidebarGroup(title: "App", panes: [.history, .general, .pro])
 
     static let panes = (top + [bottom]).flatMap(\.panes)
 

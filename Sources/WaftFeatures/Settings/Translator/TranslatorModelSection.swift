@@ -12,7 +12,7 @@ struct TranslatorModelSection: View {
         switch settings.settings.modelProvider {
         case .localServer:
             section {
-                SettingsRow("Model", description: "The local server's model, chosen in AI Models.") {
+                SettingsRow("Model", description: "The local server's model, chosen in Modes.") {
                     if settings.settings.localServer.isConfigured {
                         Text(verbatim: settings.settings.localServer.model)
                             .font(.rowTitle)
@@ -22,7 +22,7 @@ struct TranslatorModelSection: View {
             }
 
         case let .cloud(provider):
-            section(subtitle: "AI modes keep the model chosen in AI Models.") {
+            section(subtitle: "AI modes keep the model chosen in Modes.") {
                 CloudModelRow(model: $settings.settings.translator.cloudModel, provider: provider)
             }
         }

@@ -18,16 +18,14 @@
 "1 week" = "1 week";
 "1 year" = "1 year";
 "A soft chime when recording starts and stops." = "A soft chime when recording starts and stops.";
-"AI Models" = "AI Models";
 "AI model" = "AI model";
-"AI modes keep the model chosen in AI Models." = "AI modes keep the model chosen in AI Models.";
+"AI modes keep the model chosen in Modes." = "AI modes keep the model chosen in Modes.";
 "AI modes need Waft+" = "AI modes need Waft+";
 "AI modes need a %@ API key." = "AI modes need a %@ API key.";
 "AI modes need a local server and model." = "AI modes need a local server and model.";
 "AI modes" = "AI modes";
 "AI modes, editing by voice, and the translator use this model." = "AI modes, editing by voice, and the translator use this model.";
 "API key" = "API key";
-"About" = "About";
 "Accessibility" = "Accessibility";
 "Accurate speech model" = "Accurate speech model";
 "Accurate" = "Accurate";
@@ -229,7 +227,6 @@
 "Open in Editor" = "Open in Editor";
 "Open the translator" = "Open the translator";
 "Output" = "Output";
-"Overview" = "Overview";
 "Part of the dictation is missing" = "Part of the dictation is missing";
 "Paste into the focused field" = "Paste into the focused field";
 "Pasted" = "Pasted";
@@ -361,7 +358,7 @@
 "The chosen microphone can't be used." = "The chosen microphone can't be used.";
 "The file has no sound to transcribe." = "The file has no sound to transcribe.";
 "The languages you chose in Settings › Dictation." = "The languages you chose in Settings › Dictation.";
-"The local server's model, chosen in AI Models." = "The local server's model, chosen in AI Models.";
+"The local server's model, chosen in Modes." = "The local server's model, chosen in Modes.";
 "The microphone didn't start." = "The microphone didn't start.";
 "The microphone has no input channels." = "The microphone has no input channels.";
 "The microphone stopped after an audio device changed." = "The microphone stopped after an audio device changed.";
@@ -398,6 +395,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "Translate and polish text in any of %lld languages with your AI model.";
 "Translate from" = "Translate from";
 "Translate into" = "Translate into";
+"Translate mode" = "Translate mode";
 "Translate selected text" = "Translate selected text";
 "Translate turns anything you say into %@." = "Translate turns anything you say into %@.";
 "Translate" = "Translate";
@@ -466,7 +464,6 @@
 "Words" = "Words";
 "Write instructions once and dictate in your own style." = "Write instructions once and dictate in your own style.";
 "Writing system" = "Writing system";
-"Writing" = "Writing";
 "You say" = "You say";
 "You write" = "You write";
 "You're all set" = "You're all set";
@@ -479,8 +476,8 @@
 "Your speech is recognized on this Mac." = "Your speech is recognized on this Mac.";
 "Your words appear here" = "Your words appear here";
 "Your words, audio, dictionary, and the names of apps and files." = "Your words, audio, dictionary, and the names of apps and files.";
-"add your %@ API key in Settings › AI Models" = "add your %@ API key in Settings › AI Models";
-"choose a local server and model in Settings › AI Models" = "choose a local server and model in Settings › AI Models";
+"add your %@ API key in Settings › Modes" = "add your %@ API key in Settings › Modes";
+"choose a local server and model in Settings › Modes" = "choose a local server and model in Settings › Modes";
 "days in a row" = "days in a row";
 "detected" = "detected";
 "dictations" = "dictations";

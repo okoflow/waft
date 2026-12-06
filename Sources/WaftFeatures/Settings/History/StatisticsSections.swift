@@ -2,7 +2,7 @@ import Charts
 import SwiftUI
 import WaftCore
 
-struct OverviewSettingsPane: View {
+struct StatisticsSections: View {
     let statistics: StatisticsModel
 
     var body: some View {

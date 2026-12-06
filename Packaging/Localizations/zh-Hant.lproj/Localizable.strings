@@ -18,16 +18,14 @@
 "1 week" = "1週";
 "1 year" = "1年";
 "A soft chime when recording starts and stops." = "開始和停止錄音時會發出柔和的提示音。";
-"AI Models" = "AI模型";
 "AI model" = "AI模型";
-"AI modes keep the model chosen in AI Models." = "AI模式會繼續使用在「AI模型」中選擇的模型。";
+"AI modes keep the model chosen in Modes." = "AI模式會繼續使用在「模式」中選擇的模型。";
 "AI modes need Waft+" = "AI模式需要Waft+";
 "AI modes need a %@ API key." = "AI模式需要%@ API金鑰。";
 "AI modes need a local server and model." = "AI模式需要本機伺服器和模型。";
 "AI modes" = "AI模式";
 "AI modes, editing by voice, and the translator use this model." = "AI模式、「語音編輯」和翻譯工具會使用此模型。";
 "API key" = "API金鑰";
-"About" = "關於";
 "Accessibility" = "輔助使用";
 "Accurate speech model" = "精準語音辨識模型";
 "Accurate" = "精準";
@@ -229,7 +227,6 @@
 "Open in Editor" = "在編輯器中打開";
 "Open the translator" = "打開翻譯工具";
 "Output" = "輸出";
-"Overview" = "概覽";
 "Part of the dictation is missing" = "部分聽寫內容遺失";
 "Paste into the focused field" = "貼到目前的文字欄位";
 "Pasted" = "已貼上";
@@ -361,7 +358,7 @@
 "The chosen microphone can't be used." = "無法使用所選的麥克風。";
 "The file has no sound to transcribe." = "此檔案沒有可轉錄的聲音。";
 "The languages you chose in Settings › Dictation." = "你在「設定」›「聽寫」中選擇的語言。";
-"The local server's model, chosen in AI Models." = "本機伺服器的模型，在「AI模型」中選擇。";
+"The local server's model, chosen in Modes." = "本機伺服器的模型，在「模式」中選擇。";
 "The microphone didn't start." = "麥克風未能啟動。";
 "The microphone has no input channels." = "麥克風沒有輸入聲道。";
 "The microphone stopped after an audio device changed." = "音訊裝置變更後，麥克風已停止。";
@@ -398,6 +395,7 @@
 "Translate and polish text in any of %lld languages with your AI model." = "用你的AI模型翻譯並潤飾文字，支援%lld種語言。";
 "Translate from" = "翻譯自";
 "Translate into" = "翻譯成";
+"Translate mode" = "翻譯模式";
 "Translate selected text" = "翻譯所選文字";
 "Translate turns anything you say into %@." = "「翻譯」會將你說的任何內容翻譯成%@。";
 "Translate" = "翻譯";
@@ -466,7 +464,6 @@
 "Words" = "字詞";
 "Write instructions once and dictate in your own style." = "只要寫一次指示，就能以你的風格聽寫。";
 "Writing system" = "書寫系統";
-"Writing" = "書寫";
 "You say" = "你說";
 "You write" = "你寫";
 "You're all set" = "設定完成";
@@ -479,8 +476,8 @@
 "Your speech is recognized on this Mac." = "語音會在此Mac上辨識。";
 "Your words appear here" = "你說的話會顯示在這裡";
 "Your words, audio, dictionary, and the names of apps and files." = "你說的內容、音訊、辭典，以及App和檔案的名稱。";
-"add your %@ API key in Settings › AI Models" = "請在「設定」›「AI模型」中加入你的%@ API金鑰";
-"choose a local server and model in Settings › AI Models" = "請在「設定」›「AI模型」中選擇本機伺服器和模型";
+"add your %@ API key in Settings › Modes" = "請在「設定」›「模式」中加入你的%@ API金鑰";
+"choose a local server and model in Settings › Modes" = "請在「設定」›「模式」中選擇本機伺服器和模型";
 "days in a row" = "連續天數";
 "detected" = "已偵測";
 "dictations" = "聽寫次數";

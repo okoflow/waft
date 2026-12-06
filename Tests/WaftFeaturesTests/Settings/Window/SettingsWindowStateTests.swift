@@ -5,9 +5,9 @@ import WaftCore
 struct SettingsWindowStateTests {
     @Test(arguments: [
         (SettingsPane.dictation, 1, SettingsPane.dictionary),
-        (.overview, -1, .overview),
-        (.about, 1, .about),
-        (.overview, 3, .dictionary),
+        (.dictation, -1, .dictation),
+        (.pro, 1, .pro),
+        (.dictation, 3, .translation),
     ])
     func `moves the selection by an offset within the panes`(selected: SettingsPane, offset: Int, moved: SettingsPane) {
         let state = SettingsWindowState()
@@ -22,7 +22,7 @@ struct SettingsWindowStateTests {
         let state = SettingsWindowState()
         state.editedMode = .clean
         state.editedTextTask = .fix
-        state.selection = .writing
+        state.selection = .modes
 
         #expect(state.editedMode == nil)
         #expect(state.editedTextTask == nil)
@@ -31,10 +31,10 @@ struct SettingsWindowStateTests {
     @Test(arguments: [false, true])
     func `shows Waft+ only when the feature is locked`(isUnlocked: Bool) {
         let state = SettingsWindowState()
-        state.selection = .writing
+        state.selection = .modes
 
         #expect(state.passesWaftPlusGate(isUnlocked: isUnlocked) == isUnlocked)
-        #expect(state.selection == (isUnlocked ? .writing : .pro))
+        #expect(state.selection == (isUnlocked ? .modes : .pro))
     }
 
     @Test
