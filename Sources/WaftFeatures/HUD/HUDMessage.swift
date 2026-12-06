@@ -19,7 +19,7 @@ struct HUDMessage: Equatable {
         HUDMessage(
             kind: .warning,
             title: String(localized: "Part of the dictation is missing"),
-            detail: String(localized: "Choose Retry Last Dictation in the Waft menu."),
+            detail: String(localized: "Choose Retry Last Dictation in the menu bar panel."),
         )
     }
 

@@ -63,7 +63,7 @@
 "Checking…" = "확인 중…";
 "Choose File…" = "파일 선택…";
 "Choose Languages…" = "언어 선택…";
-"Choose Retry Last Dictation in the Waft menu." = "Waft 메뉴에서 ‘마지막 받아쓰기 재시도’를 선택하세요.";
+"Choose Retry Last Dictation in the menu bar panel." = "메뉴 막대 패널에서 ‘마지막 받아쓰기 재시도’를 선택하세요.";
 "Choose" = "선택";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "본인 키로 사용하는 Claude나 OpenAI, 또는 Mac의 로컬 모델.";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI 또는 로컬 서버, 키, 지침";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "선택한 마이크를 사용할 수 없습니다.";
 "The file has no sound to transcribe." = "이 파일에는 전사할 오디오가 없습니다.";
 "The key, how to start, the microphone, and sounds" = "키, 시작 방법, 마이크, 사운드";
-"The languages you chose in Settings › Dictation." = "설정 › 받아쓰기에서 선택한 언어입니다.";
+"The languages you chose in Settings › Speech." = "설정 › 음성에서 선택한 언어입니다.";
 "The languages you speak and the speech model" = "사용하는 언어와 음성 인식 모델";
 "The local server's model, chosen above." = "위에서 선택한 로컬 서버의 모델입니다.";
 "The microphone didn't start." = "마이크를 시작하지 못했습니다.";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "‘%@’ 음성 인식 모델이 다운로드되지 않았습니다.";
 "The speech model doesn't know one of the chosen languages." = "음성 인식 모델이 선택한 언어 중 하나를 지원하지 않습니다.";
 "The speech model has no tokenizer." = "음성 인식 모델에 토크나이저가 없습니다.";
-"The speech model isn't available. Retry from the menu." = "음성 인식 모델을 사용할 수 없습니다. 메뉴에서 다시 시도하세요.";
+"The speech model isn't available. Retry from the menu bar panel." = "음성 인식 모델을 사용할 수 없습니다. 메뉴 막대 패널에서 다시 시도하세요.";
 "The speech model isn't loaded." = "음성 인식 모델이 로드되지 않았습니다.";
 "The speech model isn't ready yet." = "음성 인식 모델이 아직 준비되지 않았습니다.";
 "The translator and the shortcut that translates selected text." = "번역기와 선택한 텍스트를 번역하는 단축키입니다.";

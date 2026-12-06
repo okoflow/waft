@@ -63,7 +63,7 @@
 "Checking…" = "กำลังตรวจสอบ…";
 "Choose File…" = "เลือกไฟล์…";
 "Choose Languages…" = "เลือกภาษา…";
-"Choose Retry Last Dictation in the Waft menu." = "เลือก “ลองการป้อนตามคำบอกล่าสุดอีกครั้ง” ในเมนู Waft";
+"Choose Retry Last Dictation in the menu bar panel." = "เลือก “ลองการป้อนตามคำบอกล่าสุดอีกครั้ง” ในแผงของแถบเมนู";
 "Choose" = "เลือก";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude หรือ OpenAI ด้วยคีย์ของคุณเอง หรือโมเดลที่ทำงานบน Mac ของคุณ";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI หรือเซิร์ฟเวอร์ในเครื่อง คีย์ และคำสั่ง";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "ไม่สามารถใช้ไมโครโฟนที่เลือกได้";
 "The file has no sound to transcribe." = "ไฟล์นี้ไม่มีเสียงให้ถอด";
 "The key, how to start, the microphone, and sounds" = "ปุ่ม วิธีเริ่ม ไมโครโฟน และเสียง";
-"The languages you chose in Settings › Dictation." = "ภาษาที่คุณเลือกไว้ในการตั้งค่า › การป้อนตามคำบอก";
+"The languages you chose in Settings › Speech." = "ภาษาที่คุณเลือกไว้ในการตั้งค่า › เสียงพูด";
 "The languages you speak and the speech model" = "ภาษาที่คุณพูดและโมเดลจำเสียงพูด";
 "The local server's model, chosen above." = "โมเดลของเซิร์ฟเวอร์ในเครื่องที่เลือกไว้ด้านบน";
 "The microphone didn't start." = "ไมโครโฟนไม่เริ่มทำงาน";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "ยังไม่ได้ดาวน์โหลดโมเดลจำเสียงพูด %@";
 "The speech model doesn't know one of the chosen languages." = "โมเดลจำเสียงพูดไม่รองรับภาษาใดภาษาหนึ่งที่เลือกไว้";
 "The speech model has no tokenizer." = "โมเดลจำเสียงพูดไม่มีตัวแบ่งโทเค็น";
-"The speech model isn't available. Retry from the menu." = "โมเดลจำเสียงพูดไม่พร้อมใช้งาน ลองอีกครั้งจากเมนู";
+"The speech model isn't available. Retry from the menu bar panel." = "โมเดลจำเสียงพูดไม่พร้อมใช้งาน ลองอีกครั้งจากแผงของแถบเมนู";
 "The speech model isn't loaded." = "ยังไม่ได้โหลดโมเดลจำเสียงพูด";
 "The speech model isn't ready yet." = "โมเดลจำเสียงพูดยังไม่พร้อม";
 "The translator and the shortcut that translates selected text." = "ตัวแปลภาษาและปุ่มลัดที่แปลข้อความที่เลือก";

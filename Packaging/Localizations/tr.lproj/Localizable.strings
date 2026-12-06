@@ -63,7 +63,7 @@
 "Checking…" = "Denetleniyor…";
 "Choose File…" = "Dosya Seç…";
 "Choose Languages…" = "Dilleri Seç…";
-"Choose Retry Last Dictation in the Waft menu." = "Waft menüsünden “Son Dikteyi Yeniden Dene” komutunu seçin.";
+"Choose Retry Last Dictation in the menu bar panel." = "Menü çubuğu panelinden “Son Dikteyi Yeniden Dene” komutunu seçin.";
 "Choose" = "Seç";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Kendi anahtarınızla Claude veya OpenAI ya da Mac’inizde yerel bir model.";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI ya da yerel sunucu, anahtar ve talimatlar";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "Seçilen mikrofon kullanılamıyor.";
 "The file has no sound to transcribe." = "Dosyada yazıya çevrilecek ses yok.";
 "The key, how to start, the microphone, and sounds" = "Tuş, nasıl başlanır, mikrofon ve sesler";
-"The languages you chose in Settings › Dictation." = "Ayarlar › Dikte bölümünde seçtiğiniz diller.";
+"The languages you chose in Settings › Speech." = "Ayarlar › Konuşma bölümünde seçtiğiniz diller.";
 "The languages you speak and the speech model" = "Konuştuğunuz diller ve konuşma modeli";
 "The local server's model, chosen above." = "Yerel sunucunun modeli, yukarıda seçildi.";
 "The microphone didn't start." = "Mikrofon başlatılamadı.";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "%@ konuşma modeli indirilmemiş.";
 "The speech model doesn't know one of the chosen languages." = "Konuşma modeli seçilen dillerden birini desteklemiyor.";
 "The speech model has no tokenizer." = "Konuşma modelinde belirteçleyici yok.";
-"The speech model isn't available. Retry from the menu." = "Konuşma modeli kullanılamıyor. Menüden yeniden deneyin.";
+"The speech model isn't available. Retry from the menu bar panel." = "Konuşma modeli kullanılamıyor. Menü çubuğu panelinden yeniden deneyin.";
 "The speech model isn't loaded." = "Konuşma modeli yüklü değil.";
 "The speech model isn't ready yet." = "Konuşma modeli henüz hazır değil.";
 "The translator and the shortcut that translates selected text." = "Çevirmen ve seçili metni çeviren kestirme.";

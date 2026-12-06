@@ -63,7 +63,7 @@
 "Checking…" = "Checking…";
 "Choose File…" = "Choose File…";
 "Choose Languages…" = "Choose Languages…";
-"Choose Retry Last Dictation in the Waft menu." = "Choose Retry Last Dictation in the Waft menu.";
+"Choose Retry Last Dictation in the menu bar panel." = "Choose Retry Last Dictation in the menu bar panel.";
 "Choose" = "Choose";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude or OpenAI with your own key, or a local model on your Mac.";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI, or a local server, the key, and the instructions";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "The chosen microphone can't be used.";
 "The file has no sound to transcribe." = "The file has no sound to transcribe.";
 "The key, how to start, the microphone, and sounds" = "The key, how to start, the microphone, and sounds";
-"The languages you chose in Settings › Dictation." = "The languages you chose in Settings › Dictation.";
+"The languages you chose in Settings › Speech." = "The languages you chose in Settings › Speech.";
 "The languages you speak and the speech model" = "The languages you speak and the speech model";
 "The local server's model, chosen above." = "The local server's model, chosen above.";
 "The microphone didn't start." = "The microphone didn't start.";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "The speech model %@ isn't downloaded.";
 "The speech model doesn't know one of the chosen languages." = "The speech model doesn't know one of the chosen languages.";
 "The speech model has no tokenizer." = "The speech model has no tokenizer.";
-"The speech model isn't available. Retry from the menu." = "The speech model isn't available. Retry from the menu.";
+"The speech model isn't available. Retry from the menu bar panel." = "The speech model isn't available. Retry from the menu bar panel.";
 "The speech model isn't loaded." = "The speech model isn't loaded.";
 "The speech model isn't ready yet." = "The speech model isn't ready yet.";
 "The translator and the shortcut that translates selected text." = "The translator and the shortcut that translates selected text.";

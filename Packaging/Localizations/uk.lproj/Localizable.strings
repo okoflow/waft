@@ -63,7 +63,7 @@
 "Checking…" = "Перевірка…";
 "Choose File…" = "Вибрати файл…";
 "Choose Languages…" = "Вибрати мови…";
-"Choose Retry Last Dictation in the Waft menu." = "Виберіть «Повторити останнє диктування» в меню Waft.";
+"Choose Retry Last Dictation in the menu bar panel." = "Виберіть «Повторити останнє диктування» на панелі в смузі меню.";
 "Choose" = "Вибрати";
 "Claude or OpenAI with your own key, or a local model on your Mac." = "Claude чи OpenAI з вашим ключем або локальна модель на вашому Mac.";
 "Claude, OpenAI, or a local server, the key, and the instructions" = "Claude, OpenAI або локальний сервер, ключ та інструкції";
@@ -354,7 +354,7 @@
 "The chosen microphone can't be used." = "Не вдається використати вибраний мікрофон.";
 "The file has no sound to transcribe." = "У файлі немає звуку для розпізнавання.";
 "The key, how to start, the microphone, and sounds" = "Клавіша, спосіб запуску, мікрофон і звуки";
-"The languages you chose in Settings › Dictation." = "Мови, вибрані в Параметрах › Диктування.";
+"The languages you chose in Settings › Speech." = "Мови, вибрані в Параметрах › Мовлення.";
 "The languages you speak and the speech model" = "Мови, якими ви говорите, і модель мовлення";
 "The local server's model, chosen above." = "Модель локального сервера, вибрана вище.";
 "The microphone didn't start." = "Мікрофон не запустився.";
@@ -368,7 +368,7 @@
 "The speech model %@ isn't downloaded." = "Модель мовлення %@ не викачано.";
 "The speech model doesn't know one of the chosen languages." = "Модель мовлення не підтримує одну з вибраних мов.";
 "The speech model has no tokenizer." = "Модель мовлення не має токенізатора.";
-"The speech model isn't available. Retry from the menu." = "Модель мовлення недоступна. Повторіть спробу з меню.";
+"The speech model isn't available. Retry from the menu bar panel." = "Модель мовлення недоступна. Повторіть спробу на панелі в смузі меню.";
 "The speech model isn't loaded." = "Модель мовлення не завантажено.";
 "The speech model isn't ready yet." = "Модель мовлення ще не готова.";
 "The translator and the shortcut that translates selected text." = "Перекладач і комбінація клавіш, яка перекладає виділений текст.";

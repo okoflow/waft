@@ -173,7 +173,7 @@ private struct LanguageCard: View {
                 "Language",
                 selection: $model.language,
                 current: languageTitle,
-                description: "The languages you chose in Settings › Dictation.",
+                description: "The languages you chose in Settings › Speech.",
             ) {
                 Text("Automatic").tag(Language?.none)
 
