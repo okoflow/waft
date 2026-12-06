@@ -58,3 +58,13 @@ struct SettingsGroup<Content: View, Accessory: View>: View {
         .padding(.horizontal, Metrics.rowPadding)
     }
 }
+
+extension SettingsGroup where Accessory == EmptyView {
+    init(
+        _ title: LocalizedStringKey,
+        subtitle: LocalizedStringKey? = nil,
+        @ViewBuilder content: () -> Content,
+    ) {
+        self.init(title: title, subtitle: subtitle, needsWaftPlus: false, accessory: nil, content: content)
+    }
+}

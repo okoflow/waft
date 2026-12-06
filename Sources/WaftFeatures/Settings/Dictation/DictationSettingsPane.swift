@@ -58,11 +58,9 @@ struct DictationSettingsPane: View {
     }
 
     var body: some View {
+        DictationStartSection(settings: settings)
+
         SettingsSection("Recording") {
-            DictationStartRow(settings: settings)
-
-            RowDivider()
-
             SettingsRow("Dictation key", description: keyNote, labelsAccessory: true) {
                 KeyRecorderField(
                     purpose: .dictation,

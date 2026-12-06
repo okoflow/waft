@@ -14,7 +14,7 @@ Hold the dictation key, speak, and let go. After pasting, the HUD at the top of 
 
 ### The dictation key
 
-The dictation key is <kbd>right ⌥</kbd>. To change it, click **Dictation key** in Settings › Dictation and press Option, Command, Shift, or Control on either side, Fn (🌐), or a function key. Keys that type text and the editing key don't work. The buttons above **Dictation key** in the same pane set what the key does:
+The dictation key is <kbd>right ⌥</kbd>. To change it, click **Dictation key** in Settings › Dictation and press Option, Command, Shift, or Control on either side, Fn (🌐), or a function key. Keys that type text and the editing key don't work. **How to start** in the same pane sets what the key does:
 
 | How to start                 | What the key does                                                           |
 | ---------------------------- | --------------------------------------------------------------------------- |
