@@ -8,7 +8,6 @@ struct ModesSettingsPane: View {
     @Bindable var settings: SettingsModel
 
     let apiKeys: PerProvider<APIKeyModel>
-    let localModels: LocalModelsModel
     let shortcuts: GlobalShortcutController
     let shortcutRecorder: ShortcutRecorder
     let pro: ProModel
@@ -18,10 +17,6 @@ struct ModesSettingsPane: View {
         settings.settings.modes.map { mode in
             Choice(value: mode, title: Text(settings.settings.title(of: mode)), needsWaftPlus: pro.locks(mode))
         }
-    }
-
-    private var appIdentifiers: [String] {
-        settings.settings.appModes.bundleIdentifiers
     }
 
     var body: some View {
@@ -57,20 +52,6 @@ struct ModesSettingsPane: View {
         }
         .motion(Motion.layout, value: settings.settings.customModes)
 
-        SettingsSection("Apps", subtitle: "These apps get their own mode.") {
-            if appIdentifiers.isEmpty {
-                EmptyRow("No apps yet")
-            }
-
-            DividedForEach(appIdentifiers, id: \.self) { bundleIdentifier in
-                AppModeRow(bundleIdentifier: bundleIdentifier, settings: settings, pro: pro, state: state)
-            }
-            .rowTransition()
-        } footer: {
-            Button("Add App…", action: chooseApp)
-        }
-        .motion(Motion.layout, value: appIdentifiers)
-
         SettingsSection("Shortcut", subtitle: "It works in any app.") {
             ShortcutRow(action: .modeCycle, settings: settings, shortcuts: shortcuts, recorder: shortcutRecorder)
         }
@@ -83,8 +64,6 @@ struct ModesSettingsPane: View {
                 description: "When off, Waft copies the text and you paste it yourself.",
             )
         }
-
-        AIModelSections(settings: settings, apiKeys: apiKeys, localModels: localModels)
     }
 
     private func select(_ mode: Mode) {
@@ -99,67 +78,5 @@ struct ModesSettingsPane: View {
         let custom = settings.settings.addCustomMode(named: String(localized: "New Mode"))
 
         state.editedMode = .custom(custom.id)
-    }
-
-    private func chooseApp() {
-        let panel = NSOpenPanel()
-        panel.allowedContentTypes = [.application]
-        panel.directoryURL = URL(filePath: "/Applications")
-        panel.prompt = String(localized: "Add")
-
-        guard panel.runModal() == .OK, let url = panel.url else { return }
-        guard let bundleIdentifier = Bundle(url: url)?.bundleIdentifier else {
-            Logger.settings.error("The chosen app has no bundle identifier")
-            NSSound.beep()
-
-            return
-        }
-
-        settings.settings.appModes.add(settings.settings.mode, for: bundleIdentifier)
-    }
-}
-
-private struct AppModeRow: View {
-    let bundleIdentifier: String
-    let settings: SettingsModel
-    let pro: ProModel
-    let state: SettingsWindowState
-
-    private var mode: Binding<Mode> {
-        Binding(
-            get: { settings.settings.mode(for: bundleIdentifier) },
-            set: { mode in
-                guard state.passesWaftPlusGate(isUnlocked: !pro.locks(mode)) else { return }
-
-                settings.settings.appModes.set(mode, for: bundleIdentifier)
-            },
-        )
-    }
-
-    var body: some View {
-        HStack(spacing: Metrics.iconLabelSpacing) {
-            Image(nsImage: InstalledApp.icon(of: bundleIdentifier))
-                .resizable()
-                .frame(width: Metrics.tileSize, height: Metrics.tileSize)
-                .accessibilityHidden(true)
-
-            Text(InstalledApp.name(of: bundleIdentifier))
-                .font(.rowTitle)
-
-            Spacer(minLength: Metrics.rowSpacing)
-
-            HStack(spacing: Metrics.controlSpacing) {
-                MenuPicker("Mode", selection: mode, current: settings.settings.title(of: mode.wrappedValue)) {
-                    ForEach(settings.settings.modes, id: \.self) { mode in
-                        pro.optionTitle(of: mode, in: settings.settings).tag(mode)
-                    }
-                }
-
-                RemoveButton(help: "Use the default mode in this app") {
-                    settings.settings.appModes.set(nil, for: bundleIdentifier)
-                }
-            }
-        }
-        .settingsRowPadding()
     }
 }

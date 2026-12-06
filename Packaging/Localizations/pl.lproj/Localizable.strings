@@ -18,8 +18,9 @@
 "1 week" = "1 tydzień";
 "1 year" = "1 rok";
 "A soft chime when recording starts and stops." = "Delikatny dźwięk na początku i na końcu nagrywania.";
+"AI Model" = "Model AI";
 "AI model" = "Model AI";
-"AI modes keep the model chosen in Modes." = "Tryby AI nadal używają modelu wybranego w sekcji „Tryby”.";
+"AI modes keep the model chosen in AI Model." = "Model AI AI nadal używają modelu wybranego w sekcji „Model AI”.";
 "AI modes need Waft+" = "tryby AI wymagają Waft+";
 "AI modes need a %@ API key." = "Tryby AI wymagają klucza API %@.";
 "AI modes need a local server and model." = "Tryby AI wymagają serwera lokalnego i modelu.";
@@ -318,6 +319,7 @@
 "Space" = "Spacja";
 "Speak %@ to get %@, and %@ to get %@." = "%@ jest tłumaczony na %@, a %@ na %@.";
 "Speak any of %lld languages and get another, one way or both." = "Mów w jednym z %lld języków i otrzymuj tekst w innym – w jedną stronę lub w obie.";
+"Speech Model" = "Model mowy";
 "Speech model failed" = "Błąd modelu mowy";
 "Speech model failed: %@" = "Błąd modelu mowy: %@";
 "Speech model ready" = "Model mowy gotowy";
@@ -347,7 +349,7 @@
 "The chosen microphone can't be used." = "Nie można użyć wybranego mikrofonu.";
 "The file has no sound to transcribe." = "Plik nie zawiera dźwięku do transkrypcji.";
 "The languages you chose in Settings › Dictation." = "Języki wybrane w Ustawieniach › Dyktowanie.";
-"The local server's model, chosen in Modes." = "Model serwera lokalnego, wybrany w sekcji „Tryby”.";
+"The local server's model, chosen in AI Model." = "Model serwera lokalnego, wybrany w sekcji „Model AI”.";
 "The microphone didn't start." = "Nie udało się uruchomić mikrofonu.";
 "The microphone has no input channels." = "Mikrofon nie ma kanałów wejściowych.";
 "The microphone stopped after an audio device changed." = "Mikrofon przestał działać po zmianie urządzenia audio.";
@@ -461,8 +463,8 @@
 "Your own modes" = "Własne tryby";
 "Your words appear here" = "Tutaj pojawią się Twoje słowa";
 "Your words, audio, dictionary, and the names of apps and files." = "Twoje słowa, dźwięk, słownik oraz nazwy aplikacji i plików.";
-"add your %@ API key in Settings › Modes" = "dodaj klucz API %@ w Ustawieniach › Tryby";
-"choose a local server and model in Settings › Modes" = "wybierz serwer lokalny i model w Ustawieniach › Tryby";
+"add your %@ API key in Settings › AI Model" = "dodaj klucz API %@ w Ustawieniach › Model AI";
+"choose a local server and model in Settings › AI Model" = "wybierz serwer lokalny i model w Ustawieniach › Model AI";
 "days in a row" = "liczba dni z rzędu";
 "detected" = "wykryto";
 "dictations" = "liczba dyktowań";

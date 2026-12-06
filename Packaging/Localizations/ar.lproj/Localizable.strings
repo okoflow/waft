@@ -18,8 +18,9 @@
 "1 week" = "أسبوع واحد";
 "1 year" = "سنة واحدة";
 "A soft chime when recording starts and stops." = "نغمة خفيفة عند بدء التسجيل وإيقافه.";
+"AI Model" = "نموذج الذكاء الاصطناعي";
 "AI model" = "نموذج الذكاء الاصطناعي";
-"AI modes keep the model chosen in Modes." = "تواصل أنماط الذكاء الاصطناعي استخدام النموذج المختار في الأنماط.";
+"AI modes keep the model chosen in AI Model." = "تواصل أنماط الذكاء الاصطناعي استخدام النموذج المختار في نموذج الذكاء الاصطناعي.";
 "AI modes need Waft+" = "تحتاج أنماط الذكاء الاصطناعي إلى Waft+‎";
 "AI modes need a %@ API key." = "تحتاج أنماط الذكاء الاصطناعي إلى مفتاح API من %@.";
 "AI modes need a local server and model." = "تحتاج أنماط الذكاء الاصطناعي إلى خادم محلي ونموذج.";
@@ -318,6 +319,7 @@
 "Space" = "مسافة";
 "Speak %@ to get %@, and %@ to get %@." = "تحدّث باللغة %@ لتحصل على %@، وباللغة %@ لتحصل على %@.";
 "Speak any of %lld languages and get another, one way or both." = "تحدّث بأي لغة من %lld لغة واحصل على النص بلغة أخرى، في اتجاه واحد أو في الاتجاهين.";
+"Speech Model" = "نموذج الكلام";
 "Speech model failed" = "خطأ في نموذج الكلام";
 "Speech model failed: %@" = "خطأ في نموذج الكلام: %@";
 "Speech model ready" = "نموذج الكلام جاهز";
@@ -347,7 +349,7 @@
 "The chosen microphone can't be used." = "يتعذر استخدام الميكروفون المختار.";
 "The file has no sound to transcribe." = "لا يحتوي الملف على صوت لتحويله إلى نص.";
 "The languages you chose in Settings › Dictation." = "اللغات التي اخترتها في الإعدادات › الإملاء.";
-"The local server's model, chosen in Modes." = "نموذج الخادم المحلي، المختار في الأنماط.";
+"The local server's model, chosen in AI Model." = "نموذج الخادم المحلي، المختار في نموذج الذكاء الاصطناعي.";
 "The microphone didn't start." = "لم يبدأ الميكروفون العمل.";
 "The microphone has no input channels." = "لا توجد قنوات إدخال في الميكروفون.";
 "The microphone stopped after an audio device changed." = "توقف الميكروفون بعد تغيّر أحد أجهزة الصوت.";
@@ -461,8 +463,8 @@
 "Your own modes" = "أنماطك الخاصة";
 "Your words appear here" = "ستظهر كلماتك هنا";
 "Your words, audio, dictionary, and the names of apps and files." = "كلماتك وصوتك وقاموسك وأسماء التطبيقات والملفات.";
-"add your %@ API key in Settings › Modes" = "أضف مفتاح API من %@ في الإعدادات › الأنماط";
-"choose a local server and model in Settings › Modes" = "اختر خادمًا محليًا ونموذجًا في الإعدادات › الأنماط";
+"add your %@ API key in Settings › AI Model" = "أضف مفتاح API من %@ في الإعدادات › نموذج الذكاء الاصطناعي";
+"choose a local server and model in Settings › AI Model" = "اختر خادمًا محليًا ونموذجًا في الإعدادات › نموذج الذكاء الاصطناعي";
 "days in a row" = "الأيام المتتالية";
 "detected" = "تم اكتشافها";
 "dictations" = "عمليات الإملاء";

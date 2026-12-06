@@ -18,8 +18,9 @@
 "1 week" = "1 uge";
 "1 year" = "1 år";
 "A soft chime when recording starts and stops." = "En blød klokketone, når optagelsen starter og stopper.";
+"AI Model" = "AI-model";
 "AI model" = "AI-model";
-"AI modes keep the model chosen in Modes." = "AI-tilstande bruger fortsat den model, der er valgt i Tilstande.";
+"AI modes keep the model chosen in AI Model." = "AI-tilstande bruger fortsat den model, der er valgt i AI-model.";
 "AI modes need Waft+" = "AI-tilstande kræver Waft+";
 "AI modes need a %@ API key." = "AI-tilstande kræver en API-nøgle til %@.";
 "AI modes need a local server and model." = "AI-tilstande kræver en lokal server og en model.";
@@ -318,6 +319,7 @@
 "Space" = "Mellemrum";
 "Speak %@ to get %@, and %@ to get %@." = "Tal %@ for at få %@, og %@ for at få %@.";
 "Speak any of %lld languages and get another, one way or both." = "Tal et af %lld sprog, og få et andet – i én retning eller begge.";
+"Speech Model" = "Talemodel";
 "Speech model failed" = "Fejl i talemodel";
 "Speech model failed: %@" = "Fejl i talemodel: %@";
 "Speech model ready" = "Talemodel klar";
@@ -347,7 +349,7 @@
 "The chosen microphone can't be used." = "Den valgte mikrofon kan ikke bruges.";
 "The file has no sound to transcribe." = "Arkivet indeholder ingen lyd at transskribere.";
 "The languages you chose in Settings › Dictation." = "De sprog, du har valgt i Indstillinger › Diktering.";
-"The local server's model, chosen in Modes." = "Den lokale servers model, valgt i Tilstande.";
+"The local server's model, chosen in AI Model." = "Den lokale servers model, valgt i AI-model.";
 "The microphone didn't start." = "Mikrofonen startede ikke.";
 "The microphone has no input channels." = "Mikrofonen har ingen indgangskanaler.";
 "The microphone stopped after an audio device changed." = "Mikrofonen stoppede, efter at en lydenhed blev ændret.";
@@ -461,8 +463,8 @@
 "Your own modes" = "Dine egne tilstande";
 "Your words appear here" = "Dine ord vises her";
 "Your words, audio, dictionary, and the names of apps and files." = "Dine ord, lyd, ordbogen og navnene på apps og arkiver.";
-"add your %@ API key in Settings › Modes" = "tilføj din API-nøgle til %@ i Indstillinger › Tilstande";
-"choose a local server and model in Settings › Modes" = "vælg en lokal server og en model i Indstillinger › Tilstande";
+"add your %@ API key in Settings › AI Model" = "tilføj din API-nøgle til %@ i Indstillinger › AI-model";
+"choose a local server and model in Settings › AI Model" = "vælg en lokal server og en model i Indstillinger › AI-model";
 "days in a row" = "dage i træk";
 "detected" = "genkendt";
 "dictations" = "dikteringer";

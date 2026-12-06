@@ -36,8 +36,8 @@ package enum RewriteFallback: String, Sendable {
         let name = provider.title
 
         return switch (self, provider) {
-        case (.missingKey, _): String(localized: "add your \(name) API key in Settings › Modes")
-        case (.unavailable, .localServer): String(localized: "choose a local server and model in Settings › Modes")
+        case (.missingKey, _): String(localized: "add your \(name) API key in Settings › AI Model")
+        case (.unavailable, .localServer): String(localized: "choose a local server and model in Settings › AI Model")
         case (.unavailable, .cloud): String(localized: "\(name) isn't available")
         case (.rejectedKey, _): String(localized: "\(name) rejected the API key")
         case (.offline, .localServer): String(localized: "the local server isn't running")

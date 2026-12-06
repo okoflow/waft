@@ -18,8 +18,9 @@
 "1 week" = "1 неделя";
 "1 year" = "1 год";
 "A soft chime when recording starts and stops." = "Мягкий звон в начале и в конце записи.";
+"AI Model" = "ИИ-модель";
 "AI model" = "ИИ-модель";
-"AI modes keep the model chosen in Modes." = "ИИ-режимы используют модель, выбранную в разделе «Режимы».";
+"AI modes keep the model chosen in AI Model." = "ИИ-режимы используют модель, выбранную в разделе «ИИ-модель».";
 "AI modes need Waft+" = "для ИИ-режимов нужен Waft+";
 "AI modes need a %@ API key." = "Для ИИ-режимов нужен ключ API %@.";
 "AI modes need a local server and model." = "Для ИИ-режимов нужны локальный сервер и модель.";
@@ -318,6 +319,7 @@
 "Space" = "Пробел";
 "Speak %@ to get %@, and %@ to get %@." = "%1$@ переводится на %2$@, а %3$@ — на %4$@.";
 "Speak any of %lld languages and get another, one way or both." = "Говорите на любом из %lld языков и получайте текст на другом — в одну сторону или в обе.";
+"Speech Model" = "Модель речи";
 "Speech model failed" = "Ошибка модели речи";
 "Speech model failed: %@" = "Ошибка модели речи: %@";
 "Speech model ready" = "Модель речи готова";
@@ -347,7 +349,7 @@
 "The chosen microphone can't be used." = "Не удаётся использовать выбранный микрофон.";
 "The file has no sound to transcribe." = "В файле нет звука для расшифровки.";
 "The languages you chose in Settings › Dictation." = "Языки, выбранные в Настройках › Диктовка.";
-"The local server's model, chosen in Modes." = "Модель локального сервера, выбранная в разделе «Режимы».";
+"The local server's model, chosen in AI Model." = "Модель локального сервера, выбранная в разделе «ИИ-модель».";
 "The microphone didn't start." = "Микрофон не запустился.";
 "The microphone has no input channels." = "У микрофона нет входных каналов.";
 "The microphone stopped after an audio device changed." = "Микрофон остановился после смены аудиоустройства.";
@@ -461,8 +463,8 @@
 "Your own modes" = "Свои режимы";
 "Your words appear here" = "Здесь появятся ваши слова";
 "Your words, audio, dictionary, and the names of apps and files." = "Ваши слова, аудио, словарь, названия приложений и файлов.";
-"add your %@ API key in Settings › Modes" = "добавьте ключ API %@ в Настройках › Режимы";
-"choose a local server and model in Settings › Modes" = "выберите локальный сервер и модель в Настройках › Режимы";
+"add your %@ API key in Settings › AI Model" = "добавьте ключ API %@ в Настройках › ИИ-модель";
+"choose a local server and model in Settings › AI Model" = "выберите локальный сервер и модель в Настройках › ИИ-модель";
 "days in a row" = "дн. подряд";
 "detected" = "определён";
 "dictations" = "всего диктовок";

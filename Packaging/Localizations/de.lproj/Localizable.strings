@@ -18,8 +18,9 @@
 "1 week" = "1 Woche";
 "1 year" = "1 Jahr";
 "A soft chime when recording starts and stops." = "Ein sanfter Klang zu Beginn und am Ende der Aufnahme.";
+"AI Model" = "KI-Modell";
 "AI model" = "KI-Modell";
-"AI modes keep the model chosen in Modes." = "KI-Modi behalten das Modell, das unter Modi ausgewählt ist.";
+"AI modes keep the model chosen in AI Model." = "KI-KI-Modell behalten das Modell, das unter KI-Modell ausgewählt ist.";
 "AI modes need Waft+" = "KI-Modi benötigen Waft+";
 "AI modes need a %@ API key." = "KI-Modi benötigen einen %@-API-Schlüssel.";
 "AI modes need a local server and model." = "KI-Modi benötigen einen lokalen Server und ein Modell.";
@@ -318,6 +319,7 @@
 "Space" = "Leertaste";
 "Speak %@ to get %@, and %@ to get %@." = "Gesprochenes %@ wird zu %@, gesprochenes %@ zu %@.";
 "Speak any of %lld languages and get another, one way or both." = "Sprich eine von %lld Sprachen und erhalte eine andere – in eine oder beide Richtungen.";
+"Speech Model" = "Spracherkennungsmodell";
 "Speech model failed" = "Fehler beim Spracherkennungsmodell";
 "Speech model failed: %@" = "Fehler beim Spracherkennungsmodell: %@";
 "Speech model ready" = "Spracherkennungsmodell bereit";
@@ -347,7 +349,7 @@
 "The chosen microphone can't be used." = "Das gewählte Mikrofon kann nicht verwendet werden.";
 "The file has no sound to transcribe." = "Die Datei enthält keinen Ton zum Transkribieren.";
 "The languages you chose in Settings › Dictation." = "Die Sprachen, die du unter Einstellungen › Diktieren gewählt hast.";
-"The local server's model, chosen in Modes." = "Das Modell des lokalen Servers, ausgewählt unter Modi.";
+"The local server's model, chosen in AI Model." = "Das Modell des lokalen Servers, ausgewählt unter KI-Modell.";
 "The microphone didn't start." = "Das Mikrofon ließ sich nicht starten.";
 "The microphone has no input channels." = "Das Mikrofon hat keine Eingangskanäle.";
 "The microphone stopped after an audio device changed." = "Das Mikrofon wurde angehalten, weil sich ein Audiogerät geändert hat.";
@@ -461,8 +463,8 @@
 "Your own modes" = "Eigene Modi";
 "Your words appear here" = "Deine Worte erscheinen hier";
 "Your words, audio, dictionary, and the names of apps and files." = "Deine Worte, Audio, dein Wörterbuch und die Namen von Apps und Dateien.";
-"add your %@ API key in Settings › Modes" = "füge deinen API-Schlüssel für %@ unter Einstellungen › Modi hinzu";
-"choose a local server and model in Settings › Modes" = "wähle unter Einstellungen › Modi einen lokalen Server und ein Modell aus";
+"add your %@ API key in Settings › AI Model" = "füge deinen API-Schlüssel für %@ unter Einstellungen › KI-Modell hinzu";
+"choose a local server and model in Settings › AI Model" = "wähle unter Einstellungen › KI-Modell einen lokalen Server und ein Modell aus";
 "days in a row" = "Tage in Folge";
 "detected" = "erkannt";
 "dictations" = "Diktate";

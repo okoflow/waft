@@ -18,8 +18,9 @@
 "1 week" = "1 тиждень";
 "1 year" = "1 рік";
 "A soft chime when recording starts and stops." = "Мʼякий дзвін на початку й наприкінці запису.";
+"AI Model" = "Модель ШІ";
 "AI model" = "Модель ШІ";
-"AI modes keep the model chosen in Modes." = "Режими ШІ використовують модель, вибрану в розділі «Режими».";
+"AI modes keep the model chosen in AI Model." = "Модель ШІ ШІ використовують модель, вибрану в розділі «Модель ШІ».";
 "AI modes need Waft+" = "для режимів ШІ потрібен Waft+";
 "AI modes need a %@ API key." = "Для режимів ШІ потрібен ключ API %@.";
 "AI modes need a local server and model." = "Для режимів ШІ потрібні локальний сервер і модель.";
@@ -318,6 +319,7 @@
 "Space" = "Пробіл";
 "Speak %@ to get %@, and %@ to get %@." = "%@ → %@, а %@ → %@.";
 "Speak any of %lld languages and get another, one way or both." = "Говоріть будь-якою з %lld мов і отримуйте текст іншою — в один бік або в обидва.";
+"Speech Model" = "Модель мовлення";
 "Speech model failed" = "Помилка моделі мовлення";
 "Speech model failed: %@" = "Помилка моделі мовлення: %@";
 "Speech model ready" = "Модель мовлення готова";
@@ -347,7 +349,7 @@
 "The chosen microphone can't be used." = "Не вдається використати вибраний мікрофон.";
 "The file has no sound to transcribe." = "У файлі немає звуку для розпізнавання.";
 "The languages you chose in Settings › Dictation." = "Мови, вибрані в Параметрах › Диктування.";
-"The local server's model, chosen in Modes." = "Модель локального сервера, вибрана в розділі «Режими».";
+"The local server's model, chosen in AI Model." = "Модель локального сервера, вибрана в розділі «Модель ШІ».";
 "The microphone didn't start." = "Мікрофон не запустився.";
 "The microphone has no input channels." = "Мікрофон не має вхідних каналів.";
 "The microphone stopped after an audio device changed." = "Мікрофон зупинився після зміни аудіопристрою.";
@@ -461,8 +463,8 @@
 "Your own modes" = "Власні режими";
 "Your words appear here" = "Тут зʼявляться ваші слова";
 "Your words, audio, dictionary, and the names of apps and files." = "Ваші слова, аудіо, словник, назви програм і файлів.";
-"add your %@ API key in Settings › Modes" = "додайте ключ API %@ у Параметрах › Режими";
-"choose a local server and model in Settings › Modes" = "виберіть локальний сервер і модель у Параметрах › Режими";
+"add your %@ API key in Settings › AI Model" = "додайте ключ API %@ у Параметрах › Модель ШІ";
+"choose a local server and model in Settings › AI Model" = "виберіть локальний сервер і модель у Параметрах › Модель ШІ";
 "days in a row" = "дн. поспіль";
 "detected" = "визначено";
 "dictations" = "усього диктувань";

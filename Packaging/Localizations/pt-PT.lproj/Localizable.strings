@@ -18,8 +18,9 @@
 "1 week" = "1 semana";
 "1 year" = "1 ano";
 "A soft chime when recording starts and stops." = "Um som suave quando a gravação começa e termina.";
+"AI Model" = "Modelo de IA";
 "AI model" = "Modelo de IA";
-"AI modes keep the model chosen in Modes." = "Os modos de IA continuam a usar o modelo escolhido em “Modos”.";
+"AI modes keep the model chosen in AI Model." = "Os modos de IA continuam a usar o modelo escolhido em “Modelo de IA”.";
 "AI modes need Waft+" = "os modos de IA precisam do Waft+";
 "AI modes need a %@ API key." = "Os modos de IA precisam de uma chave de API de %@.";
 "AI modes need a local server and model." = "Os modos de IA precisam de um servidor local e de um modelo.";
@@ -318,6 +319,7 @@
 "Space" = "Espaço";
 "Speak %@ to get %@, and %@ to get %@." = "O que diz em %@ é escrito em %@, e o que diz em %@, em %@.";
 "Speak any of %lld languages and get another, one way or both." = "Fale em qualquer um dos %lld idiomas e obtenha o texto noutro, num sentido ou nos dois.";
+"Speech Model" = "Modelo de fala";
 "Speech model failed" = "Falha no modelo de fala";
 "Speech model failed: %@" = "Falha no modelo de fala: %@";
 "Speech model ready" = "Modelo de fala pronto";
@@ -347,7 +349,7 @@
 "The chosen microphone can't be used." = "Não é possível usar o microfone escolhido.";
 "The file has no sound to transcribe." = "O ficheiro não tem som para transcrever.";
 "The languages you chose in Settings › Dictation." = "Os idiomas que escolheu em Definições › Ditado.";
-"The local server's model, chosen in Modes." = "O modelo do servidor local, escolhido em “Modos”.";
+"The local server's model, chosen in AI Model." = "O modelo do servidor local, escolhido em “Modelo de IA”.";
 "The microphone didn't start." = "Não foi possível iniciar o microfone.";
 "The microphone has no input channels." = "O microfone não tem canais de entrada.";
 "The microphone stopped after an audio device changed." = "O microfone parou após uma alteração nos dispositivos de áudio.";
@@ -461,8 +463,8 @@
 "Your own modes" = "Os seus próprios modos";
 "Your words appear here" = "As suas palavras aparecem aqui";
 "Your words, audio, dictionary, and the names of apps and files." = "As suas palavras, o áudio, o dicionário e os nomes de aplicações e ficheiros.";
-"add your %@ API key in Settings › Modes" = "adicione a sua chave de API de %@ em Definições › Modos";
-"choose a local server and model in Settings › Modes" = "escolha um servidor local e um modelo em Definições › Modos";
+"add your %@ API key in Settings › AI Model" = "adicione a sua chave de API de %@ em Definições › Modelo de IA";
+"choose a local server and model in Settings › AI Model" = "escolha um servidor local e um modelo em Definições › Modelo de IA";
 "days in a row" = "dias seguidos";
 "detected" = "detetado";
 "dictations" = "ditados";

@@ -26,10 +26,10 @@ The dictation key is <kbd>right ⌥</kbd>. To change it, click **Dictation key**
 
 ![Settings with the languages](../.github/screenshots/languages.jpg)
 
-Waft understands 45 languages. Add the ones you speak with **Add Language** in Settings › Dictation, and Waft detects which one you speak each time; fewer languages detect faster and more accurately. To skip detection, choose a **Spoken language** there or under **I speak** in the menu bar panel.
+Waft understands 45 languages. Add the ones you speak with **Add Language** in Settings › Languages, and Waft detects which one you speak each time; fewer languages detect faster and more accurately. To skip detection, choose a **Spoken language** there or under **I speak** in the menu bar panel.
 
 - Languages that sound alike get mixed up when enabled together, such as Russian and Ukrainian, Danish and Norwegian, Indonesian and Malay, or Serbian, Croatian, and Bosnian. Choose the one you speak as the **Spoken language**.
-- Chinese and Serbian have a **Writing system** in Settings › Dictation: Simplified or Traditional characters, and Latin or Cyrillic letters. Waft converts what you dictate, transcribe, or translate into that language into it, but not what your own modes, an edit by voice, or a fix of selected text return.
+- Chinese and Serbian have a **Writing system** in Settings › Languages: Simplified or Traditional characters, and Latin or Cyrillic letters. Waft converts what you dictate, transcribe, or translate into that language into it, but not what your own modes, an edit by voice, or a fix of selected text return.
 
 ## Modes
 
@@ -50,7 +50,7 @@ When the AI model can't be used, Waft pastes the Light text and the HUD shows "W
 
 ### Choosing the AI model
 
-Choose **Claude**, **OpenAI**, or **Local server** under **AI model** in Settings › Modes, Claude by default.
+Choose **Claude**, **OpenAI**, or **Local server** in Settings › AI Model, Claude by default.
 
 - **Claude** and **OpenAI** need an API key: paste it under **API key** and click **Save**. Create the Claude key inside a workspace in the [Claude Console](https://platform.claude.com/settings/keys) and the OpenAI key in the [OpenAI dashboard](https://platform.openai.com/settings/organization/api-keys).
 - **Local server** calls Ollama, LM Studio, llama.cpp, MLX, Jan, or any server with an OpenAI-compatible `/v1/chat/completions` endpoint. **Detect** finds a running one.
@@ -69,7 +69,7 @@ Choose **Claude**, **OpenAI**, or **Local server** under **AI model** in Setting
 - **New Mode** under **Your modes** adds a mode from a name and instructions, such as "reply as a short, friendly email and sign with my name". Where they say nothing, Waft removes hesitations, fixes grammar and punctuation, and keeps your language.
 - **Delete Mode…** removes one. Apps that used it switch to the default mode, or to Light if it was the default.
 - **Run** in **Try it** on a mode's page runs the sentence under **You say** through your AI model, without the dictionary.
-- Give an app its own mode, such as Formal in Mail, under **In *app*** in the menu bar panel while the app is in front, or **Add App…** in Settings › Modes › Apps.
+- Give an app its own mode, such as Formal in Mail, under **In *app*** in the menu bar panel while the app is in front, or **Add App…** in Settings › Apps.
 
 ## Editing by voice
 
@@ -167,6 +167,6 @@ Waft checks for updates once a day and asks before installing one. To check only
 
 Dictation, the Raw and Light modes, the dictionary, and history are free. Waft+ adds Clean, Formal, Translate, rewritten instructions, your modes, editing by voice, the translator, file transcription, and the Accurate speech model for a single payment of $13.99. **Speech model** in Settings › Dictation switches between Fast and Accurate; [The speech model](how-it-works.md#the-speech-model) compares them.
 
-Without a license, a trial unlocks Waft+ for 3 calendar days, starting on the day you first open Waft, and Settings › Waft+ shows its last day. After the trial, until you add a license in Settings › Waft+, an AI mode falls back to Light, the editing key, the translator, and file transcription say they need Waft+, and Waft recognizes speech with Fast once it is installed, as [The speech model](how-it-works.md#the-speech-model) describes. Settings › Modes and Translation then show **Unlock Waft+…** in place of the hint to set up an AI model, since a key alone unlocks nothing. **Buy for $13.99** in Settings › Waft+ opens the page that sells the license.
+Without a license, a trial unlocks Waft+ for 3 calendar days, starting on the day you first open Waft, and Settings › Waft+ shows its last day. After the trial, until you add a license in Settings › Waft+, an AI mode falls back to Light, the editing key, the translator, and file transcription say they need Waft+, and Waft recognizes speech with Fast once it is installed, as [The speech model](how-it-works.md#the-speech-model) describes. Settings › Modes, AI Model, and Translation then show **Unlock Waft+…** in place of the hint to set up an AI model, since a key alone unlocks nothing. **Buy for $13.99** in Settings › Waft+ opens the page that sells the license.
 
 The license key arrives in an email of its own from `license@okoflow.com`, apart from the payment receipt: paste it into **License key** and click **Activate**, or open the activation link in that email. Waft checks the key on your Mac, without contacting a server. **Remove License…** takes it off this Mac.
