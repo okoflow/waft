@@ -48,7 +48,7 @@ When macOS asks for your password because Waft wants to use confidential informa
 
 ## The AI modes use Light
 
-The HUD shows "Without AI"; point at it to see "Used Light mode:" and a reason, with your provider's name in place of *provider*. The next dictation tries the AI model again. The `network` category of the [log](#logs) records the HTTP status or the connection error of a failed request.
+The HUD shows "Without AI"; point at it to see "Used Light mode:", or "Not translated:" in Translate, and a reason, with your provider's name in place of *provider*. The next dictation tries the AI model again. The `network` category of the [log](#logs) records the HTTP status or the connection error of a failed request.
 
 | The reason | Fix |
 | --- | --- |

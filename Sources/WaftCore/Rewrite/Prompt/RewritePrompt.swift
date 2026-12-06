@@ -63,7 +63,7 @@ package enum RewritePrompt {
             switch request.kind {
             case let .cleanup(_, language, target, vocabulary):
                 spoken(language) + translation(into: target) + dictionary(vocabulary)
-                    + PromptTag.transcript.wrapping(request.text) + [finishedTextReminder]
+                    + PromptTag.transcript.wrapping(request.text) + [cleanupReminder(translatingInto: target)]
 
             case let .custom(_, language, vocabulary):
                 spoken(language) + dictionary(vocabulary) + PromptTag.transcript.wrapping(request.text)
@@ -111,7 +111,17 @@ package enum RewritePrompt {
     private static func textReminder(for task: TextTask) -> String {
         guard case let .translate(_, target) = task else { return finishedTextReminder }
 
-        return "Reply with the translation alone, all of it in \(targetName(for: target))."
+        return translationReminder(into: target)
+    }
+
+    private static func cleanupReminder(translatingInto target: Language?) -> String {
+        guard let target else { return finishedTextReminder }
+
+        return translationReminder(into: target)
+    }
+
+    private static func translationReminder(into target: Language) -> String {
+        "Reply with the translation alone, all of it in \(targetName(for: target))."
     }
 
     private static func targetName(for language: Language) -> String {

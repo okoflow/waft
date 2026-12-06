@@ -16,7 +16,7 @@ struct TranscriptProcessorWritingSystemTests {
 
         let processed = await process(text, mode: .translate, language: spoken, variant: variant, setup: setup, answer: reply)
 
-        #expect(processed == ProcessedText(text: answer, mode: .translate))
+        #expect((processed.text, processed.mode) == (answer, .translate))
     }
 
     @Test(arguments: [
@@ -43,7 +43,7 @@ struct TranscriptProcessorWritingSystemTests {
 
         let processed = await process("hello", mode: .translate, language: spoken, variant: variant, setup: setup, answer: reply)
 
-        #expect(processed == ProcessedText(text: expected, mode: .translate))
+        #expect((processed.text, processed.mode) == (expected, .translate))
     }
 
     @Test(arguments: [

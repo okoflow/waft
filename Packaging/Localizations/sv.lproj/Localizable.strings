@@ -143,6 +143,7 @@
 "Forever" = "För alltid";
 "Formal" = "Formellt";
 "Free trial through %@." = "Provperioden gäller till och med %@.";
+"From" = "Från";
 "General" = "Allmänt";
 "Get Started" = "Kom igång";
 "Get an API key" = "Skaffa en API-nyckel";
@@ -159,6 +160,7 @@
 "Included" = "Ingår";
 "Install Update…" = "Installera uppdatering…";
 "Instructions" = "Instruktioner";
+"Into" = "Till";
 "It works in any app." = "Det fungerar i alla appar.";
 "Keep at most" = "Behåll högst";
 "Keep dictations for" = "Behåll dikteringar i";
@@ -196,6 +198,7 @@
 "Mode: %@" = "Läge: %@";
 "Model" = "Modell";
 "Modes" = "Lägen";
+"More Languages…" = "Fler språk…";
 "Name" = "Namn";
 "Names and words that come out wrong." = "Namn och ord som blir fel.";
 "New Mode" = "Nytt läge";
@@ -215,6 +218,7 @@
 "Not checked yet" = "Inte kontrollerat än";
 "Not pasted into a password field" = "Klistrades inte in i ett lösenordsfält";
 "Not running at this address" = "Körs inte på den här adressen";
+"Not translated: %@" = "Inte översatt: %@";
 "Notices the dictation key and pastes the text where you type." = "Känner av dikteringstangenten och klistrar in texten där du skriver.";
 "Off" = "Av";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "Ollama, LM Studio, llama.cpp, MLX eller Jan på servern på den här adressen; texten skickas bara dit.";
@@ -337,6 +341,7 @@
 "Spoken language" = "Talat språk";
 "Step %lld of %lld" = "Steg %lld av %lld";
 "Suggested" = "Föreslagna";
+"Swap Languages" = "Byt plats på språken";
 "Swap languages" = "Byt plats på språken";
 "Switch to the next mode" = "Växla till nästa läge";
 "System default" = "Systemförval";
@@ -400,8 +405,11 @@
 "Translate selected text" = "Översätt markerad text";
 "Translate turns anything you say into %@." = "”Översättning” gör om allt du säger till %@.";
 "Translate" = "Översättning";
+"Translate: %@ → %@" = "Översättning: %@ → %@";
+"Translate: %@ ⇄ %@" = "Översättning: %@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "Översätter i ett eget fönster och översätter eller rättar markerad text i alla appar.";
 "Translates what you said into another language." = "Översätter det du sa till ett annat språk.";
+"Translating %@…" = "Översätter %@…";
 "Translating and fixing text is part of Waft+." = "Översättning och rättning av text ingår i Waft+.";
 "Translating…" = "Översätter…";
 "Translation" = "Översättning";

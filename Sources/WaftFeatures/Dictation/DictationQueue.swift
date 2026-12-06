@@ -69,10 +69,12 @@ final class DictationQueue {
         }
     }
 
-    private static func workingLabel(for mode: Mode) -> String {
-        guard mode == .translate else { return String(localized: "Cleaning up…") }
+    private static func workingLabel(for job: DictationJob, transcript: Transcript) -> String {
+        guard job.mode == .translate else { return String(localized: "Cleaning up…") }
 
-        return String(localized: "Translating…")
+        let direction = job.setup.translation.direction(forSpoken: transcript.language, text: transcript.text)
+
+        return String(localized: "Translating \(direction.title)…")
     }
 
     private static func describe(_ fallback: RewriteFallback?) -> String {
@@ -105,7 +107,7 @@ final class DictationQueue {
         pendingCount -= 1
 
         hud.setWorking(pendingCount > 0 ? Self.transcribingLabel : nil)
-        hud.show(outcome.message(for: job.setup.provider))
+        hud.show(outcome.message(for: job.setup.provider, requested: job.mode))
     }
 
     private func outcome(of job: DictationJob) async -> DictationOutcome {
@@ -148,7 +150,7 @@ final class DictationQueue {
         }
 
         if job.mode.usesAI, job.allowsAI {
-            hud.setWorking(Self.workingLabel(for: job.mode))
+            hud.setWorking(Self.workingLabel(for: job, transcript: transcript))
         }
 
         let processed = await processor.process(

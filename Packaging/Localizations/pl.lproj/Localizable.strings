@@ -143,6 +143,7 @@
 "Forever" = "Bez limitu";
 "Formal" = "Formalny";
 "Free trial through %@." = "Bezpłatny okres próbny trwa do %@ włącznie.";
+"From" = "Z";
 "General" = "Ogólne";
 "Get Started" = "Zaczynamy";
 "Get an API key" = "Uzyskaj klucz API";
@@ -159,6 +160,7 @@
 "Included" = "Dostępne";
 "Install Update…" = "Zainstaluj uaktualnienie…";
 "Instructions" = "Instrukcje";
+"Into" = "Na";
 "It works in any app." = "Działa w każdej aplikacji.";
 "Keep at most" = "Przechowuj najwyżej";
 "Keep dictations for" = "Okres przechowywania";
@@ -196,6 +198,7 @@
 "Mode: %@" = "Tryb: %@";
 "Model" = "Model";
 "Modes" = "Tryby";
+"More Languages…" = "Więcej języków…";
 "Name" = "Nazwa";
 "Names and words that come out wrong." = "Nazwy i słowa, które są źle rozpoznawane.";
 "New Mode" = "Nowy tryb";
@@ -215,6 +218,7 @@
 "Not checked yet" = "Jeszcze nie sprawdzono";
 "Not pasted into a password field" = "Nie wklejono do pola hasła";
 "Not running at this address" = "Pod tym adresem serwer nie działa";
+"Not translated: %@" = "Nie przetłumaczono: %@";
 "Notices the dictation key and pastes the text where you type." = "Wykrywa klawisz dyktowania i wkleja tekst tam, gdzie piszesz.";
 "Off" = "Wył.";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "Ollama, LM Studio, llama.cpp, MLX lub Jan na serwerze pod tym adresem – tekst trafia tylko tam.";
@@ -337,6 +341,7 @@
 "Spoken language" = "Język mowy";
 "Step %lld of %lld" = "Krok %lld z %lld";
 "Suggested" = "Sugerowane";
+"Swap Languages" = "Zamień języki";
 "Swap languages" = "Zamień języki";
 "Switch to the next mode" = "Przełącz na następny tryb";
 "System default" = "Domyślny systemowy";
@@ -400,8 +405,11 @@
 "Translate selected text" = "Przetłumacz zaznaczony tekst";
 "Translate turns anything you say into %@." = "„Tłumaczenie” przekłada wszystko, co powiesz, na %@.";
 "Translate" = "Tłumaczenie";
+"Translate: %@ → %@" = "Tłumaczenie: %@ → %@";
+"Translate: %@ ⇄ %@" = "Tłumaczenie: %@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "Tłumaczy w osobnym oknie i tłumaczy lub poprawia zaznaczony tekst w każdej aplikacji.";
 "Translates what you said into another language." = "Tłumaczy to, co mówisz, na inny język.";
+"Translating %@…" = "Tłumaczę %@…";
 "Translating and fixing text is part of Waft+." = "Tłumaczenie i poprawianie tekstu są częścią Waft+.";
 "Translating…" = "Tłumaczę…";
 "Translation" = "Tłumaczenie";

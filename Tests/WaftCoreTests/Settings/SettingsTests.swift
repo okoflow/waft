@@ -112,6 +112,7 @@ struct SettingsTests {
         settings.localServer = LocalServer(baseURL: "http://localhost:1234/v1", model: "qwen")
         settings.instructions.set("Be brief.", for: .clean)
         settings.translation = Translation(target: .german, twoWayLanguage: .english)
+        settings.translationSource = .russian
         settings.translator.translation = Translation(target: .english, twoWayLanguage: .hebrew)
         settings.translator.source = .hebrew
         settings.translator.instructions.set("Keep it short.", for: .translate)

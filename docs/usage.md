@@ -26,7 +26,7 @@ The dictation key is <kbd>right ⌥</kbd>. To change it, click **Dictation key**
 
 ![Settings with the languages](../.github/screenshots/languages.jpg)
 
-Waft understands 45 languages. Add the ones you speak with **Add Language** in Settings › Dictation, and Waft detects which one you speak each time; fewer languages detect faster and more accurately. To skip detection, choose a **Spoken language** there or in the **Language** menu.
+Waft understands 45 languages. Add the ones you speak with **Add Language** in Settings › Dictation, and Waft detects which one you speak each time; fewer languages detect faster and more accurately. To skip detection, choose a **Spoken language** there or in the **Language** menu. Translate keeps its own spoken language, as [Modes](#modes) describes.
 
 - Languages that sound alike get mixed up when enabled together, such as Russian and Ukrainian, Danish and Norwegian, Indonesian and Malay, or Serbian, Croatian, and Bosnian. Choose the one you speak as the **Spoken language**.
 - Chinese and Serbian have a **Writing system** in Settings › Dictation: Simplified or Traditional characters, and Latin or Cyrillic letters. Waft converts what you dictate, transcribe, or translate into that language into it, but not what your own modes, an edit by voice, or a fix of selected text return.
@@ -43,6 +43,8 @@ Light is the default. Choose a mode under **Mode** in the menu or in Settings �
 | Formal | Clean in a polite business tone, keeping how you address the reader (*du* or *Sie*) | Yes |
 | Translate | Translates into **Translate into** in Settings › Writing, English by default. **Two-way with** adds a second language, so with English and Russian each comes out in the other | Yes |
 | Your modes | Follow the instructions you wrote | Yes |
+
+In Translate, the menu shows **Translate** in place of **Language**, such as "Translate: Automatic → English". **From** sets the language you speak, detected by default, and **Into** the language of the result; the spoken language chosen for the other modes doesn't apply. **Swap Languages** swaps the two once **From** names a language, and **More Languages…** opens Settings › Writing. With **Two-way with**, Waft also goes by the alphabet of what it heard, so a short phrase in Russian that Whisper takes for English still comes out in English. The HUD names the direction, such as "Russian → English".
 
 When the AI model can't be used, Waft pastes the Light text and the HUD shows "Without AI". [The AI modes use Light](troubleshooting.md#the-ai-modes-use-light) lists the reasons.
 

@@ -2,7 +2,8 @@ package struct RewriteSetup: Sendable {
     package let provider: ModelProvider
     package let instructions: String
 
-    let translation: Translation
+    package let translation: Translation
+
     let writingVariants: WritingVariants
 
     private let cloudModels: PerProvider<CloudModel>

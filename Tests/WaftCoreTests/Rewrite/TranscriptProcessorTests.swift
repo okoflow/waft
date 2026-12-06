@@ -183,7 +183,9 @@ struct TranscriptProcessorTests {
 
         let request = try #require(await log.requests.first)
 
-        #expect(processed == ProcessedText(text: "Bis morgen.", mode: .translate))
+        let direction = TranslationDirection(source: .english, target: .german)
+
+        #expect(processed == ProcessedText(text: "Bis morgen.", mode: .translate, translation: direction))
         #expect(RewritePrompt.userMessage(for: request).contains("Translate into: German."))
     }
 

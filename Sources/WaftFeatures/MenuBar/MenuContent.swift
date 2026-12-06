@@ -35,7 +35,11 @@ struct MenuContent: View {
             AppModeMenu(app: app, settings: model.settings, pro: model.pro) { model.showSettings(.pro) }
         }
 
-        LanguageMenu(settings: model.settings) { model.showSettings(.dictation) }
+        if model.settings.settings.mode(for: model.frontmostApp.app?.bundleIdentifier) == .translate {
+            TranslateMenu(settings: model.settings) { model.showSettings(.writing) }
+        } else {
+            LanguageMenu(settings: model.settings) { model.showSettings(.dictation) }
+        }
 
         Divider()
 

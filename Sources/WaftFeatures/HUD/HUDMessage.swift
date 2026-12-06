@@ -25,6 +25,7 @@ struct HUDMessage: Equatable {
 
     let kind: Kind
     let title: String
+    let caption: String?
     let detail: String?
 
     var isCopyable: Bool {
@@ -48,9 +49,10 @@ struct HUDMessage: Equatable {
         return max(Self.glanceTime, Self.readingTime(of: [detail]))
     }
 
-    init(kind: Kind, title: String, detail: String? = nil) {
+    init(kind: Kind, title: String, caption: String? = nil, detail: String? = nil) {
         self.kind = kind
         self.title = title
+        self.caption = caption
         self.detail = detail
     }
 

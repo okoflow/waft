@@ -170,7 +170,7 @@ struct DictationQueueTests {
     @Test(arguments: [
         (Mode.clean, ModelProvider.cloud(.claude), String?.none, "Cleaning up…"),
         (.formal, .localServer, nil, "Cleaning up…"),
-        (.translate, .cloud(.claude), nil, "Translating…"),
+        (.translate, .cloud(.claude), nil, "Translating English → English…"),
         (.clean, .cloud(.openAI), "Meeting at noon", "Editing…"),
     ])
     func `shows the phase of the job while it rewrites`(
@@ -280,6 +280,6 @@ extension DictationQueueTests {
     }
 
     private func shown(_ outcome: DictationOutcome) -> HUDContent {
-        .message(outcome.message(for: .cloud(.claude)))
+        .message(outcome.message(for: .cloud(.claude), requested: .light))
     }
 }

@@ -143,6 +143,7 @@
 "Forever" = "Altijd";
 "Formal" = "Formeel";
 "Free trial through %@." = "Gratis proefperiode loopt tot en met %@.";
+"From" = "Van";
 "General" = "Algemeen";
 "Get Started" = "Aan de slag";
 "Get an API key" = "Vraag een API-sleutel aan";
@@ -159,6 +160,7 @@
 "Included" = "Inbegrepen";
 "Install Update…" = "Installeer update…";
 "Instructions" = "Instructies";
+"Into" = "Naar";
 "It works in any app." = "Het werkt in elke app.";
 "Keep at most" = "Bewaar maximaal";
 "Keep dictations for" = "Bewaar dictaten";
@@ -196,6 +198,7 @@
 "Mode: %@" = "Modus: %@";
 "Model" = "Model";
 "Modes" = "Modi";
+"More Languages…" = "Meer talen…";
 "Name" = "Naam";
 "Names and words that come out wrong." = "Namen en woorden die verkeerd worden herkend.";
 "New Mode" = "Nieuwe modus";
@@ -215,6 +218,7 @@
 "Not checked yet" = "Nog niet gecontroleerd";
 "Not pasted into a password field" = "Niet geplakt in een wachtwoordveld";
 "Not running at this address" = "Niet actief op dit adres";
+"Not translated: %@" = "Niet vertaald: %@";
 "Notices the dictation key and pastes the text where you type." = "Herkent de dicteertoets en plakt de tekst waar je typt.";
 "Off" = "Uit";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "Ollama, LM Studio, llama.cpp, MLX of Jan op de server op dit adres; de tekst gaat alleen daarheen.";
@@ -337,6 +341,7 @@
 "Spoken language" = "Gesproken taal";
 "Step %lld of %lld" = "Stap %lld van %lld";
 "Suggested" = "Suggesties";
+"Swap Languages" = "Wissel talen om";
 "Swap languages" = "Wissel talen om";
 "Switch to the next mode" = "Schakel naar de volgende modus";
 "System default" = "Systeemstandaard";
@@ -400,8 +405,11 @@
 "Translate selected text" = "Vertaal geselecteerde tekst";
 "Translate turns anything you say into %@." = "‘Vertalen’ zet alles wat je zegt om in het %@.";
 "Translate" = "Vertalen";
+"Translate: %@ → %@" = "Vertalen: %@ → %@";
+"Translate: %@ ⇄ %@" = "Vertalen: %@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "Vertaalt in een eigen venster en vertaalt of verbetert geselecteerde tekst in elke app.";
 "Translates what you said into another language." = "Vertaalt wat je zei naar een andere taal.";
+"Translating %@…" = "Vertalen %@…";
 "Translating and fixing text is part of Waft+." = "Tekst vertalen en verbeteren hoort bij Waft+.";
 "Translating…" = "Vertalen…";
 "Translation" = "Vertaling";

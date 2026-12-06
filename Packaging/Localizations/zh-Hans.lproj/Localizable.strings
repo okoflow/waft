@@ -143,6 +143,7 @@
 "Forever" = "永久";
 "Formal" = "正式";
 "Free trial through %@." = "免费试用有效期至%@（含当天）。";
+"From" = "源语言";
 "General" = "通用";
 "Get Started" = "开始使用";
 "Get an API key" = "获取API密钥";
@@ -159,6 +160,7 @@
 "Included" = "已包含";
 "Install Update…" = "安装更新…";
 "Instructions" = "指令";
+"Into" = "目标语言";
 "It works in any app." = "在任何App中都能使用。";
 "Keep at most" = "最多保留";
 "Keep dictations for" = "听写保留时长";
@@ -196,6 +198,7 @@
 "Mode: %@" = "模式：%@";
 "Model" = "模型";
 "Modes" = "模式";
+"More Languages…" = "更多语言…";
 "Name" = "名称";
 "Names and words that come out wrong." = "识别有误的名称和词语。";
 "New Mode" = "新建模式";
@@ -215,6 +218,7 @@
 "Not checked yet" = "尚未检查";
 "Not pasted into a password field" = "未粘贴到密码栏";
 "Not running at this address" = "此地址无响应";
+"Not translated: %@" = "未翻译：%@";
 "Notices the dictation key and pastes the text where you type." = "检测听写键，并将文本粘贴到你正在输入的位置。";
 "Off" = "关闭";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "此地址服务器上的Ollama、LM Studio、llama.cpp、MLX或Jan，文本只会发送到该服务器。";
@@ -337,6 +341,7 @@
 "Spoken language" = "识别语言";
 "Step %lld of %lld" = "第%lld步，共%lld步";
 "Suggested" = "建议";
+"Swap Languages" = "交换语言";
 "Swap languages" = "交换语言";
 "Switch to the next mode" = "切换到下一个模式";
 "System default" = "系统默认";
@@ -400,8 +405,11 @@
 "Translate selected text" = "翻译所选文本";
 "Translate turns anything you say into %@." = "“翻译”模式会将你说的所有内容译成%@。";
 "Translate" = "翻译";
+"Translate: %@ → %@" = "翻译：%@ → %@";
+"Translate: %@ ⇄ %@" = "翻译：%@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "在独立窗口中翻译，也能在任何App中翻译或修正所选文本。";
 "Translates what you said into another language." = "将你说的内容翻译成另一种语言。";
+"Translating %@…" = "正在翻译 %@…";
 "Translating and fixing text is part of Waft+." = "翻译和修正文本是Waft+的功能。";
 "Translating…" = "正在翻译…";
 "Translation" = "翻译";
