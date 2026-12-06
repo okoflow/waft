@@ -10,6 +10,7 @@ extension Font {
     static let rowTitle = Font.system(size: 13)
     static let rowDetail = Font.system(size: 11)
     static let control = Font.system(size: 13)
+    static let selectedControl = Font.system(size: 13, weight: .semibold)
     static let prominentControl = Font.system(size: 13, weight: .medium)
     static let editor = Font.system(size: 12)
     static let practice = Font.system(size: 15)

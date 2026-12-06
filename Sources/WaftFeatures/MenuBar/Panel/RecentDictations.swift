@@ -24,8 +24,9 @@ struct RecentDictations: View {
                 Spacer(minLength: 0)
 
                 Button("Show History", action: showHistory)
-                    .buttonStyle(.link)
+                    .buttonStyle(.plain)
                     .font(.rowDetail)
+                    .foregroundStyle(Palette.accentText)
             }
 
             if entries.isEmpty, canCopyLatest {
@@ -35,7 +36,7 @@ struct RecentDictations: View {
                 Text("No dictations yet")
                     .detailText()
             } else {
-                SettingsCard {
+                SettingsCard(fill: Palette.panelCard) {
                     DividedForEach(entries, id: \.date) { entry in
                         RecentRow(
                             entry: entry,
@@ -75,12 +76,12 @@ private struct RecentRow: View {
             HStack(spacing: Metrics.controlSpacing) {
                 Text(entry.preview)
                     .lineLimit(1)
-                    .foregroundStyle(isNewest ? Color.primary : Palette.secondaryText)
+                    .foregroundStyle(.primary)
 
                 Spacer(minLength: 0)
 
                 trailing
-                    .foregroundStyle(isNewest || isCopied ? Palette.accent : Palette.secondaryText)
+                    .foregroundStyle(isNewest || isCopied ? Palette.accentText : Palette.secondaryText)
             }
             .font(.rowDetail)
             .padding(.horizontal, Metrics.rowPadding)

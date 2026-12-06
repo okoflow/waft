@@ -7,16 +7,14 @@ struct ChoiceButtonStyle: ButtonStyle {
         let shape = RoundedRectangle(cornerRadius: Metrics.controlRadius, style: .continuous)
 
         configuration.label
-            .font(.control)
+            .font(isSelected ? .selectedControl : .control)
             .lineLimit(1)
-            .foregroundStyle(.primary)
+            .foregroundStyle(isSelected ? Color.white : Color.primary)
             .padding(.horizontal, Metrics.choicePadding)
             .frame(maxWidth: .infinity, minHeight: Metrics.controlHeight)
             .background {
                 if isSelected {
-                    shape
-                        .fill(Palette.choice)
-                        .shadow(color: .black.opacity(0.12), radius: 1, y: 1)
+                    shape.fill(Palette.accentFill.opacity(configuration.isPressed ? Palette.pressedOpacity : 1))
                 } else if configuration.isPressed {
                     shape.fill(Palette.controlPressed)
                 }

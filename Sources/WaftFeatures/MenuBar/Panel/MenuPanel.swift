@@ -39,5 +39,6 @@ struct MenuPanel: View {
         }
         .padding(Metrics.panelPadding)
         .frame(width: Metrics.panelWidth)
+        .background(Palette.panel)
     }
 }

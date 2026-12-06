@@ -94,7 +94,7 @@
 "Couldn't translate the text" = "Не вдалося перекласти текст";
 "Counted on this Mac: words and time, never the text." = "Підраховуються на цьому Mac: слова й час, але ніколи не текст.";
 "Day" = "День";
-"Default" = "Основний";
+"Default (%@)" = "Основний (%@)";
 "Delete Mode" = "Видалити режим";
 "Delete Mode…" = "Видалити режим…";
 "Delete “%@”?" = "Видалити «%@»?";

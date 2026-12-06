@@ -145,7 +145,8 @@ Four shortcuts work in any app. To change one, click it and press a key with Com
 Waft lives in the menu bar and shows in the Dock only while Settings, the setup guide, the file transcription window, or an update prompt is open. Clicking its icon opens a panel:
 
 - The line on top says whether Waft is ready and which key starts a dictation. Above it, a button such as **Finish Setup…** or **Install Update…** shows when something needs you.
-- **Mode**, **I speak**, and **In *app*** are rows of buttons: the highlighted one applies, and a click on another switches to it. **Translate into** joins them while Translate applies, and **+** opens the list of languages in Settings › Speech. A row that doesn't fit wraps to a second line.
+- **Mode** and **I speak** are rows of buttons: the highlighted one applies, and a click on another switches to it. **Translate into** joins them while Translate applies, and **+** opens the list of languages in Settings › Speech. A row that doesn't fit wraps to a second line.
+- **In *app*** shows the mode of the app in front and opens a menu to give it a mode of its own, or **Default** to follow **Mode**.
 - **Recent** lists your last three dictations; click one to copy it, or **Show History** for the rest. With nothing in the history, **Copy Last Dictation** copies the latest text, pasted or not, within 10 minutes of the dictation.
 - At the bottom are **Transcribe File…**, **Translator…**, Settings, and Quit. **⋯** holds **Unlock Waft+…** and **Check for Updates…** when they apply.
 

@@ -1,9 +1,11 @@
 import SwiftUI
 
 struct SettingsCard<Content: View>: View {
+    private let fill: Color
     private let content: Content
 
-    init(@ViewBuilder content: () -> Content) {
+    init(fill: Color = Palette.card, @ViewBuilder content: () -> Content) {
+        self.fill = fill
         self.content = content()
     }
 
@@ -14,7 +16,7 @@ struct SettingsCard<Content: View>: View {
             content
         }
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Palette.card, in: shape)
+        .background(fill, in: shape)
         .clipShape(shape)
         .overlay {
             shape.strokeBorder(Palette.cardBorder, lineWidth: 1)
