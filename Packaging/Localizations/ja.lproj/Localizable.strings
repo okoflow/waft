@@ -219,6 +219,7 @@
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on this Mac; the text never leaves it." = "このMac上のOllama、LM Studio、llama.cpp、MLX、Janを使用します。テキストがMacの外に出ることはありません。";
 "On macOS 27, Accessibility is under Device Control and Data Access." = "macOS 27では、アクセシビリティは「デバイスの制御とデータへのアクセス」にあります。";
 "On-device dictation for macOS with AI cleanup." = "AIで文章を整える、オンデバイスのmacOS用音声入力。";
+"Open Settings…" = "設定を開く…";
 "Open Translator" = "翻訳ツールを開く";
 "Open Waft again to get to Settings." = "設定を開くには、Waftをもう一度開いてください。";
 "Open at login" = "ログイン時に開く";
@@ -484,6 +485,7 @@
 "left ⌃" = "左⌃";
 "left ⌘" = "左⌘";
 "left ⌥" = "左⌥";
+"macOS doesn't count Waft yet. In System Settings, remove Waft with − and add it again." = "macOSがまだWaftを認識していません。「システム設定」で−を押してWaftを削除し、もう一度追加してください。";
 "right ⇧" = "右⇧";
 "right ⌃" = "右⌃";
 "right ⌘" = "右⌘";

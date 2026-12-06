@@ -40,6 +40,7 @@ struct WelcomeStep: View {
                         permission: .accessibility,
                         monitor: model.permissions,
                         description: .verbatim(Permission.accessibility.purpose),
+                        relaunch: model.relaunch,
                     )
                 }
 

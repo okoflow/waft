@@ -148,6 +148,10 @@ package final class AppModel {
         windows.showTranslator(for: self)
     }
 
+    func relaunch() {
+        lifecycle.relaunch()
+    }
+
     func quit() {
         lifecycle.quit()
     }

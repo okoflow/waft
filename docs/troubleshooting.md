@@ -10,6 +10,10 @@ When macOS says it can't verify that Waft is free of malware, allow it once with
 
 When macOS asks for your password because Waft wants to use confidential information stored in `com.okoflow.waft` in your keychain, Waft is moving an API key or the license key that an older version kept there into its file, as [What Waft keeps](privacy.md#what-waft-keeps) describes. Enter your password and click **Allow**: Waft deletes the item from the keychain and doesn't ask again. If you click **Deny**, the key stays in the keychain and Waft works as if it had none until you allow it or add the key again in Settings.
 
+## Accessibility is on, but Waft asks for it
+
+When Waft is turned on under Accessibility in System Settings but Waft still shows **Allow…**, or "macOS doesn't count Waft yet", the switch belongs to an older copy of Waft with another signature, such as a build you made yourself or one signed by another key. Updates through Waft keep the signature, so they keep the permission. In System Settings, select Waft under Accessibility, remove it with −, add it again with +, and click **Relaunch** in Waft. Waft shows **Open Settings…** and **Relaunch** next to **Accessibility** once you've asked for it and come back without it.
+
 ## The dictation or editing key does nothing
 
 | Symptom | Fix |

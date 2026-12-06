@@ -9,6 +9,7 @@ struct GeneralSettingsPane: View {
     let permissions: PermissionMonitor
     let interfaceLanguage: InterfaceLanguageModel
     let updates: UpdatesModel
+    let relaunch: () -> Void
 
     private var menuBarNote: LocalizedStringKey? {
         settings.settings.showsMenuBarIcon ? nil : "Open Waft again to get to Settings."
@@ -26,7 +27,12 @@ struct GeneralSettingsPane: View {
 
         SettingsSection("Permissions", subtitle: "Waft needs both to type for you.") {
             DividedForEach(Permission.allCases, id: \.self) { permission in
-                PermissionRow(permission: permission, monitor: permissions, description: .verbatim(permission.purpose))
+                PermissionRow(
+                    permission: permission,
+                    monitor: permissions,
+                    description: .verbatim(permission.purpose),
+                    relaunch: relaunch,
+                )
             }
         }
 

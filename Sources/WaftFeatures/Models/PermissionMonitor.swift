@@ -1,4 +1,4 @@
-import Foundation
+import AppKit
 import Observation
 import WaftCore
 
@@ -6,9 +6,13 @@ import WaftCore
 final class PermissionMonitor {
     @ObservationIgnored var onChange: (() -> Void)?
 
+    private(set) var needsAccessibilityReAdded = false
+
     private var statuses: [Permission: PermissionStatus] = [:]
 
     @ObservationIgnored private var timer: Timer?
+    @ObservationIgnored private var activationObserver: (any NSObjectProtocol)?
+    @ObservationIgnored private var hasRequestedAccessibility = false
 
     private let provider: any PermissionProvider
     private let pollInterval: TimeInterval
@@ -37,6 +41,10 @@ final class PermissionMonitor {
     func request(_ permission: Permission) async {
         await provider.request(permission)
 
+        if permission == .accessibility {
+            hasRequestedAccessibility = true
+        }
+
         refresh()
     }
 
@@ -44,11 +52,26 @@ final class PermissionMonitor {
         guard timer == nil else { return }
 
         schedulePolling()
+
+        activationObserver = NotificationCenter.default
+            .addObserver(forName: NSApplication.didBecomeActiveNotification, object: nil, queue: .main) { [weak self] _ in
+                MainActor.assumeIsolated { self?.appDidBecomeActive() }
+            }
+    }
+
+    func appDidBecomeActive() {
+        refresh()
+
+        needsAccessibilityReAdded = hasRequestedAccessibility && !status(of: .accessibility).isGranted
     }
 
     func refresh() {
         let latest = Dictionary(uniqueKeysWithValues: Permission.allCases.map { ($0, provider.status(of: $0)) })
         guard latest != statuses else { return }
+
+        if latest[.accessibility] == .granted {
+            needsAccessibilityReAdded = false
+        }
 
         statuses = latest
 
