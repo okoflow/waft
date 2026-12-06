@@ -94,7 +94,10 @@ private struct AppModeRow: View {
     }
 
     private var selection: Binding<Mode?> {
-        Binding(get: { ownMode }, set: select)
+        Binding(
+            get: { ownMode },
+            set: { mode in select(mode) },
+        )
     }
 
     var body: some View {
