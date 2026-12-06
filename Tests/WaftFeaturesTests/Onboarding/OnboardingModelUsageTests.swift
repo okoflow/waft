@@ -6,11 +6,11 @@ struct OnboardingModelUsageTests {
     private let settings = SettingsModel.inMemory()
 
     @Test(arguments: [(true, UsageSharing.allowed), (false, .declined)])
-    func `asks about usage data before the last step and keeps the answer`(shares: Bool, sharing: UsageSharing) async {
+    func `asks about usage data before the last step and keeps the answer`(shares: Bool, sharing: UsageSharing) {
         let onboarding = model()
 
-        await onboarding.proceed()
-        await onboarding.proceed()
+        onboarding.proceed()
+        onboarding.proceed()
 
         #expect(onboarding.step == .usage)
         #expect(settings.settings.usageSharing == .undecided)
@@ -22,11 +22,11 @@ struct OnboardingModelUsageTests {
     }
 
     @Test
-    func `goes back to the question so the answer can change`() async {
+    func `goes back to the question so the answer can change`() {
         let onboarding = model()
 
-        await onboarding.proceed()
-        await onboarding.proceed()
+        onboarding.proceed()
+        onboarding.proceed()
         onboarding.answerUsage(shares: true)
         onboarding.goBack()
 
