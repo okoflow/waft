@@ -11,7 +11,7 @@ package struct InterfaceLanguageStore: ValueStore {
     private let domainName: String
 
     package init() {
-        self.init(defaults: .standard, domainName: AppIdentity.bundleIdentifier)
+        self.init(defaults: .standard, domainName: AppIdentity.storageIdentifier)
     }
 
     init(defaults: UserDefaults, domainName: String) {
