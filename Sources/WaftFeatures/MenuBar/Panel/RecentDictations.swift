@@ -81,7 +81,7 @@ private struct RecentRow: View {
                 Spacer(minLength: 0)
 
                 trailing
-                    .foregroundStyle(isNewest || isCopied ? Palette.accentText : Palette.secondaryText)
+                    .foregroundStyle([isNewest, isCopied].contains(true) ? Palette.accentText : Palette.secondaryText)
             }
             .font(.rowDetail)
             .padding(.horizontal, Metrics.rowPadding)

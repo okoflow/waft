@@ -43,7 +43,7 @@ package enum SettingsPane: CaseIterable {
     }
 
     var needsWaftPlus: Bool {
-        self == .translation || self == .aiModel
+        [.translation, .aiModel].contains(self)
     }
 
     var symbolName: String {

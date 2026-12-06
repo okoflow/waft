@@ -62,7 +62,9 @@ final class PermissionMonitor {
     func appDidBecomeActive() {
         refresh()
 
-        needsAccessibilityReAdded = hasRequestedAccessibility && !status(of: .accessibility).isGranted
+        guard hasRequestedAccessibility else { return }
+
+        needsAccessibilityReAdded = !status(of: .accessibility).isGranted
     }
 
     func refresh() {
