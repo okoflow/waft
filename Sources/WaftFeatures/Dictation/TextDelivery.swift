@@ -6,10 +6,10 @@ struct TextDelivery {
         case copied
         case keptOutOfPasswordField
 
-        func message(showing text: String, detail: String? = nil) -> HUDMessage {
+        func message(showing text: String, detail: String? = nil, caption: String? = nil) -> HUDMessage {
             switch self {
-            case .pasted: HUDMessage(kind: .pasted, title: text, detail: detail)
-            case .copied: HUDMessage(kind: .copied, title: text, detail: detail)
+            case .pasted: HUDMessage(kind: .pasted, title: text, caption: caption, detail: detail)
+            case .copied: HUDMessage(kind: .copied, title: text, caption: caption, detail: detail)
             case .keptOutOfPasswordField: .keptOutOfPasswordField(text)
             }
         }

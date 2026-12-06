@@ -215,6 +215,7 @@
 "Not checked yet" = "Ikke kontrollert ennå";
 "Not pasted into a password field" = "Ikke limt inn i et passordfelt";
 "Not running at this address" = "Kjører ikke på denne adressen";
+"Not translated: %@" = "Ikke oversatt: %@";
 "Notices the dictation key and pastes the text where you type." = "Registrerer dikteringstasten og limer inn teksten der du skriver.";
 "Off" = "Av";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "Ollama, LM Studio, llama.cpp, MLX eller Jan på tjeneren på denne adressen; teksten sendes bare dit.";
@@ -402,6 +403,7 @@
 "Translate" = "Oversetting";
 "Translates in its own window, and translates or fixes selected text in any app." = "Oversetter i eget vindu, og oversetter eller korrigerer markert tekst i alle apper.";
 "Translates what you said into another language." = "Oversetter det du sa, til et annet språk.";
+"Translating %@…" = "Oversetter %@…";
 "Translating and fixing text is part of Waft+." = "Oversetting og korrigering av tekst er en del av Waft+.";
 "Translating…" = "Oversetter…";
 "Translation" = "Oversetting";

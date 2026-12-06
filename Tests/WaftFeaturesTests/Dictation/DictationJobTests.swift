@@ -26,6 +26,16 @@ struct DictationJobTests {
         #expect(job.setup.instructions.contains(instructions))
     }
 
+    @Test(arguments: [(Mode.clean, Language?.some(.english)), (.translate, nil)])
+    func `recognizes a translation without the language pinned for the other modes`(mode: Mode, language: Language?) {
+        let job = DictationJob.recorded { settings in
+            settings.languages = LanguageSelection.preferred(by: ["ru"]).pinning(.english)
+            settings.mode = mode
+        }
+
+        #expect(job.language == language)
+    }
+
     @Test(arguments: [(SecureFieldState.secure, true), (.notSecure, false)])
     func `knows from its target whether a password field had focus when the recording began`(
         state: SecureFieldState,

@@ -28,6 +28,10 @@ package enum RewriteFallback: String, Sendable {
         String(localized: "Used Light mode: \(reason(for: provider))")
     }
 
+    package func translationMessage(for provider: ModelProvider) -> String {
+        String(localized: "Not translated: \(reason(for: provider))")
+    }
+
     package func reason(for provider: ModelProvider) -> String {
         let name = provider.title
 

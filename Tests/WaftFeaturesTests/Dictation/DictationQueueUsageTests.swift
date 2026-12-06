@@ -56,7 +56,10 @@ struct DictationQueueUsageTests {
         queue.submit(.recorded())
 
         #expect(await Poll
-            .until(timeout: .seconds(5)) { hud.content == .message(DictationOutcome.noSpeech.message(for: .cloud(.claude))) })
+            .until(timeout: .seconds(5)) { hud.content == .message(DictationOutcome.noSpeech.message(
+                for: .cloud(.claude),
+                requested: .light,
+            )) })
         #expect(usage.isEmpty)
     }
 

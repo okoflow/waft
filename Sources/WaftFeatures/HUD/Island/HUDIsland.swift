@@ -138,6 +138,10 @@ private struct MessageCard: View {
     private var measuredLines: [(String, NSFont)] {
         var lines = [(message.title, Self.titleFont)]
 
+        if let caption = message.caption {
+            lines.append((caption, Self.detailFont))
+        }
+
         if let detail = message.detail {
             lines.append((detail, Self.detailFont))
         }
@@ -197,6 +201,13 @@ private struct MessageCard: View {
                     .lineLimit(3)
                     .mask(fade)
                     .contentDirection(of: message.title)
+
+                if let caption = message.caption {
+                    Text(caption)
+                        .font(Font(Self.detailFont))
+                        .foregroundStyle(.secondary)
+                        .lineLimit(1)
+                }
 
                 if let detail = message.detail {
                     Text(detail)

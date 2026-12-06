@@ -17,7 +17,7 @@ struct DictationOutcomeTests {
         title: String,
         detail: String?,
     ) {
-        #expect(outcome.message(for: .cloud(.claude)) == HUDMessage(kind: kind, title: title, detail: detail))
+        #expect(outcome.message(for: .cloud(.claude), requested: .clean) == HUDMessage(kind: kind, title: title, detail: detail))
     }
 
     @Test(arguments: [
@@ -36,6 +36,26 @@ struct DictationOutcomeTests {
     ) {
         let outcome = DictationOutcome.delivered(delivery, ProcessedText(text: "Hi.", mode: .light, fallback: reason))
 
-        #expect(outcome.message(for: .cloud(.claude)) == HUDMessage(kind: kind, title: "Hi.", detail: detail))
+        #expect(outcome.message(for: .cloud(.claude), requested: .clean) == HUDMessage(kind: kind, title: "Hi.", detail: detail))
+    }
+
+    @Test
+    func `names the direction of a translation`() {
+        let direction = TranslationDirection(source: .russian, target: .english)
+        let outcome = DictationOutcome.delivered(.pasted, ProcessedText(text: "Hi.", mode: .translate, translation: direction))
+
+        let message = outcome.message(for: .cloud(.claude), requested: .translate)
+
+        #expect(message == HUDMessage(kind: .pasted, title: "Hi.", caption: direction.title))
+    }
+
+    @Test
+    func `says a translation that fell back was not translated`() {
+        let outcome = DictationOutcome.delivered(.pasted, ProcessedText(text: "Привет.", mode: .light, fallback: .timeout))
+
+        let message = outcome.message(for: .cloud(.claude), requested: .translate)
+
+        #expect(message.detail == RewriteFallback.timeout.translationMessage(for: .cloud(.claude)))
+        #expect(message.caption == nil)
     }
 }

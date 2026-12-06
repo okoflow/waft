@@ -215,6 +215,7 @@
 "Not checked yet" = "Ще не перевірено";
 "Not pasted into a password field" = "Не вставлено в поле пароля";
 "Not running at this address" = "За цією адресою сервер не працює";
+"Not translated: %@" = "Не перекладено: %@";
 "Notices the dictation key and pastes the text where you type." = "Відстежує клавішу диктування й вставляє текст туди, де ви друкуєте.";
 "Off" = "Вимкнено";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "Ollama, LM Studio, llama.cpp, MLX або Jan на сервері за цією адресою — текст передається лише туди.";
@@ -402,6 +403,7 @@
 "Translate" = "Переклад";
 "Translates in its own window, and translates or fixes selected text in any app." = "Перекладає у власному вікні, а також перекладає або виправляє виділений текст у будь-якій програмі.";
 "Translates what you said into another language." = "Перекладає сказане на іншу мову.";
+"Translating %@…" = "Переклад %@…";
 "Translating and fixing text is part of Waft+." = "Переклад і виправлення тексту входять до Waft+.";
 "Translating…" = "Переклад…";
 "Translation" = "Переклад";

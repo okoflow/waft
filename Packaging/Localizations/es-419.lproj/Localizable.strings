@@ -215,6 +215,7 @@
 "Not checked yet" = "Aún sin verificar";
 "Not pasted into a password field" = "No se pegó en un campo de contraseña";
 "Not running at this address" = "No responde en esta dirección";
+"Not translated: %@" = "No se tradujo: %@";
 "Notices the dictation key and pastes the text where you type." = "Detecta la tecla de dictado y pega el texto donde escribes.";
 "Off" = "Ninguno";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "Ollama, LM Studio, llama.cpp, MLX o Jan en el servidor de esta dirección; el texto solo va allí.";
@@ -402,6 +403,7 @@
 "Translate" = "Traducción";
 "Translates in its own window, and translates or fixes selected text in any app." = "Traduce en su propia ventana y traduce o corrige el texto seleccionado en cualquier app.";
 "Translates what you said into another language." = "Traduce lo que dijiste a otro idioma.";
+"Translating %@…" = "Traduciendo %@…";
 "Translating and fixing text is part of Waft+." = "Traducir y corregir texto forma parte de Waft+.";
 "Translating…" = "Traduciendo…";
 "Translation" = "Traducción";

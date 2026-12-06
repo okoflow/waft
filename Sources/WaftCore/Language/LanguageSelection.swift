@@ -9,6 +9,10 @@ package struct LanguageSelection: Codable, Equatable, Sendable {
             return pinned
         }
 
+        return onlyLanguage
+    }
+
+    package var onlyLanguage: Language? {
         guard languages.count == 1 else { return nil }
 
         return languages.first

@@ -26,7 +26,7 @@ struct DictationJob {
         let mode = settings.mode(for: target.bundleIdentifier)
 
         self.samples = samples
-        language = settings.languages.forcedLanguage
+        language = settings.spokenLanguage(for: mode)
         variants = settings.writingVariants
         self.mode = mode
         setup = settings.rewriteSetup(for: mode)

@@ -44,6 +44,8 @@ Light is the default. Choose a mode under **Mode** in the menu or in Settings �
 | Translate | Translates into **Translate into** in Settings › Writing, English by default. **Two-way with** adds a second language, so with English and Russian each comes out in the other | Yes |
 | Your modes | Follow the instructions you wrote | Yes |
 
+In Translate, a **Spoken language** that is also **Translate into** doesn't apply, and Waft detects the language you speak. With **Two-way with**, Waft also goes by the alphabet of what it heard, so a short phrase in Russian that Whisper takes for English still comes out in English. The HUD names the direction, such as "Russian → English".
+
 When the AI model can't be used, Waft pastes the Light text and the HUD shows "Without AI". [The AI modes use Light](troubleshooting.md#the-ai-modes-use-light) lists the reasons.
 
 ### Choosing the AI model

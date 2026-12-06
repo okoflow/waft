@@ -8,6 +8,7 @@ package struct TranscriptProcessor: Sendable {
     private static func kind(
         for mode: Mode,
         language: Language,
+        translation: TranslationDirection?,
         vocabulary: [String],
         setup: RewriteSetup,
     ) -> RewriteRequest.Kind {
@@ -15,22 +16,26 @@ package struct TranscriptProcessor: Sendable {
         case .custom:
             .custom(instructions: setup.instructions, language: language, vocabulary: vocabulary)
 
-        case .translate:
+        case .raw, .light, .clean, .formal, .translate:
             .cleanup(
                 instructions: setup.instructions,
-                language: language,
-                target: setup.translation.target(forSpoken: language),
+                language: spokenLanguage(language, translation: translation),
+                target: translation?.target,
                 vocabulary: vocabulary,
             )
-
-        case .raw, .light, .clean, .formal:
-            .cleanup(instructions: setup.instructions, language: language, target: nil, vocabulary: vocabulary)
         }
+    }
+
+    private static func spokenLanguage(_ recognized: Language, translation: TranslationDirection?) -> Language {
+        guard let translation else { return recognized }
+
+        return translation.source
     }
 
     private static func writingVariant(
         of transcript: Transcript,
         after processed: ProcessedText,
+        translation: TranslationDirection?,
         setup: RewriteSetup,
     ) -> WritingVariant? {
         switch processed.mode {
@@ -38,7 +43,7 @@ package struct TranscriptProcessor: Sendable {
             nil
 
         case .translate:
-            setup.writingVariants.variant(for: setup.translation.target(forSpoken: transcript.language))
+            translation.flatMap { setup.writingVariants.variant(for: $0.target) }
 
         case .raw, .light, .clean, .formal:
             transcript.variant
@@ -60,11 +65,15 @@ package struct TranscriptProcessor: Sendable {
             return ProcessedText(text: snippet, mode: .raw)
         }
 
-        let kind = allowsAI ? Self.kind(for: mode, language: language, vocabulary: vocabulary.promptTerms, setup: setup) : nil
+        let translation = mode == .translate ? setup.translation.direction(forSpoken: language, text: corrected) : nil
+
+        let kind = allowsAI
+            ? Self.kind(for: mode, language: language, translation: translation, vocabulary: vocabulary.promptTerms, setup: setup)
+            : nil
 
         let processed = await apply(mode, to: corrected, language: language, rewriting: kind, setup: setup)
 
-        let variant = Self.writingVariant(of: transcript, after: processed, setup: setup)
+        let variant = Self.writingVariant(of: transcript, after: processed, translation: translation, setup: setup)
 
         let written = processed.text.written(in: variant, keeping: vocabulary.promptTerms)
 
@@ -72,7 +81,12 @@ package struct TranscriptProcessor: Sendable {
 
         let finished = vocabulary.expandingSnippets(in: recorrected, language: language)
 
-        return ProcessedText(text: finished, mode: processed.mode, fallback: processed.fallback)
+        return ProcessedText(
+            text: finished,
+            mode: processed.mode,
+            fallback: processed.fallback,
+            translation: processed.mode == .translate ? translation : nil,
+        )
     }
 
     package func edit(

@@ -215,6 +215,7 @@
 "Not checked yet" = "尚未检查";
 "Not pasted into a password field" = "未粘贴到密码栏";
 "Not running at this address" = "此地址无响应";
+"Not translated: %@" = "未翻译：%@";
 "Notices the dictation key and pastes the text where you type." = "检测听写键，并将文本粘贴到你正在输入的位置。";
 "Off" = "关闭";
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on the server at this address; the text goes only there." = "此地址服务器上的Ollama、LM Studio、llama.cpp、MLX或Jan，文本只会发送到该服务器。";
@@ -402,6 +403,7 @@
 "Translate" = "翻译";
 "Translates in its own window, and translates or fixes selected text in any app." = "在独立窗口中翻译，也能在任何App中翻译或修正所选文本。";
 "Translates what you said into another language." = "将你说的内容翻译成另一种语言。";
+"Translating %@…" = "正在翻译 %@…";
 "Translating and fixing text is part of Waft+." = "翻译和修正文本是Waft+的功能。";
 "Translating…" = "正在翻译…";
 "Translation" = "翻译";

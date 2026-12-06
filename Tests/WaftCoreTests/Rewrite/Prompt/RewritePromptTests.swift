@@ -28,24 +28,31 @@ struct RewritePromptTests {
         <transcript>
         hola
         </transcript>
-        Reply with the finished text alone.
+        Reply with the translation alone, all of it in \(name).
         """
 
         #expect(RewritePrompt.userMessage(for: request) == expected)
     }
 
     @Test(arguments: [
-        (RewriteRequest.cleanup("we ship weft", target: .german, vocabulary: ["Waft", " ", "API"]), "Translate into: German.\n"),
-        (.custom("we ship weft", vocabulary: ["Waft", " ", "API"]), ""),
+        (
+            RewriteRequest.cleanup("we ship weft", target: .german, vocabulary: ["Waft", " ", "API"]),
+            "Translate into: German.\n",
+            "Reply with the translation alone, all of it in German.",
+        ),
+        (.custom("we ship weft", vocabulary: ["Waft", " ", "API"]), "", "Reply with the finished text alone."),
     ])
-    func `lists the dictionary of the speaker before the transcript`(request: RewriteRequest, translation: String) {
+    func `lists the dictionary of the speaker before the transcript`(
+        request: RewriteRequest,
+        translation: String,
+        reminder: String,
+    ) {
         let expected = "Spoken language: English.\n" + translation + """
         Speaker's dictionary: Waft, API.
         <transcript>
         we ship weft
         </transcript>
-        Reply with the finished text alone.
-        """
+        """ + "\n" + reminder
 
         #expect(RewritePrompt.userMessage(for: request) == expected)
     }
