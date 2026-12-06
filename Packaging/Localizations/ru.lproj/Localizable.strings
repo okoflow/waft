@@ -8,6 +8,9 @@
 "%@ rejected the API key" = "%@ не принимает ключ API";
 "%@ returned an error" = "%@ сообщает об ошибке";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@ звучат похоже. Если Waft их путает, выберите один из них как язык речи.";
+"%@ · %@ → %@" = "%@ · %@ → %@";
+"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
+"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · меньше ошибок, в %lld–%lld раза медленнее";
 "%@ · quickest" = "%@ · самая быстрая";
 "%@'s answer couldn't be used" = "не удалось использовать ответ (%@)";
@@ -53,7 +56,6 @@
 "Apps that use this mode go back to the default mode." = "Приложения с этим режимом вернутся к режиму по умолчанию.";
 "Apps" = "Приложения";
 "Audio and video files, transcribed on this Mac." = "Аудио и видео расшифровываются прямо на этом Mac.";
-"Automatic (%@)" = "Автоматически (%@)";
 "Automatic" = "Автоматически";
 "Back" = "Назад";
 "Both lists are saved as a JSON file you can edit." = "Оба списка хранятся в файле JSON, который можно править.";
@@ -143,7 +145,6 @@
 "Forever" = "Бессрочно";
 "Formal" = "Деловой";
 "Free trial through %@." = "Пробный период действует по %@ включительно.";
-"From" = "С языка";
 "General" = "Основные";
 "Get Started" = "Начать";
 "Get an API key" = "Получить ключ API";
@@ -157,10 +158,10 @@
 "Hold" = "Удерживать";
 "How often you use each feature, never your words or audio." = "Только то, как часто вы используете каждую функцию. Ваши слова и аудио не передаются.";
 "How to start" = "Как начинать";
+"I speak" = "Я говорю";
 "Included" = "Доступно";
 "Install Update…" = "Установить обновление…";
 "Instructions" = "Инструкции";
-"Into" = "На язык";
 "It works in any app." = "Работает в любом приложении.";
 "Keep at most" = "Хранить не больше";
 "Keep dictations for" = "Срок хранения";
@@ -169,7 +170,6 @@
 "Key %lld" = "Клавиша %lld";
 "Key saved" = "Ключ сохранён";
 "Language" = "Язык";
-"Language: %@" = "Язык: %@";
 "Languages" = "Языки";
 "Last %lld days" = "Последние %lld дней";
 "Left Command" = "Левый Command";
@@ -198,7 +198,6 @@
 "Mode: %@" = "Режим: %@";
 "Model" = "Модель";
 "Modes" = "Режимы";
-"More Languages…" = "Другие языки…";
 "Name" = "Название";
 "Names and words that come out wrong." = "Имена и слова, которые распознаются неверно.";
 "New Mode" = "Новый режим";
@@ -341,7 +340,6 @@
 "Spoken language" = "Язык речи";
 "Step %lld of %lld" = "Шаг %lld из %lld";
 "Suggested" = "Рекомендуемые";
-"Swap Languages" = "Поменять языки местами";
 "Swap languages" = "Поменять языки местами";
 "Switch to the next mode" = "Переключить на следующий режим";
 "System default" = "Как в системе";
@@ -405,8 +403,6 @@
 "Translate selected text" = "Перевести выделенный текст";
 "Translate turns anything you say into %@." = "Режим «Перевод» переводит всё сказанное на %@.";
 "Translate" = "Перевод";
-"Translate: %@ → %@" = "Перевод: %@ → %@";
-"Translate: %@ ⇄ %@" = "Перевод: %@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "Переводит в своём окне, а также переводит или исправляет выделенный текст в любом приложении.";
 "Translates what you said into another language." = "Переводит сказанное на другой язык.";
 "Translating %@…" = "Перевожу %@…";

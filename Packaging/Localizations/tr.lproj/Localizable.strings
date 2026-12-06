@@ -8,6 +8,9 @@
 "%@ rejected the API key" = "%@ API anahtarını reddetti";
 "%@ returned an error" = "%@ bir hata döndürdü";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@ birbirine benziyor. Waft bunları karıştırırsa birini konuşulan dil olarak seçin.";
+"%@ · %@ → %@" = "%@ · %@ → %@";
+"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
+"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · daha az hata, %lld–%lld kat daha yavaş";
 "%@ · quickest" = "%@ · en hızlı";
 "%@'s answer couldn't be used" = "%@ kullanılamayan bir yanıt döndürdü";
@@ -53,7 +56,6 @@
 "Apps that use this mode go back to the default mode." = "Bu modu kullanan uygulamalar saptanmış moda döner.";
 "Apps" = "Uygulamalar";
 "Audio and video files, transcribed on this Mac." = "Bu Mac’te yazıya çevrilen ses ve video dosyaları.";
-"Automatic (%@)" = "Otomatik (%@)";
 "Automatic" = "Otomatik";
 "Back" = "Geri";
 "Both lists are saved as a JSON file you can edit." = "İki liste de düzenleyebileceğiniz bir JSON dosyasında saklanır.";
@@ -143,7 +145,6 @@
 "Forever" = "Süresiz";
 "Formal" = "Resmî";
 "Free trial through %@." = "Ücretsiz denemenin son günü: %@.";
-"From" = "Kaynak";
 "General" = "Genel";
 "Get Started" = "Başla";
 "Get an API key" = "API anahtarı al";
@@ -157,10 +158,10 @@
 "Hold" = "Basılı tut";
 "How often you use each feature, never your words or audio." = "Her özelliği ne sıklıkta kullandığınız; sözleriniz veya sesiniz asla.";
 "How to start" = "Başlatma yöntemi";
+"I speak" = "Konuştuğum dil";
 "Included" = "Dahil";
 "Install Update…" = "Güncellemeyi Yükle…";
 "Instructions" = "Talimatlar";
-"Into" = "Hedef";
 "It works in any app." = "Her uygulamada çalışır.";
 "Keep at most" = "Saklama sınırı";
 "Keep dictations for" = "Saklama süresi";
@@ -169,7 +170,6 @@
 "Key %lld" = "Tuş %lld";
 "Key saved" = "Anahtar kaydedildi";
 "Language" = "Dil";
-"Language: %@" = "Dil: %@";
 "Languages" = "Diller";
 "Last %lld days" = "Son %lld gün";
 "Left Command" = "Sol Komut";
@@ -198,7 +198,6 @@
 "Mode: %@" = "Mod: %@";
 "Model" = "Model";
 "Modes" = "Modlar";
-"More Languages…" = "Diğer Diller…";
 "Name" = "Ad";
 "Names and words that come out wrong." = "Yanlış tanınan adlar ve sözcükler.";
 "New Mode" = "Yeni Mod";
@@ -341,7 +340,6 @@
 "Spoken language" = "Konuşulan dil";
 "Step %lld of %lld" = "Adım %lld / %lld";
 "Suggested" = "Önerilen";
-"Swap Languages" = "Dillerin Yerini Değiştir";
 "Swap languages" = "Dillerin yerini değiştir";
 "Switch to the next mode" = "Sonraki moda geç";
 "System default" = "Sistem saptanmışı";
@@ -405,8 +403,6 @@
 "Translate selected text" = "Seçili metni çevir";
 "Translate turns anything you say into %@." = "“Çeviri” modu söylediğiniz her şeyi %@ diline çevirir.";
 "Translate" = "Çeviri";
-"Translate: %@ → %@" = "Çeviri: %@ → %@";
-"Translate: %@ ⇄ %@" = "Çeviri: %@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "Kendi penceresinde çevirir, seçili metni her uygulamada çevirir veya düzeltir.";
 "Translates what you said into another language." = "Söylediklerinizi başka bir dile çevirir.";
 "Translating %@…" = "Çevriliyor: %@…";

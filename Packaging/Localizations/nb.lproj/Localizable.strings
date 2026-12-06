@@ -8,6 +8,9 @@
 "%@ rejected the API key" = "%@ avviste API-nøkkelen";
 "%@ returned an error" = "%@ svarte med en feil";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@ høres like ut. Hvis Waft blander dem sammen, velger du ett av dem som talespråk.";
+"%@ · %@ → %@" = "%@ · %@ → %@";
+"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
+"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · færre feil, %lld–%lld× tregere";
 "%@ · quickest" = "%@ · raskest";
 "%@'s answer couldn't be used" = "svaret fra %@ kunne ikke brukes";
@@ -53,7 +56,6 @@
 "Apps that use this mode go back to the default mode." = "Apper som bruker denne modusen, går tilbake til standardmodusen.";
 "Apps" = "Apper";
 "Audio and video files, transcribed on this Mac." = "Lyd- og videofiler, transkribert på denne Macen.";
-"Automatic (%@)" = "Automatisk (%@)";
 "Automatic" = "Automatisk";
 "Back" = "Tilbake";
 "Both lists are saved as a JSON file you can edit." = "Begge listene lagres i en JSON-fil som du kan redigere.";
@@ -143,7 +145,6 @@
 "Forever" = "For evig";
 "Formal" = "Formell";
 "Free trial through %@." = "Den gratis prøveperioden varer til og med %@.";
-"From" = "Fra";
 "General" = "Generelt";
 "Get Started" = "Kom i gang";
 "Get an API key" = "Skaff en API-nøkkel";
@@ -157,10 +158,10 @@
 "Hold" = "Hold nede";
 "How often you use each feature, never your words or audio." = "Hvor ofte du bruker hver funksjon, aldri ordene dine eller lyd.";
 "How to start" = "Slik starter du";
+"I speak" = "Jeg snakker";
 "Included" = "Inkludert";
 "Install Update…" = "Installer oppdatering…";
 "Instructions" = "Instruksjoner";
-"Into" = "Til";
 "It works in any app." = "Den fungerer i alle apper.";
 "Keep at most" = "Behold høyst";
 "Keep dictations for" = "Behold dikteringer i";
@@ -169,7 +170,6 @@
 "Key %lld" = "Tast %lld";
 "Key saved" = "Nøkkel lagret";
 "Language" = "Språk";
-"Language: %@" = "Språk: %@";
 "Languages" = "Språk";
 "Last %lld days" = "Siste %lld dager";
 "Left Command" = "Venstre Kommando-tast";
@@ -198,7 +198,6 @@
 "Mode: %@" = "Modus: %@";
 "Model" = "Modell";
 "Modes" = "Moduser";
-"More Languages…" = "Flere språk…";
 "Name" = "Navn";
 "Names and words that come out wrong." = "Navn og ord som blir feil.";
 "New Mode" = "Ny modus";
@@ -341,7 +340,6 @@
 "Spoken language" = "Talespråk";
 "Step %lld of %lld" = "Trinn %lld av %lld";
 "Suggested" = "Forslag";
-"Swap Languages" = "Bytt om språkene";
 "Swap languages" = "Bytt om språkene";
 "Switch to the next mode" = "Bytt til neste modus";
 "System default" = "Systemstandard";
@@ -405,8 +403,6 @@
 "Translate selected text" = "Oversett markert tekst";
 "Translate turns anything you say into %@." = "«Oversetting» gjør om alt du sier til %@.";
 "Translate" = "Oversetting";
-"Translate: %@ → %@" = "Oversetting: %@ → %@";
-"Translate: %@ ⇄ %@" = "Oversetting: %@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "Oversetter i eget vindu, og oversetter eller korrigerer markert tekst i alle apper.";
 "Translates what you said into another language." = "Oversetter det du sa, til et annet språk.";
 "Translating %@…" = "Oversetter %@…";

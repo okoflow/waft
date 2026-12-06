@@ -8,6 +8,9 @@
 "%@ rejected the API key" = "%@ не приймає ключ API";
 "%@ returned an error" = "%@ повертає помилку";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@ звучать схоже. Якщо Waft їх плутає, виберіть одну з них як мову диктування.";
+"%@ · %@ → %@" = "%@ · %@ → %@";
+"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
+"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · менше помилок, у %lld–%lld рази повільніша";
 "%@ · quickest" = "%@ · найшвидша";
 "%@'s answer couldn't be used" = "не вдалося використати відповідь (%@)";
@@ -53,7 +56,6 @@
 "Apps that use this mode go back to the default mode." = "Програми з цим режимом повернуться до основного режиму.";
 "Apps" = "Програми";
 "Audio and video files, transcribed on this Mac." = "Аудіо- та відеофайли розпізнаються прямо на цьому Mac.";
-"Automatic (%@)" = "Автоматично (%@)";
 "Automatic" = "Автоматично";
 "Back" = "Назад";
 "Both lists are saved as a JSON file you can edit." = "Обидва списки зберігаються у файлі JSON, який можна редагувати.";
@@ -143,7 +145,6 @@
 "Forever" = "Завжди";
 "Formal" = "Діловий";
 "Free trial through %@." = "Безкоштовний пробний період діє до %@ включно.";
-"From" = "З мови";
 "General" = "Загальні";
 "Get Started" = "Почати";
 "Get an API key" = "Отримати ключ API";
@@ -157,10 +158,10 @@
 "Hold" = "Утримувати";
 "How often you use each feature, never your words or audio." = "Лише те, як часто ви користуєтеся кожною функцією. Ваші слова й аудіо не передаються.";
 "How to start" = "Як почати";
+"I speak" = "Я говорю";
 "Included" = "Доступно";
 "Install Update…" = "Інсталювати оновлення…";
 "Instructions" = "Інструкції";
-"Into" = "На мову";
 "It works in any app." = "Працює в будь-якій програмі.";
 "Keep at most" = "Зберігати не більше";
 "Keep dictations for" = "Зберігати диктування";
@@ -169,7 +170,6 @@
 "Key %lld" = "Клавіша %lld";
 "Key saved" = "Ключ збережено";
 "Language" = "Мова";
-"Language: %@" = "Мова: %@";
 "Languages" = "Мови";
 "Last %lld days" = "Останні %lld днів";
 "Left Command" = "Command зліва";
@@ -198,7 +198,6 @@
 "Mode: %@" = "Режим: %@";
 "Model" = "Модель";
 "Modes" = "Режими";
-"More Languages…" = "Інші мови…";
 "Name" = "Назва";
 "Names and words that come out wrong." = "Імена й слова, які розпізнаються неправильно.";
 "New Mode" = "Новий режим";
@@ -341,7 +340,6 @@
 "Spoken language" = "Мова диктування";
 "Step %lld of %lld" = "Крок %lld з %lld";
 "Suggested" = "Рекомендовані";
-"Swap Languages" = "Поміняти мови місцями";
 "Swap languages" = "Поміняти мови місцями";
 "Switch to the next mode" = "Перемкнути на наступний режим";
 "System default" = "Як у системі";
@@ -405,8 +403,6 @@
 "Translate selected text" = "Перекласти виділений текст";
 "Translate turns anything you say into %@." = "«Переклад» перекладає все сказане. Мова перекладу: %@.";
 "Translate" = "Переклад";
-"Translate: %@ → %@" = "Переклад: %@ → %@";
-"Translate: %@ ⇄ %@" = "Переклад: %@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "Перекладає у власному вікні, а також перекладає або виправляє виділений текст у будь-якій програмі.";
 "Translates what you said into another language." = "Перекладає сказане на іншу мову.";
 "Translating %@…" = "Переклад %@…";

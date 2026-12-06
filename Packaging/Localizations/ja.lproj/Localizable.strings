@@ -8,6 +8,9 @@
 "%@ rejected the API key" = "%@がAPIキーを拒否しました";
 "%@ returned an error" = "%@がエラーを返しました";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@は発音が似ています。Waftが混同する場合は、いずれかを話す言語として選択してください。";
+"%@ · %@ → %@" = "%@ · %@ → %@";
+"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
+"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · 誤りが少なく、%lld〜%lld倍遅い";
 "%@ · quickest" = "%@ · 最速";
 "%@'s answer couldn't be used" = "%@の応答を使用できませんでした";
@@ -53,7 +56,6 @@
 "Apps that use this mode go back to the default mode." = "このモードを使っているアプリはデフォルトのモードに戻ります。";
 "Apps" = "アプリ";
 "Audio and video files, transcribed on this Mac." = "オーディオファイルやビデオファイルを、このMac上で文字起こしします。";
-"Automatic (%@)" = "自動（%@）";
 "Automatic" = "自動";
 "Back" = "戻る";
 "Both lists are saved as a JSON file you can edit." = "どちらのリストも、編集できるJSONファイルとして保存されます。";
@@ -143,7 +145,6 @@
 "Forever" = "無期限";
 "Formal" = "フォーマル";
 "Free trial through %@." = "無料トライアルは%@までです。";
-"From" = "翻訳元";
 "General" = "一般";
 "Get Started" = "始める";
 "Get an API key" = "APIキーを取得";
@@ -157,10 +158,10 @@
 "Hold" = "長押し";
 "How often you use each feature, never your words or audio." = "各機能の使用回数のみ。話した内容や音声は含まれません。";
 "How to start" = "開始方法";
+"I speak" = "話す言語";
 "Included" = "利用可能";
 "Install Update…" = "アップデートをインストール…";
 "Instructions" = "指示";
-"Into" = "翻訳先";
 "It works in any app." = "どのアプリでも使えます。";
 "Keep at most" = "最大保存件数";
 "Keep dictations for" = "保存期間";
@@ -169,7 +170,6 @@
 "Key %lld" = "キー%lld";
 "Key saved" = "キーを保存済み";
 "Language" = "言語";
-"Language: %@" = "言語：%@";
 "Languages" = "言語";
 "Last %lld days" = "過去%lld日間";
 "Left Command" = "左Command";
@@ -198,7 +198,6 @@
 "Mode: %@" = "モード：%@";
 "Model" = "モデル";
 "Modes" = "モード";
-"More Languages…" = "ほかの言語…";
 "Name" = "名前";
 "Names and words that come out wrong." = "正しく認識されない名前や単語を登録します。";
 "New Mode" = "新規モード";
@@ -341,7 +340,6 @@
 "Spoken language" = "話す言語";
 "Step %lld of %lld" = "ステップ%lld（全%lldステップ）";
 "Suggested" = "候補";
-"Swap Languages" = "言語を入れ替え";
 "Swap languages" = "言語を入れ替え";
 "Switch to the next mode" = "次のモードに切り替え";
 "System default" = "システムデフォルト";
@@ -405,8 +403,6 @@
 "Translate selected text" = "選択したテキストを翻訳";
 "Translate turns anything you say into %@." = "「翻訳」モードでは、話した内容がすべて%@に翻訳されます。";
 "Translate" = "翻訳";
-"Translate: %@ → %@" = "翻訳：%@ → %@";
-"Translate: %@ ⇄ %@" = "翻訳：%@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "専用のウィンドウで翻訳し、どのアプリでも選択したテキストを翻訳または修正します。";
 "Translates what you said into another language." = "話した内容を別の言語に翻訳します。";
 "Translating %@…" = "翻訳中（%@）…";

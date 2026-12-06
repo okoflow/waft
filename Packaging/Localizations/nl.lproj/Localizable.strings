@@ -8,6 +8,9 @@
 "%@ rejected the API key" = "%@ heeft de API-sleutel geweigerd";
 "%@ returned an error" = "%@ heeft een fout gemeld";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@ lijken qua klank op elkaar. Als Waft ze verwart, kies er dan één als gesproken taal.";
+"%@ · %@ → %@" = "%@ · %@ → %@";
+"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
+"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · minder fouten, %lld–%lld× trager";
 "%@ · quickest" = "%@ · het snelst";
 "%@'s answer couldn't be used" = "het antwoord van %@ was onbruikbaar";
@@ -53,7 +56,6 @@
 "Apps that use this mode go back to the default mode." = "Apps die deze modus gebruiken, gaan terug naar de standaardmodus.";
 "Apps" = "Apps";
 "Audio and video files, transcribed on this Mac." = "Audio- en videobestanden, getranscribeerd op deze Mac.";
-"Automatic (%@)" = "Automatisch (%@)";
 "Automatic" = "Automatisch";
 "Back" = "Vorige";
 "Both lists are saved as a JSON file you can edit." = "Beide lijsten worden bewaard in een JSON-bestand dat je kunt wijzigen.";
@@ -143,7 +145,6 @@
 "Forever" = "Altijd";
 "Formal" = "Formeel";
 "Free trial through %@." = "Gratis proefperiode loopt tot en met %@.";
-"From" = "Van";
 "General" = "Algemeen";
 "Get Started" = "Aan de slag";
 "Get an API key" = "Vraag een API-sleutel aan";
@@ -157,10 +158,10 @@
 "Hold" = "Ingedrukt houden";
 "How often you use each feature, never your words or audio." = "Hoe vaak je elke functie gebruikt, nooit je woorden of audio.";
 "How to start" = "Zo start je";
+"I speak" = "Ik spreek";
 "Included" = "Inbegrepen";
 "Install Update…" = "Installeer update…";
 "Instructions" = "Instructies";
-"Into" = "Naar";
 "It works in any app." = "Het werkt in elke app.";
 "Keep at most" = "Bewaar maximaal";
 "Keep dictations for" = "Bewaar dictaten";
@@ -169,7 +170,6 @@
 "Key %lld" = "Toets %lld";
 "Key saved" = "Sleutel bewaard";
 "Language" = "Taal";
-"Language: %@" = "Taal: %@";
 "Languages" = "Talen";
 "Last %lld days" = "Afgelopen %lld dagen";
 "Left Command" = "Linker Command";
@@ -198,7 +198,6 @@
 "Mode: %@" = "Modus: %@";
 "Model" = "Model";
 "Modes" = "Modi";
-"More Languages…" = "Meer talen…";
 "Name" = "Naam";
 "Names and words that come out wrong." = "Namen en woorden die verkeerd worden herkend.";
 "New Mode" = "Nieuwe modus";
@@ -341,7 +340,6 @@
 "Spoken language" = "Gesproken taal";
 "Step %lld of %lld" = "Stap %lld van %lld";
 "Suggested" = "Suggesties";
-"Swap Languages" = "Wissel talen om";
 "Swap languages" = "Wissel talen om";
 "Switch to the next mode" = "Schakel naar de volgende modus";
 "System default" = "Systeemstandaard";
@@ -405,8 +403,6 @@
 "Translate selected text" = "Vertaal geselecteerde tekst";
 "Translate turns anything you say into %@." = "‘Vertalen’ zet alles wat je zegt om in het %@.";
 "Translate" = "Vertalen";
-"Translate: %@ → %@" = "Vertalen: %@ → %@";
-"Translate: %@ ⇄ %@" = "Vertalen: %@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "Vertaalt in een eigen venster en vertaalt of verbetert geselecteerde tekst in elke app.";
 "Translates what you said into another language." = "Vertaalt wat je zei naar een andere taal.";
 "Translating %@…" = "Vertalen %@…";

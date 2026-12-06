@@ -2,38 +2,39 @@ import Foundation
 import WaftCore
 
 extension SettingsModel {
-    var translationSource: Language? {
-        get { settings.chosenTranslationSource }
-        set { settings.translationSource = newValue }
-    }
-
     var translationTarget: Language {
         get { settings.translation.target }
-        set { settings.translate(into: newValue) }
-    }
-
-    var translationSourceChoices: [Language] {
-        settings.languages.languages.filter { $0 != settings.translation.target }
+        set { settings.translation.target = newValue }
     }
 
     var translationTargetChoices: [Language] {
         let target = settings.translation.target
-        let enabled = settings.languages.languages.filter { $0 != target && $0 != settings.chosenTranslationSource }
 
-        return [target] + enabled
+        return [target] + settings.languages.languages.filter { $0 != target }
     }
 
-    var translationTitle: String {
+    func spokenLanguageChoices(for mode: Mode) -> [Language] {
+        guard mode == .translate else { return settings.languages.languages }
+
+        return settings.languages.languages.filter { $0 != settings.translation.target }
+    }
+
+    func dictationTitle(for mode: Mode) -> String {
+        let modeTitle = settings.title(of: mode)
+        let spoken = spokenLanguageTitle(for: mode)
+        guard mode == .translate else { return String(localized: "\(modeTitle) · \(spoken)") }
+
         let target = settings.translation.target.displayName
-
-        if let source = settings.chosenTranslationSource {
-            return String(localized: "Translate: \(source.displayName) → \(target)")
+        if settings.pinnedLanguage(for: mode) == nil, let twoWayLanguage = settings.translation.twoWayLanguage {
+            return String(localized: "\(modeTitle) · \(target) ⇄ \(twoWayLanguage.displayName)")
         }
 
-        if let twoWayLanguage = settings.translation.twoWayLanguage {
-            return String(localized: "Translate: \(target) ⇄ \(twoWayLanguage.displayName)")
-        }
+        return String(localized: "\(modeTitle) · \(spoken) → \(target)")
+    }
 
-        return String(localized: "Translate: \(String(localized: "Automatic")) → \(target)")
+    private func spokenLanguageTitle(for mode: Mode) -> String {
+        guard let pinned = settings.pinnedLanguage(for: mode) else { return String(localized: "Automatic") }
+
+        return pinned.displayName
     }
 }

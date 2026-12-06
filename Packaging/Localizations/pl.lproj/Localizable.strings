@@ -8,6 +8,9 @@
 "%@ rejected the API key" = "%@ odrzuca klucz API";
 "%@ returned an error" = "%@ zgłasza błąd";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "Języki %@ brzmią podobnie. Jeśli Waft je myli, wybierz jeden z nich jako język mowy.";
+"%@ · %@ → %@" = "%@ · %@ → %@";
+"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
+"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · mniej błędów, %lld–%lld× wolniejszy";
 "%@ · quickest" = "%@ · najszybszy";
 "%@'s answer couldn't be used" = "%@ zwraca odpowiedź, której nie można użyć";
@@ -53,7 +56,6 @@
 "Apps that use this mode go back to the default mode." = "Aplikacje używające tego trybu wrócą do trybu domyślnego.";
 "Apps" = "Aplikacje";
 "Audio and video files, transcribed on this Mac." = "Pliki audio i wideo transkrybowane na tym Macu.";
-"Automatic (%@)" = "Automatycznie (%@)";
 "Automatic" = "Automatycznie";
 "Back" = "Wróć";
 "Both lists are saved as a JSON file you can edit." = "Obie listy są zachowywane w pliku JSON, który możesz edytować.";
@@ -143,7 +145,6 @@
 "Forever" = "Bez limitu";
 "Formal" = "Formalny";
 "Free trial through %@." = "Bezpłatny okres próbny trwa do %@ włącznie.";
-"From" = "Z";
 "General" = "Ogólne";
 "Get Started" = "Zaczynamy";
 "Get an API key" = "Uzyskaj klucz API";
@@ -157,10 +158,10 @@
 "Hold" = "Przytrzymanie";
 "How often you use each feature, never your words or audio." = "Jak często używasz każdej funkcji, nigdy Twoje słowa ani dźwięk.";
 "How to start" = "Sposób rozpoczęcia";
+"I speak" = "Mówię po";
 "Included" = "Dostępne";
 "Install Update…" = "Zainstaluj uaktualnienie…";
 "Instructions" = "Instrukcje";
-"Into" = "Na";
 "It works in any app." = "Działa w każdej aplikacji.";
 "Keep at most" = "Przechowuj najwyżej";
 "Keep dictations for" = "Okres przechowywania";
@@ -169,7 +170,6 @@
 "Key %lld" = "Klawisz %lld";
 "Key saved" = "Klucz zachowany";
 "Language" = "Język";
-"Language: %@" = "Język: %@";
 "Languages" = "Języki";
 "Last %lld days" = "Ostatnie %lld dni";
 "Left Command" = "Command po lewej";
@@ -198,7 +198,6 @@
 "Mode: %@" = "Tryb: %@";
 "Model" = "Model";
 "Modes" = "Tryby";
-"More Languages…" = "Więcej języków…";
 "Name" = "Nazwa";
 "Names and words that come out wrong." = "Nazwy i słowa, które są źle rozpoznawane.";
 "New Mode" = "Nowy tryb";
@@ -341,7 +340,6 @@
 "Spoken language" = "Język mowy";
 "Step %lld of %lld" = "Krok %lld z %lld";
 "Suggested" = "Sugerowane";
-"Swap Languages" = "Zamień języki";
 "Swap languages" = "Zamień języki";
 "Switch to the next mode" = "Przełącz na następny tryb";
 "System default" = "Domyślny systemowy";
@@ -405,8 +403,6 @@
 "Translate selected text" = "Przetłumacz zaznaczony tekst";
 "Translate turns anything you say into %@." = "„Tłumaczenie” przekłada wszystko, co powiesz, na %@.";
 "Translate" = "Tłumaczenie";
-"Translate: %@ → %@" = "Tłumaczenie: %@ → %@";
-"Translate: %@ ⇄ %@" = "Tłumaczenie: %@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "Tłumaczy w osobnym oknie i tłumaczy lub poprawia zaznaczony tekst w każdej aplikacji.";
 "Translates what you said into another language." = "Tłumaczy to, co mówisz, na inny język.";
 "Translating %@…" = "Tłumaczę %@…";

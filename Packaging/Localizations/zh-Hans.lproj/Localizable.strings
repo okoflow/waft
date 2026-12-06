@@ -8,6 +8,9 @@
 "%@ rejected the API key" = "%@拒绝了API密钥";
 "%@ returned an error" = "%@返回了错误";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@发音相近。如果Waft分不清，请将其中一种设为识别语言。";
+"%@ · %@ → %@" = "%@ · %@ → %@";
+"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
+"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · 错误更少，慢%lld–%lld倍";
 "%@ · quickest" = "%@ · 最快";
 "%@'s answer couldn't be used" = "无法使用%@的回答";
@@ -53,7 +56,6 @@
 "Apps that use this mode go back to the default mode." = "使用此模式的App将改用默认模式。";
 "Apps" = "App";
 "Audio and video files, transcribed on this Mac." = "在此Mac上转写音频和视频文件。";
-"Automatic (%@)" = "自动（%@）";
 "Automatic" = "自动";
 "Back" = "返回";
 "Both lists are saved as a JSON file you can edit." = "两个列表都保存在可编辑的JSON文件中。";
@@ -143,7 +145,6 @@
 "Forever" = "永久";
 "Formal" = "正式";
 "Free trial through %@." = "免费试用有效期至%@（含当天）。";
-"From" = "源语言";
 "General" = "通用";
 "Get Started" = "开始使用";
 "Get an API key" = "获取API密钥";
@@ -157,10 +158,10 @@
 "Hold" = "按住";
 "How often you use each feature, never your words or audio." = "仅包含各项功能的使用次数，绝不包含你说的内容或音频。";
 "How to start" = "开始方式";
+"I speak" = "我说";
 "Included" = "已包含";
 "Install Update…" = "安装更新…";
 "Instructions" = "指令";
-"Into" = "目标语言";
 "It works in any app." = "在任何App中都能使用。";
 "Keep at most" = "最多保留";
 "Keep dictations for" = "听写保留时长";
@@ -169,7 +170,6 @@
 "Key %lld" = "按键%lld";
 "Key saved" = "密钥已保存";
 "Language" = "语言";
-"Language: %@" = "语言：%@";
 "Languages" = "语言";
 "Last %lld days" = "最近%lld天";
 "Left Command" = "左Command键";
@@ -198,7 +198,6 @@
 "Mode: %@" = "模式：%@";
 "Model" = "模型";
 "Modes" = "模式";
-"More Languages…" = "更多语言…";
 "Name" = "名称";
 "Names and words that come out wrong." = "识别有误的名称和词语。";
 "New Mode" = "新建模式";
@@ -341,7 +340,6 @@
 "Spoken language" = "识别语言";
 "Step %lld of %lld" = "第%lld步，共%lld步";
 "Suggested" = "建议";
-"Swap Languages" = "交换语言";
 "Swap languages" = "交换语言";
 "Switch to the next mode" = "切换到下一个模式";
 "System default" = "系统默认";
@@ -405,8 +403,6 @@
 "Translate selected text" = "翻译所选文本";
 "Translate turns anything you say into %@." = "“翻译”模式会将你说的所有内容译成%@。";
 "Translate" = "翻译";
-"Translate: %@ → %@" = "翻译：%@ → %@";
-"Translate: %@ ⇄ %@" = "翻译：%@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "在独立窗口中翻译，也能在任何App中翻译或修正所选文本。";
 "Translates what you said into another language." = "将你说的内容翻译成另一种语言。";
 "Translating %@…" = "正在翻译 %@…";

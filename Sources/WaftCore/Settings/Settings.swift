@@ -15,7 +15,6 @@ package struct Settings: Codable, Equatable, Sendable {
         case localServer
         case instructions
         case translation
-        case translationSource
         case translator
         case pushToTalkKey
         case dictationStart
@@ -44,7 +43,6 @@ package struct Settings: Codable, Equatable, Sendable {
     package var localServer = LocalServer()
     package var instructions = EditableInstructions<Mode>()
     package var translation = Translation()
-    package var translationSource: Language?
     package var translator = TranslatorSettings()
     package var pushToTalkKey = PushToTalkKey.rightOption
     package var dictationStart = DictationStart.holdOrDoubleTap
@@ -91,7 +89,6 @@ package struct Settings: Codable, Equatable, Sendable {
         localServer = container.decode(.localServer, default: localServer)
         instructions = container.decode(.instructions, default: instructions)
         translation = container.decode(.translation, default: translation)
-        translationSource = container.decodeIfValid(.translationSource)
         translator = container.decode(.translator, default: TranslatorSettings(translation: translation))
         pushToTalkKey = container.decode(.pushToTalkKey, default: pushToTalkKey)
         dictationStart = container.decode(.dictationStart, default: allowedHandsFree ? .holdOrDoubleTap : .hold)

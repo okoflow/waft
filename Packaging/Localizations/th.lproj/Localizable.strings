@@ -8,6 +8,9 @@
 "%@ rejected the API key" = "%@ ปฏิเสธคีย์ API";
 "%@ returned an error" = "%@ ส่งข้อผิดพลาดกลับมา";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "ภาษา%@ ฟังดูคล้ายกัน ถ้า Waft สับสน ให้เลือกภาษาใดภาษาหนึ่งเป็นภาษาที่พูด";
+"%@ · %@ → %@" = "%@ · %@ → %@";
+"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
+"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · ผิดพลาดน้อยกว่า ช้ากว่า %lld–%lld เท่า";
 "%@ · quickest" = "%@ · เร็วที่สุด";
 "%@'s answer couldn't be used" = "ไม่สามารถใช้คำตอบจาก %@ ได้";
@@ -53,7 +56,6 @@
 "Apps that use this mode go back to the default mode." = "แอปที่ใช้โหมดนี้จะกลับไปใช้โหมดเริ่มต้น";
 "Apps" = "แอป";
 "Audio and video files, transcribed on this Mac." = "ถอดเสียงจากไฟล์เสียงและวิดีโอบน Mac เครื่องนี้";
-"Automatic (%@)" = "อัตโนมัติ (%@)";
 "Automatic" = "อัตโนมัติ";
 "Back" = "ย้อนกลับ";
 "Both lists are saved as a JSON file you can edit." = "ทั้งสองรายการบันทึกไว้ในไฟล์ JSON ที่คุณแก้ไขได้";
@@ -143,7 +145,6 @@
 "Forever" = "ตลอดไป";
 "Formal" = "ทางการ";
 "Free trial through %@." = "ช่วงทดลองใช้ฟรีใช้ได้ถึงวันที่ %@";
-"From" = "จาก";
 "General" = "ทั่วไป";
 "Get Started" = "เริ่มต้นใช้งาน";
 "Get an API key" = "รับคีย์ API";
@@ -157,10 +158,10 @@
 "Hold" = "กดค้าง";
 "How often you use each feature, never your words or audio." = "ความถี่ที่คุณใช้แต่ละคุณสมบัติ ไม่มีคำพูดหรือเสียงของคุณ";
 "How to start" = "วิธีเริ่ม";
+"I speak" = "ภาษาที่พูด";
 "Included" = "รวมอยู่แล้ว";
 "Install Update…" = "ติดตั้งรายการอัปเดต…";
 "Instructions" = "คำสั่ง";
-"Into" = "เป็น";
 "It works in any app." = "ใช้ได้ในทุกแอป";
 "Keep at most" = "เก็บไว้ไม่เกิน";
 "Keep dictations for" = "เก็บไว้นาน";
@@ -169,7 +170,6 @@
 "Key %lld" = "ปุ่ม %lld";
 "Key saved" = "บันทึกคีย์แล้ว";
 "Language" = "ภาษา";
-"Language: %@" = "ภาษา: %@";
 "Languages" = "ภาษา";
 "Last %lld days" = "%lld วันที่ผ่านมา";
 "Left Command" = "Command ซ้าย";
@@ -198,7 +198,6 @@
 "Mode: %@" = "โหมด: %@";
 "Model" = "โมเดล";
 "Modes" = "โหมด";
-"More Languages…" = "ภาษาอื่นๆ…";
 "Name" = "ชื่อ";
 "Names and words that come out wrong." = "ชื่อและคำที่มักออกมาผิด";
 "New Mode" = "โหมดใหม่";
@@ -341,7 +340,6 @@
 "Spoken language" = "ภาษาที่พูด";
 "Step %lld of %lld" = "ขั้นตอนที่ %lld จาก %lld";
 "Suggested" = "แนะนำ";
-"Swap Languages" = "สลับภาษา";
 "Swap languages" = "สลับภาษา";
 "Switch to the next mode" = "สลับไปยังโหมดถัดไป";
 "System default" = "ค่าเริ่มต้นของระบบ";
@@ -405,8 +403,6 @@
 "Translate selected text" = "แปลข้อความที่เลือก";
 "Translate turns anything you say into %@." = "“แปลภาษา” จะแปลทุกสิ่งที่คุณพูดเป็นภาษา%@";
 "Translate" = "แปลภาษา";
-"Translate: %@ → %@" = "แปลภาษา: %@ → %@";
-"Translate: %@ ⇄ %@" = "แปลภาษา: %@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "แปลในหน้าต่างของตัวเอง และแปลหรือตรวจแก้ข้อความที่เลือกในแอปใดก็ได้";
 "Translates what you said into another language." = "แปลสิ่งที่คุณพูดเป็นภาษาอื่น";
 "Translating %@…" = "กำลังแปล %@…";

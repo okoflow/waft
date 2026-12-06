@@ -8,6 +8,9 @@
 "%@ rejected the API key" = "מפתח ה-API נדחה על ידי %@";
 "%@ returned an error" = "התקבלה שגיאה מ-%@";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "השפות %@ נשמעות דומות. אם Waft מתבלבל ביניהן, יש לבחור באחת מהן כשפת הדיבור.";
+"%@ · %@ → %@" = "%@ · %@ → %@";
+"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
+"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · פחות שגיאות, איטי פי %lld–%lld";
 "%@ · quickest" = "%@ · המהיר ביותר";
 "%@'s answer couldn't be used" = "לא ניתן היה להשתמש בתשובה של %@";
@@ -53,7 +56,6 @@
 "Apps that use this mode go back to the default mode." = "יישומים שמשתמשים במצב זה יחזרו למצב ברירת המחדל.";
 "Apps" = "יישומים";
 "Audio and video files, transcribed on this Mac." = "קובצי שמע ווידאו, מתומללים ב-Mac זה.";
-"Automatic (%@)" = "אוטומטי (%@)";
 "Automatic" = "אוטומטי";
 "Back" = "חזרה";
 "Both lists are saved as a JSON file you can edit." = "שתי הרשימות נשמרות בקובץ JSON שניתן לערוך.";
@@ -143,7 +145,6 @@
 "Forever" = "לצמיתות";
 "Formal" = "רשמי";
 "Free trial through %@." = "תקופת הניסיון ללא תשלום בתוקף עד %@ (כולל).";
-"From" = "מ־";
 "General" = "כללי";
 "Get Started" = "התחלה";
 "Get an API key" = "קבלת מפתח API";
@@ -157,10 +158,10 @@
 "Hold" = "לחיצה ארוכה";
 "How often you use each feature, never your words or audio." = "באיזו תדירות נעשה שימוש בכל מאפיין, לעולם לא המילים או השמע שלך.";
 "How to start" = "אופן ההפעלה";
+"I speak" = "אני מדבר/ת";
 "Included" = "כלול";
 "Install Update…" = "התקנת העדכון…";
 "Instructions" = "הוראות";
-"Into" = "אל";
 "It works in any app." = "פועל בכל יישום.";
 "Keep at most" = "שמירה של עד";
 "Keep dictations for" = "משך שמירת ההכתבות";
@@ -169,7 +170,6 @@
 "Key %lld" = "מקש %lld";
 "Key saved" = "המפתח נשמר";
 "Language" = "שפה";
-"Language: %@" = "שפה: %@";
 "Languages" = "שפות";
 "Last %lld days" = "%lld הימים האחרונים";
 "Left Command" = "מקש Command השמאלי";
@@ -198,7 +198,6 @@
 "Mode: %@" = "מצב: %@";
 "Model" = "מודל";
 "Modes" = "מצבים";
-"More Languages…" = "שפות נוספות…";
 "Name" = "שם";
 "Names and words that come out wrong." = "שמות ומילים שמזוהים באופן שגוי.";
 "New Mode" = "מצב חדש";
@@ -341,7 +340,6 @@
 "Spoken language" = "שפת הדיבור";
 "Step %lld of %lld" = "שלב %lld מתוך %lld";
 "Suggested" = "הצעות";
-"Swap Languages" = "החלפת שפות";
 "Swap languages" = "החלפת שפות";
 "Switch to the next mode" = "מעבר למצב הבא";
 "System default" = "ברירת המחדל של המערכת";
@@ -405,8 +403,6 @@
 "Translate selected text" = "תרגום המלל שנבחר";
 "Translate turns anything you say into %@." = "במצב ״תרגום״, כל מה שנאמר מתורגם ל%@.";
 "Translate" = "תרגום";
-"Translate: %@ → %@" = "תרגום: %@ → %@";
-"Translate: %@ ⇄ %@" = "תרגום: %@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "מתרגם בחלון משלו, ומתרגם או מתקן מלל שנבחר בכל יישום.";
 "Translates what you said into another language." = "מתרגם את מה שנאמר לשפה אחרת.";
 "Translating %@…" = "מתרגם %@…";

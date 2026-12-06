@@ -8,6 +8,9 @@
 "%@ rejected the API key" = "%@ rejected the API key";
 "%@ returned an error" = "%@ returned an error";
 "%@ sound alike. If Waft mixes them up, choose one as the spoken language." = "%@ sound alike. If Waft mixes them up, choose one as the spoken language.";
+"%@ · %@ → %@" = "%@ · %@ → %@";
+"%@ · %@ ⇄ %@" = "%@ · %@ ⇄ %@";
+"%@ · %@" = "%@ · %@";
 "%@ · fewer mistakes, %lld–%lld× slower" = "%@ · fewer mistakes, %lld–%lld× slower";
 "%@ · quickest" = "%@ · quickest";
 "%@'s answer couldn't be used" = "%@'s answer couldn't be used";
@@ -53,7 +56,6 @@
 "Apps that use this mode go back to the default mode." = "Apps that use this mode go back to the default mode.";
 "Apps" = "Apps";
 "Audio and video files, transcribed on this Mac." = "Audio and video files, transcribed on this Mac.";
-"Automatic (%@)" = "Automatic (%@)";
 "Automatic" = "Automatic";
 "Back" = "Back";
 "Both lists are saved as a JSON file you can edit." = "Both lists are saved as a JSON file you can edit.";
@@ -143,7 +145,6 @@
 "Forever" = "Forever";
 "Formal" = "Formal";
 "Free trial through %@." = "Free trial through %@.";
-"From" = "From";
 "General" = "General";
 "Get Started" = "Get Started";
 "Get an API key" = "Get an API key";
@@ -157,10 +158,10 @@
 "Hold" = "Hold";
 "How often you use each feature, never your words or audio." = "How often you use each feature, never your words or audio.";
 "How to start" = "How to start";
+"I speak" = "I speak";
 "Included" = "Included";
 "Install Update…" = "Install Update…";
 "Instructions" = "Instructions";
-"Into" = "Into";
 "It works in any app." = "It works in any app.";
 "Keep at most" = "Keep at most";
 "Keep dictations for" = "Keep dictations for";
@@ -169,7 +170,6 @@
 "Key %lld" = "Key %lld";
 "Key saved" = "Key saved";
 "Language" = "Language";
-"Language: %@" = "Language: %@";
 "Languages" = "Languages";
 "Last %lld days" = "Last %lld days";
 "Left Command" = "Left Command";
@@ -198,7 +198,6 @@
 "Mode: %@" = "Mode: %@";
 "Model" = "Model";
 "Modes" = "Modes";
-"More Languages…" = "More Languages…";
 "Name" = "Name";
 "Names and words that come out wrong." = "Names and words that come out wrong.";
 "New Mode" = "New Mode";
@@ -341,7 +340,6 @@
 "Spoken language" = "Spoken language";
 "Step %lld of %lld" = "Step %lld of %lld";
 "Suggested" = "Suggested";
-"Swap Languages" = "Swap Languages";
 "Swap languages" = "Swap languages";
 "Switch to the next mode" = "Switch to the next mode";
 "System default" = "System default";
@@ -405,8 +403,6 @@
 "Translate selected text" = "Translate selected text";
 "Translate turns anything you say into %@." = "Translate turns anything you say into %@.";
 "Translate" = "Translate";
-"Translate: %@ → %@" = "Translate: %@ → %@";
-"Translate: %@ ⇄ %@" = "Translate: %@ ⇄ %@";
 "Translates in its own window, and translates or fixes selected text in any app." = "Translates in its own window, and translates or fixes selected text in any app.";
 "Translates what you said into another language." = "Translates what you said into another language.";
 "Translating %@…" = "Translating %@…";
