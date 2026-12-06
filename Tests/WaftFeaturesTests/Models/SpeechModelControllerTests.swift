@@ -196,8 +196,10 @@ struct SpeechModelControllerTests {
         transcriber.failsDownloads = false
         controller.retry()
 
-        #expect(await Poll.until(timeout: .seconds(5)) { controller.state.isReady })
-        #expect(transcriber.calls == [.load(.accurate), .download(.fast), .download(.fast), .load(.fast), .delete(.accurate)])
+        #expect(await Poll.until(timeout: .seconds(5)) {
+            transcriber.calls == [.load(.accurate), .download(.fast), .download(.fast), .load(.fast), .delete(.accurate)]
+        })
+        #expect(controller.state.isReady)
         #expect(controller.lockedModelInUse == nil)
     }
 
@@ -251,8 +253,10 @@ struct SpeechModelControllerTests {
         transcriber.failsDownloads = false
         controller.retry()
 
-        #expect(await Poll.until(timeout: .seconds(5)) { controller.state.isReady })
-        #expect(transcriber.calls == [.download(.fast), .download(.fast), .load(.fast), .delete(.accurate)])
+        #expect(await Poll.until(timeout: .seconds(5)) {
+            transcriber.calls == [.download(.fast), .download(.fast), .load(.fast), .delete(.accurate)]
+        })
+        #expect(controller.state.isReady)
     }
 
     private func make(
