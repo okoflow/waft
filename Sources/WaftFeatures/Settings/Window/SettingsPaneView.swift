@@ -73,6 +73,7 @@ struct SettingsPaneView: View {
                 permissions: model.permissions,
                 interfaceLanguage: model.interfaceLanguage,
                 updates: model.updates,
+                relaunch: model.relaunch,
             )
 
             AboutSection()

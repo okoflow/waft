@@ -219,6 +219,7 @@
 "Ollama, LM Studio, llama.cpp, MLX, or Jan on this Mac; the text never leaves it." = "Bu Mac’te Ollama, LM Studio, llama.cpp, MLX veya Jan; metin Mac’ten hiç çıkmaz.";
 "On macOS 27, Accessibility is under Device Control and Data Access." = "macOS 27’de Erişilebilirlik, “Aygıt Denetimi ve Veri Erişimi” bölümündedir.";
 "On-device dictation for macOS with AI cleanup." = "macOS için aygıt üzerinde dikte ve YZ ile düzeltme.";
+"Open Settings…" = "Ayarları Aç…";
 "Open Translator" = "Çevirmeni Aç";
 "Open Waft again to get to Settings." = "Ayarlar’a ulaşmak için Waft’ı yeniden açın.";
 "Open at login" = "Oturum açıldığında aç";
@@ -484,6 +485,7 @@
 "left ⌃" = "sol ⌃";
 "left ⌘" = "sol ⌘";
 "left ⌥" = "sol ⌥";
+"macOS doesn't count Waft yet. In System Settings, remove Waft with − and add it again." = "macOS henüz Waft'ı tanımıyor. Sistem Ayarları'nda Waft'ı − ile kaldırıp yeniden ekleyin.";
 "right ⇧" = "sağ ⇧";
 "right ⌃" = "sağ ⌃";
 "right ⌘" = "sağ ⌘";

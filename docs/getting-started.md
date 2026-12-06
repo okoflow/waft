@@ -24,7 +24,7 @@ On first launch, a short guide opens, and Waft downloads the speech model in the
 
 ![The setup guide](../.github/screenshots/onboarding.jpg)
 
-1. **Welcome to Waft**: click **Allow…** next to **Microphone**, then **Allow** in the macOS prompt. Click **Allow…** next to **Accessibility** and turn on Waft in System Settings, so it can notice the key and paste the text. The guide moves on once both are allowed, and shows how the speech model download is going.
+1. **Welcome to Waft**: click **Allow…** next to **Microphone**, then **Allow** in the macOS prompt. Click **Allow…** next to **Accessibility** and turn on Waft in System Settings, so it can notice the key and paste the text. The guide moves on once both are allowed, and shows how the speech model download is going. If Waft is already on there but the guide still asks, see [Accessibility is on, but Waft asks for it](troubleshooting.md#accessibility-is-on-but-waft-asks-for-it).
 2. **Try it**: dictate into the box, as [First dictation](#3-first-dictation) describes.
 3. **Help improve Waft**: click **Share** to send anonymous usage data or **Don't Share** to send nothing. [Usage data](privacy.md#usage-data) lists what a report holds.
 

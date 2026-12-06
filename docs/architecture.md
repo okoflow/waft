@@ -33,7 +33,7 @@ In `WaftFeatures`, a model or view that one screen uses lives with that screen. 
 
 ## The dictation flow
 
-1. `PermissionMonitor` polls the microphone and Accessibility status. A change moves onboarding on and makes `KeyMonitorController` start the `KeyEventMonitor`, which it also restarts when the monitor stops.
+1. `PermissionMonitor` polls the microphone and Accessibility status and checks it again whenever Waft becomes active. After a request for Accessibility, a return without it marks it as needing to be added again, which `PermissionRow` shows. A change moves onboarding on and makes `KeyMonitorController` start the `KeyEventMonitor`, which it also restarts when the monitor stops.
 2. `DictationController` feeds the monitor's key events to `RecordingTriggers`, and `RecordingController` starts and stops the `AudioRecorder` and captures the focus target. Finished recordings go to the queue, and so does audio captured before a recording failed.
 3. `DictationQueue` runs finished recordings one at a time: the `Transcriber` recognizes them in the language the `DictationJob` names, `TranscriptProcessor` applies the dictionary, snippets, and the mode, and the `TextInserter` pastes the result. Translate ignores a pinned language that equals its target, and `Translation` picks a `TranslationDirection` from the recognized language and, for two-way, the script of the text.
 4. An AI mode runs the `TextRewriter` under the deadline of the chosen `CloudModel` or the local server, validates the answer with `RewriteValidator`, and on any `RewriteError` falls back to Light with a `RewriteFallback` that says why.

@@ -58,6 +58,27 @@ struct OnboardingModelTests {
     }
 
     @Test
+    func `asks to add Accessibility again when macOS ignores the switch and moves on once it counts`() async {
+        let setup = OnboardingSetup(.accessibility, grantedPause: .zero)
+
+        setup.permissions.appDidBecomeActive()
+
+        #expect(!setup.permissions.needsAccessibilityReAdded)
+
+        await setup.permissions.request(.accessibility)
+        setup.permissions.appDidBecomeActive()
+
+        #expect(setup.permissions.needsAccessibilityReAdded)
+        #expect(setup.model.step == .welcome)
+
+        setup.setStatus(.granted, for: .accessibility)
+        setup.model.permissionsDidChange()
+
+        #expect(!setup.permissions.needsAccessibilityReAdded)
+        #expect(await Poll.until(timeout: .seconds(5)) { setup.model.step == .practice })
+    }
+
+    @Test
     func `finishes on the done step`() {
         var finishCount = 0
         let onboarding = model(FakePermissionProvider([.microphone: .granted, .accessibility: .granted]))
