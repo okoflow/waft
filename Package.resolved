@@ -1,13 +1,13 @@
 {
-  "originHash" : "a32f99bd3e25ec4af5e13b11d14668e98d3c393bf2f0fa3b925852a42be36d63",
+  "originHash" : "f1d848cee996c71e7dfb08afdeb7ed8142c7e7dd9cbe85ce086eb3e43c85ddef",
   "pins" : [
     {
       "identity" : "argmax-oss-swift",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/argmaxinc/argmax-oss-swift.git",
       "state" : {
-        "revision" : "1bbc57cb7fe6410248a685b1c5a3c6d56adc2ed4",
-        "version" : "1.1.1"
+        "revision" : "a2e6e622cb6d26dda8df9f3182bd72575432e655",
+        "version" : "1.2.0"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sparkle-project/Sparkle.git",
       "state" : {
-        "revision" : "ab7d71291238df6e0492143b120c9b696a35f603",
-        "version" : "2.10.1"
+        "revision" : "bef2743ccad93e1c04e70c44cd80252d90d2637f",
+        "version" : "2.11.0"
       }
     },
     {

@@ -17,8 +17,8 @@ let package = Package(
     name: "Waft",
     platforms: [.macOS(.v14)],
     dependencies: [
-        .package(url: "https://github.com/argmaxinc/argmax-oss-swift.git", exact: "1.1.1"),
-        .package(url: "https://github.com/sparkle-project/Sparkle.git", exact: "2.10.1"),
+        .package(url: "https://github.com/argmaxinc/argmax-oss-swift.git", exact: "1.2.0"),
+        .package(url: "https://github.com/sparkle-project/Sparkle.git", exact: "2.11.0"),
     ],
     targets: [
         .target(
